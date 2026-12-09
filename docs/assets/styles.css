@@ -370,6 +370,77 @@ button, select {
   background: var(--text-3);
 }
 
+/* AI Overview & Per-card AI Analysis (clearly separated from facts) */
+.ai-overview-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #F4F7FB;
+  border: 1px solid #DBE5F1;
+}
+
+.ai-label-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #1D4ED8;
+  margin-bottom: 6px;
+}
+
+.ai-label-row .icon {
+  width: 14px;
+  height: 14px;
+}
+
+.ai-overview-text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.68;
+  color: #1E293B;
+}
+
+.fact-label {
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--text-3);
+  margin-bottom: 4px;
+}
+
+.ai-analysis-box {
+  padding: 12px;
+  border-radius: 10px;
+  background: #F4F7FB;
+  border: 1px solid #DBE5F1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ai-analysis-text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.68;
+  color: #1E293B;
+}
+
+.ai-take-inline {
+  margin: 6px 0 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #F4F7FB;
+  border: 1px solid #DBE5F1;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #1E293B;
+}
+
+.ai-take-inline strong {
+  color: #1D4ED8;
+  margin-right: 4px;
+}
+
 /* Fund Radar */
 .section-head {
   display: flex;

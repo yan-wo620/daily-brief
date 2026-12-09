@@ -84,10 +84,11 @@ class TestDailyBriefPipeline(unittest.TestCase):
         draft = {
             "headline": "Test headline",
             "tldr": ["A", "B"],
+            "ai_overview": "AI 串讲全局主线看法",
             "fund_radar": {"stance": "偏暖", "summary": "Good", "watch_points": ["算力"]},
             "items": [
-                {"ref_id": "C001", "category": "us_journalists", "tag": "记者", "title": "真新闻", "summary": "简述", "detail": "详细站内精读内容", "why_it_matters": "重要", "importance": 3},
-                {"ref_id": "C999", "category": "world", "tag": "伪造", "title": "假新闻", "summary": "胡编", "detail": "胡编详情", "why_it_matters": "", "importance": 3},
+                {"ref_id": "C001", "category": "us_journalists", "tag": "记者", "title": "真新闻", "summary": "简述", "detail": "详细站内精读内容", "ai_analysis": "AI 底层逻辑拆解与风险判断", "why_it_matters": "重要", "importance": 3},
+                {"ref_id": "C999", "category": "world", "tag": "伪造", "title": "假新闻", "summary": "胡编", "detail": "胡编详情", "ai_analysis": "", "why_it_matters": "", "importance": 3},
             ],
             "github_hot": [],
             "bigtech_watch": [],
@@ -97,6 +98,8 @@ class TestDailyBriefPipeline(unittest.TestCase):
         self.assertEqual(len(res["items"]), 1)
         self.assertEqual(res["items"][0]["url"], "https://example.com/real")
         self.assertEqual(res["items"][0]["detail"], "详细站内精读内容")
+        self.assertEqual(res["items"][0]["ai_analysis"], "AI 底层逻辑拆解与风险判断")
+        self.assertEqual(res["ai_overview"], "AI 串讲全局主线看法")
         self.assertIsNone(res["deep_note"])
 
     def test_detect_slot(self) -> None:

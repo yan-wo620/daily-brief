@@ -28,6 +28,8 @@
     modePill: document.getElementById("modePill"),
     headline: document.getElementById("headline"),
     tldrList: document.getElementById("tldrList"),
+    aiOverviewBox: document.getElementById("aiOverviewBox"),
+    aiOverviewText: document.getElementById("aiOverviewText"),
     fundStance: document.getElementById("fundStance"),
     fundSummary: document.getElementById("fundSummary"),
     fundWatchPoints: document.getElementById("fundWatchPoints"),
@@ -230,6 +232,14 @@
       .map((line) => `<li>${escapeHtml(line)}</li>`)
       .join("");
 
+    const overview = (data.ai_overview || "").trim();
+    if (overview) {
+      els.aiOverviewText.textContent = overview;
+      els.aiOverviewBox.classList.remove("hidden");
+    } else {
+      els.aiOverviewBox.classList.add("hidden");
+    }
+
     const radar = data.fund_radar || {};
     const stance = radar.stance || "中性观望";
     els.fundStance.textContent = stance;
@@ -294,8 +304,20 @@
               <p class="news-brief">${escapeHtml(it.summary || fullText)}</p>
             </button>
             <div class="card-body">
-              <div class="detail-block">${escapeHtml(fullText)}</div>
-              ${it.why_it_matters ? `<p class="news-why"><strong>关注点</strong>${escapeHtml(it.why_it_matters)}</p>` : ""}
+              <div class="detail-block">
+                <div class="fact-label">事实精读</div>
+                <div>${escapeHtml(fullText)}</div>
+              </div>
+              ${it.ai_analysis ? `
+                <div class="ai-analysis-box">
+                  <div class="ai-label-row">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"></path></svg>
+                    <span>AI 解析与看法</span>
+                  </div>
+                  <p class="ai-analysis-text">${escapeHtml(it.ai_analysis)}</p>
+                </div>
+              ` : ""}
+              ${it.why_it_matters ? `<p class="news-why"><strong>核心结论</strong>${escapeHtml(it.why_it_matters)}</p>` : ""}
               <div class="news-actions">
                 <a class="link-btn" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">
                   <span>源链接</span>
@@ -338,6 +360,7 @@
           </button>
           <div class="card-body">
             <p class="compact-desc">${escapeHtml(x.detail)}</p>
+            ${x.ai_take ? `<p class="ai-take-inline"><strong>AI 看法</strong>${escapeHtml(x.ai_take)}</p>` : ""}
             <div class="news-actions">
               <a class="link-btn" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">
                 <span>源链接</span>
@@ -373,6 +396,7 @@
           </button>
           <div class="card-body">
             <p class="compact-desc">${escapeHtml(g.pitch)}</p>
+            ${g.ai_take ? `<p class="ai-take-inline"><strong>AI 锐评</strong>${escapeHtml(g.ai_take)}</p>` : ""}
             <div class="news-actions">
               <a class="link-btn" href="${escapeHtml(g.url)}" target="_blank" rel="noopener noreferrer">
                 <span>打开 GitHub</span>
@@ -527,7 +551,8 @@
         const item = (state.current.items || []).find((x) => x.id === copyBtn.dataset.copyId);
         if (item) {
           const body = item.detail || item.summary || "";
-          copyText(`${item.title}\n${body}\n关注点：${item.why_it_matters || ""}\n来源：${item.source_name || ""}`);
+          const aiTxt = item.ai_analysis ? `\nAI 解析：${item.ai_analysis}` : "";
+          copyText(`${item.title}\n${body}${aiTxt}\n核心结论：${item.why_it_matters || ""}\n来源：${item.source_name || ""}`);
         }
       }
     });

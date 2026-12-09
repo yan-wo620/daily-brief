@@ -85,7 +85,7 @@ def build_prompt_payload(
 
 严格编辑纪律：
 - **绝不编造**：每一条入选内容必须严格对应输入素材中的 `[Cxxx]` 编号，不得虚构新闻、数据、CEO 发言或优惠额度。若本时段素材里没有明确的大厂优惠/额度变化，就在 `bigtech_watch` 里如实返回空数组或只列真实出现的大厂动态。
-- **事实与解读分离**：先写清楚发生了什么事实，再单独写 `why_it_matters`（为什么重要 / 对科技半导体基金或日常工具的影响）。
+- **事实与 AI 观点严格分离**：`detail` 只写客观事实与完整脉络；`ai_analysis` 与 `ai_overview` 才输出你的深度解析、底层逻辑、反向风险提示与直白判断（不讲客套话、不喊具体买卖点，直接说逻辑、取舍和代价）。
 - **少而硬**：宁缺毋滥，砍掉花边、鸡汤、水稿；全部用简洁、直接的中文输出。
 - **只输出合法 JSON**，不要包裹 markdown 代码块以外的多余文字。"""
 
@@ -101,6 +101,7 @@ def build_prompt_payload(
     "核心结论2",
     "核心结论3"
   ],
+  "ai_overview": "AI 本时段深度总评与看法（100-180字）：不要简单复述标题，而是把本时段中美政经、科技半导体与大厂动向串起来，直接给出你的核心判断——背后真正的博弈主线是什么、市场可能忽略了什么风险或机会。",
   "fund_radar": {{
     "stance": "偏暖 / 中性观望 / 偏谨慎（三选一）",
     "summary": "面向 A股 科技/AI/半导体基金持有者的 2-3 句硬核观察（如美债/美联储预期、英伟达/台积电映射、国内政策与国产替代信号；不喊买卖）",
@@ -113,8 +114,9 @@ def build_prompt_payload(
       "tag": "2-5字标签，如：顶级记者 / 美联储 / 国内政策 / 半导体催化 / CEO发言 / 额度政策 / 国际局势 / AI动向",
       "title": "精准中文标题（28字以内，直奔主题）",
       "summary": "小卡片折叠态简介：1-2句凝练中文（45字以内），让人扫一眼就懂发生了什么",
-      "detail": "小卡片点击展开后的站内完整精读（120-220字中文）：基于素材交代完整背景、关键主体、具体数字/措辞变化与事件脉络，确保读者不点开外网原链接也能彻底看懂（绝不编造素材里没有的细节）",
-      "why_it_matters": "1-2句直白判断：为什么值得关注，或对A股科技/AI/半导体基金、日常AI工具的具体影响",
+      "detail": "小卡片点击展开后的站内完整事实精读（120-200字中文）：仅陈述基于素材的客观背景、关键主体、具体数字/措辞变化与事件脉络，让读者不跳外网也能看懂全貌（绝不编造细节）",
+      "ai_analysis": "AI 解析与看法（80-150字中文）：剥开表面看底层动机、二阶影响与潜在风险；直白判断这是短期噪音还是中长期趋势拐点，以及对A股科技/AI/半导体基金或个人使用AI工具的真实意义",
+      "why_it_matters": "1句极简核心 takeaway（30字以内）",
       "importance": 3
     }}
   ],
@@ -122,7 +124,8 @@ def build_prompt_payload(
     {{
       "ref_id": "C050",
       "repo": "owner/repo",
-      "pitch": "一句话说明解决什么痛点、值不值得关注（35字以内）",
+      "pitch": "一句话说明解决什么痛点（35字以内）",
+      "ai_take": "AI 锐评：它火的真正原因、值不值得普通人/开发者跟进或观望（45字以内）",
       "language": "Python",
       "stars_today": "+500"
     }}
@@ -133,7 +136,8 @@ def build_prompt_payload(
       "company": "Google / NVIDIA / OpenAI / Anthropic / Meta / Microsoft",
       "kind": "CEO发言 | 优惠/额度 | 模型/产品 | 财报/监管",
       "title": "简短中文要点（24字以内）",
-      "detail": "1-2句关键信息（如具体价格、额度调整、发言原意）"
+      "detail": "1-2句关键事实（如具体价格、额度调整、发言原意）",
+      "ai_take": "AI 看法：对用户/行业意味着什么、是真让利还是商业卡位（45字以内）"
     }}
   ],
   "deep_note": {{
@@ -268,6 +272,7 @@ def hydrate_and_validate(
                 "title": str(raw.get("title") or src["title"]).strip(),
                 "summary": str(raw.get("summary") or src["summary"]).strip(),
                 "detail": str(raw.get("detail") or raw.get("summary") or src["summary"]).strip(),
+                "ai_analysis": str(raw.get("ai_analysis") or "").strip(),
                 "why_it_matters": str(raw.get("why_it_matters") or "").strip(),
                 "importance": imp,
                 "source_name": src["source"],
@@ -287,6 +292,7 @@ def hydrate_and_validate(
             {
                 "repo": str(raw.get("repo") or extra.get("repo") or src["title"].replace("GitHub热榜: ", "")).strip(),
                 "pitch": str(raw.get("pitch") or src["summary"]).strip(),
+                "ai_take": str(raw.get("ai_take") or "").strip(),
                 "language": str(raw.get("language") or extra.get("language") or "").strip(),
                 "stars_today": str(raw.get("stars_today") or extra.get("stars_today") or "").strip(),
                 "url": src["url"],
@@ -305,6 +311,7 @@ def hydrate_and_validate(
                 "kind": str(raw.get("kind") or "动态").strip(),
                 "title": str(raw.get("title") or src["title"]).strip(),
                 "detail": str(raw.get("detail") or src["summary"]).strip(),
+                "ai_take": str(raw.get("ai_take") or "").strip(),
                 "source_name": src["source"],
                 "url": src["url"],
             }
@@ -333,6 +340,7 @@ def hydrate_and_validate(
     return {
         "headline": str(draft.get("headline") or "本时段全球政经与科技要闻汇总").strip(),
         "tldr": tldr,
+        "ai_overview": str(draft.get("ai_overview") or "").strip(),
         "fund_radar": fund_radar,
         "items": valid_items,
         "github_hot": valid_github,
@@ -370,7 +378,8 @@ def build_fallback_brief(
                         "title": it["title"],
                         "summary": (it.get("summary") or "暂无简介")[:120],
                         "detail": it.get("summary") or "当前为未接入 DeepSeek API 的原始信源直出预览模式。",
-                        "why_it_matters": "配置 DEEPSEEK_API_KEY 后将自动生成完整中文精读与基金影响解读。",
+                        "ai_analysis": "",
+                        "why_it_matters": "配置 DEEPSEEK_API_KEY 后将自动生成完整中文精读与 AI 解析看法。",
                         "importance": 3 if len(picked) < 2 else (2 if len(picked) < 7 else 1),
                         "source_name": it.get("source", ""),
                         "url": it["url"],
@@ -417,6 +426,7 @@ def build_fallback_brief(
     brief = {
         "headline": f"【直出预览】{slot_cfg['label']}已抓取 {fetched['stats']['ok_sources']}/{fetched['stats']['total_sources']} 个信源",
         "tldr": tldr,
+        "ai_overview": "",
         "fund_radar": {
             "stance": "中性观望",
             "summary": "当前为本地无 Key 降级模式，已真实抓回中美政经、科技与半导体原始信源；填入 DEEPSEEK_API_KEY 后会自动提炼中文基金催化与风险判断。",
