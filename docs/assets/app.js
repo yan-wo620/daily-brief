@@ -36,7 +36,9 @@
     filterBar: document.getElementById("filterBar"),
     btnToggleAll: document.getElementById("btnToggleAll"),
     newsList: document.getElementById("newsList"),
+    bigtechSection: document.getElementById("bigtechSection"),
     bigtechList: document.getElementById("bigtechList"),
+    githubSection: document.getElementById("githubSection"),
     githubList: document.getElementById("githubList"),
     deepNoteSection: document.getElementById("deepNoteSection"),
     deepNoteBody: document.getElementById("deepNoteBody"),
@@ -508,10 +510,28 @@
     els.filterBar.addEventListener("click", (ev) => {
       const btn = ev.target.closest(".filter-pill");
       if (!btn) return;
-      state.filter = btn.dataset.filter;
+      const target = btn.dataset.filter;
+      state.filter = target;
       els.filterBar.querySelectorAll(".filter-pill").forEach((el) => {
         el.classList.toggle("active", el === btn);
       });
+      if (target === "jump-github") {
+        els.newsList.classList.add("hidden");
+        els.bigtechSection.classList.add("hidden");
+        els.githubSection.classList.remove("hidden");
+        els.githubSection.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        return;
+      }
+      if (target === "jump-bigtech") {
+        els.newsList.classList.add("hidden");
+        els.githubSection.classList.add("hidden");
+        els.bigtechSection.classList.remove("hidden");
+        els.bigtechSection.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        return;
+      }
+      els.newsList.classList.remove("hidden");
+      els.bigtechSection.classList.remove("hidden");
+      els.githubSection.classList.remove("hidden");
       renderNewsList();
     });
 
