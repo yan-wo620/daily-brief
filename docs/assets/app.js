@@ -2,12 +2,20 @@
   const BOOKMARK_KEY = "daily_brief_bookmarks_v1";
   const INSTALL_DISMISS_KEY = "daily_brief_install_dismissed";
 
+  const LEVEL_META = {
+    3: { label: "重大", dotClass: "dot-red" },
+    2: { label: "关注", dotClass: "dot-orange" },
+    1: { label: "常规", dotClass: "dot-green" }
+  };
+
   const state = {
     index: [],
     current: null,
     selectedDate: "",
     selectedSlot: "",
     filter: "all",
+    expandedIds: new Set(),
+    allExpanded: false,
     bookmarks: loadBookmarks(),
     deferredPrompt: null
   };
@@ -24,6 +32,7 @@
     fundSummary: document.getElementById("fundSummary"),
     fundWatchPoints: document.getElementById("fundWatchPoints"),
     filterBar: document.getElementById("filterBar"),
+    btnToggleAll: document.getElementById("btnToggleAll"),
     newsList: document.getElementById("newsList"),
     bigtechList: document.getElementById("bigtechList"),
     githubList: document.getElementById("githubList"),
@@ -79,6 +88,8 @@
     } else {
       state.bookmarks.unshift({
         title: item.title,
+        summary: item.detail || item.summary || "",
+        why: item.why_it_matters || "",
         url: item.url,
         source: item.source_name || "",
         tag: item.tag || "",
@@ -108,6 +119,13 @@
       .replace(/"/g, "&quot;");
   }
 
+  function normalizeLevel(val) {
+    const n = Number(val);
+    if (n >= 3) return 3;
+    if (n === 2) return 2;
+    return 1;
+  }
+
   async function fetchJson(path) {
     const sep = path.includes("?") ? "&" : "?";
     const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
@@ -131,14 +149,14 @@
         const latest = await fetchJson("./data/latest.json");
         renderEdition(latest);
       }
-    } catch (err) {
+    } catch {
       try {
         const latest = await fetchJson("./data/latest.json");
         renderEdition(latest);
       } catch {
         els.headline.textContent = "暂时无法加载简报数据";
         els.updatedMeta.textContent = "请检查网络或确认 GitHub Actions 已成功运行";
-        els.newsList.innerHTML = `<div class="empty-state">尚未生成任何简报数据（docs/data/latest.json 不存在）。</div>`;
+        els.newsList.innerHTML = `<div class="empty-state">尚未生成任何简报数据。</div>`;
       }
     }
   }
@@ -164,6 +182,9 @@
   async function loadEdition(date, slot, directFile) {
     state.selectedDate = date;
     state.selectedSlot = slot;
+    state.expandedIds.clear();
+    state.allExpanded = false;
+    els.btnToggleAll.textContent = "全部展开";
     if (els.dateSelect.value !== date) els.dateSelect.value = date;
     updateSlotButtons();
 
@@ -209,7 +230,6 @@
       .map((line) => `<li>${escapeHtml(line)}</li>`)
       .join("");
 
-    // Fund Radar
     const radar = data.fund_radar || {};
     const stance = radar.stance || "中性观望";
     els.fundStance.textContent = stance;
@@ -228,47 +248,66 @@
     renderStatus(data);
   }
 
-  function renderNewsList() {
-    if (!state.current) return;
-    const items = state.current.items || [];
-    const filtered = items.filter((it) => {
+  function getFilteredItems() {
+    if (!state.current) return [];
+    const items = [...(state.current.items || [])];
+    // Sort by importance descending (Red -> Orange -> Green) so top priorities sit first
+    items.sort((a, b) => normalizeLevel(b.importance) - normalizeLevel(a.importance));
+    return items.filter((it) => {
       if (state.filter === "all") return true;
-      if (state.filter === "high") return Number(it.importance) >= 3;
+      if (state.filter === "imp-3") return normalizeLevel(it.importance) === 3;
+      if (state.filter === "imp-2") return normalizeLevel(it.importance) === 2;
+      if (state.filter === "imp-1") return normalizeLevel(it.importance) === 1;
       return it.category === state.filter;
     });
+  }
+
+  function renderNewsList() {
+    const filtered = getFilteredItems();
 
     if (filtered.length === 0) {
-      els.newsList.innerHTML = `<div class="empty-state">当前筛选条件下暂无条目，可切换到「全部」。</div>`;
+      els.newsList.innerHTML = `<div class="empty-state">当前筛选条件下暂无卡片，可切换到「全部」。</div>`;
       return;
     }
 
     els.newsList.innerHTML = filtered
       .map((it) => {
+        const level = normalizeLevel(it.importance);
+        const meta = LEVEL_META[level];
+        const expanded = state.expandedIds.has(it.id);
         const saved = isBookmarked(it.url);
-        const impHigh = Number(it.importance) >= 3;
+        const fullText = (it.detail && it.detail.trim()) ? it.detail.trim() : (it.summary || "");
         return `
-          <article class="news-card ${impHigh ? "imp-3" : ""}">
-            <div class="news-meta">
-              <div class="news-tags">
-                ${impHigh ? `<span class="tag-pill high">重点</span>` : ""}
-                <span class="tag-pill">${escapeHtml(it.tag || it.category_label)}</span>
+          <article class="news-card level-${level} ${expanded ? "expanded" : ""}" data-card-id="${escapeHtml(it.id)}">
+            <button class="card-trigger" data-toggle-card="${escapeHtml(it.id)}" type="button" aria-expanded="${expanded}">
+              <div class="news-meta">
+                <div class="news-tags">
+                  <span class="level-badge level-${level}"><span class="dot ${meta.dotClass}"></span>${meta.label}</span>
+                  <span class="tag-pill">${escapeHtml(it.tag || it.category_label)}</span>
+                </div>
+                <span class="meta-right">
+                  <span class="source-label">${escapeHtml(it.source_name || "")}</span>
+                  <svg class="icon chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </span>
               </div>
-              <span class="source-label">${escapeHtml(it.source_name || "")}</span>
-            </div>
-            <h4 class="news-title">${escapeHtml(it.title)}</h4>
-            <p class="news-summary">${escapeHtml(it.summary)}</p>
-            ${it.why_it_matters ? `<p class="news-why"><strong>关注点</strong>${escapeHtml(it.why_it_matters)}</p>` : ""}
-            <div class="news-actions">
-              <a class="link-btn" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">
-                <span>阅读原文</span>
-                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-              <div class="action-group">
-                <button class="mini-btn" data-copy-id="${escapeHtml(it.id)}" type="button">复制</button>
-                <button class="mini-btn ${saved ? "saved" : ""}" data-save-id="${escapeHtml(it.id)}" type="button">
-                  <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
-                  <span>${saved ? "已藏" : "收藏"}</span>
-                </button>
+              <h4 class="news-title">${escapeHtml(it.title)}</h4>
+              <p class="news-brief">${escapeHtml(it.summary || fullText)}</p>
+            </button>
+            <div class="card-body">
+              <div class="detail-block">${escapeHtml(fullText)}</div>
+              ${it.why_it_matters ? `<p class="news-why"><strong>关注点</strong>${escapeHtml(it.why_it_matters)}</p>` : ""}
+              <div class="news-actions">
+                <a class="link-btn" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">
+                  <span>源链接</span>
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <div class="action-group">
+                  <button class="mini-btn" data-copy-id="${escapeHtml(it.id)}" type="button">复制</button>
+                  <button class="mini-btn ${saved ? "saved" : ""}" data-save-id="${escapeHtml(it.id)}" type="button">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
+                    <span>${saved ? "已藏" : "收藏"}</span>
+                  </button>
+                </div>
               </div>
             </div>
           </article>
@@ -284,15 +323,30 @@
     }
     els.bigtechList.innerHTML = list
       .map(
-        (x) => `
-        <a class="compact-item" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">
-          <div class="compact-top">
-            <span class="compact-kicker">${escapeHtml(x.company)} · ${escapeHtml(x.kind)}</span>
-            <span class="source-label">${escapeHtml(x.source_name || "")}</span>
+        (x, i) => `
+        <div class="compact-card" data-compact-card="bt-${i}">
+          <button class="compact-trigger" type="button">
+            <div class="compact-top">
+              <span class="compact-kicker">${escapeHtml(x.company)} · ${escapeHtml(x.kind)}</span>
+              <span class="meta-right">
+                <span class="source-label">${escapeHtml(x.source_name || "")}</span>
+                <svg class="icon chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+            <h4 class="compact-title">${escapeHtml(x.title)}</h4>
+            <p class="compact-desc compact-desc-preview">${escapeHtml(x.detail)}</p>
+          </button>
+          <div class="card-body">
+            <p class="compact-desc">${escapeHtml(x.detail)}</p>
+            <div class="news-actions">
+              <a class="link-btn" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">
+                <span>源链接</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button class="mini-btn" data-copy-text="${escapeHtml(`${x.company} · ${x.title}\n${x.detail}`)}" type="button">复制</button>
+            </div>
           </div>
-          <h4 class="compact-title">${escapeHtml(x.title)}</h4>
-          <p class="compact-desc">${escapeHtml(x.detail)}</p>
-        </a>
+        </div>
       `
       )
       .join("");
@@ -305,14 +359,29 @@
     }
     els.githubList.innerHTML = list
       .map(
-        (g) => `
-        <a class="compact-item" href="${escapeHtml(g.url)}" target="_blank" rel="noopener noreferrer">
-          <div class="compact-top">
-            <span class="compact-kicker">${escapeHtml(g.repo)}</span>
-            <span class="compact-stat">${escapeHtml([g.language, g.stars_today].filter(Boolean).join(" · "))}</span>
+        (g, i) => `
+        <div class="compact-card" data-compact-card="gh-${i}">
+          <button class="compact-trigger" type="button">
+            <div class="compact-top">
+              <span class="compact-kicker repo">${escapeHtml(g.repo)}</span>
+              <span class="meta-right">
+                <span class="compact-stat">${escapeHtml([g.language, g.stars_today].filter(Boolean).join(" · "))}</span>
+                <svg class="icon chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+            <p class="compact-desc compact-desc-preview">${escapeHtml(g.pitch)}</p>
+          </button>
+          <div class="card-body">
+            <p class="compact-desc">${escapeHtml(g.pitch)}</p>
+            <div class="news-actions">
+              <a class="link-btn" href="${escapeHtml(g.url)}" target="_blank" rel="noopener noreferrer">
+                <span>打开 GitHub</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button class="mini-btn" data-copy-text="${escapeHtml(`${g.repo} (${g.url})\n${g.pitch}`)}" type="button">复制</button>
+            </div>
           </div>
-          <p class="compact-desc">${escapeHtml(g.pitch)}</p>
-        </a>
+        </div>
       `
       )
       .join("");
@@ -325,14 +394,29 @@
     }
     els.deepNoteSection.classList.remove("hidden");
     els.deepNoteBody.innerHTML = `
-      <a class="compact-item" href="${escapeHtml(note.url)}" target="_blank" rel="noopener noreferrer">
-        <div class="compact-top">
-          <span class="compact-kicker">慢读 / 排雷视角</span>
-          <span class="source-label">${escapeHtml(note.source_name || "")}</span>
+      <div class="compact-card expanded">
+        <button class="compact-trigger" type="button">
+          <div class="compact-top">
+            <span class="compact-kicker">慢读 / 排雷视角</span>
+            <span class="meta-right">
+              <span class="source-label">${escapeHtml(note.source_name || "")}</span>
+              <svg class="icon chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </div>
+          <h4 class="compact-title">${escapeHtml(note.title)}</h4>
+          <p class="compact-desc compact-desc-preview">${escapeHtml(note.takeaway)}</p>
+        </button>
+        <div class="card-body">
+          <p class="compact-desc">${escapeHtml(note.takeaway)}</p>
+          <div class="news-actions">
+            <a class="link-btn" href="${escapeHtml(note.url)}" target="_blank" rel="noopener noreferrer">
+              <span>源链接</span>
+              <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+            <button class="mini-btn" data-copy-text="${escapeHtml(`${note.title}\n${note.takeaway}`)}" type="button">复制</button>
+          </div>
         </div>
-        <h4 class="compact-title">${escapeHtml(note.title)}</h4>
-        <p class="compact-desc">${escapeHtml(note.takeaway)}</p>
-      </a>
+      </div>
     `;
   }
 
@@ -349,25 +433,36 @@
 
   function renderBookmarkDrawer() {
     if (!state.bookmarks.length) {
-      els.bookmarkList.innerHTML = `<div class="empty-state">还没有收藏条目，看到值得回看的文章或开源项目可以点「收藏」。</div>`;
+      els.bookmarkList.innerHTML = `<div class="empty-state">还没有收藏条目，展开任意小卡片点「收藏」即可离线回看。</div>`;
       return;
     }
     els.bookmarkList.innerHTML = state.bookmarks
       .map(
         (b, i) => `
-        <div class="compact-item">
+        <div class="bm-item">
           <div class="compact-top">
-            <span class="compact-kicker">${escapeHtml(b.tag || b.source || "收藏")}</span>
+            <span class="compact-kicker">${escapeHtml(b.tag || b.source || "收藏")} · ${escapeHtml(b.savedAt || "")}</span>
             <button class="mini-btn" data-remove-bm="${i}" type="button">移除</button>
           </div>
-          <a href="${escapeHtml(b.url)}" target="_blank" rel="noopener noreferrer">
-            <h4 class="compact-title">${escapeHtml(b.title)}</h4>
-            <p class="compact-desc">${escapeHtml(b.source)} · ${escapeHtml(b.savedAt || "")}</p>
-          </a>
+          <h4 class="compact-title">${escapeHtml(b.title)}</h4>
+          ${b.summary ? `<p class="compact-desc">${escapeHtml(b.summary)}</p>` : ""}
+          ${b.why ? `<p class="news-why"><strong>关注点</strong>${escapeHtml(b.why)}</p>` : ""}
+          <div class="news-actions">
+            <a class="link-btn" href="${escapeHtml(b.url)}" target="_blank" rel="noopener noreferrer">源链接</a>
+            <span class="source-label">${escapeHtml(b.source || "")}</span>
+          </div>
         </div>
       `
       )
       .join("");
+  }
+
+  function copyText(txt) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(() => showToast("已复制到剪贴板"));
+    } else {
+      showToast("当前浏览器不支持自动复制");
+    }
   }
 
   function bindEvents() {
@@ -396,7 +491,31 @@
       renderNewsList();
     });
 
+    els.btnToggleAll.addEventListener("click", () => {
+      const items = getFilteredItems();
+      state.allExpanded = !state.allExpanded;
+      if (state.allExpanded) {
+        items.forEach((it) => state.expandedIds.add(it.id));
+        els.btnToggleAll.textContent = "全部收起";
+      } else {
+        state.expandedIds.clear();
+        els.btnToggleAll.textContent = "全部展开";
+      }
+      renderNewsList();
+    });
+
     els.newsList.addEventListener("click", (ev) => {
+      const toggleBtn = ev.target.closest("[data-toggle-card]");
+      if (toggleBtn) {
+        const id = toggleBtn.dataset.toggleCard;
+        if (state.expandedIds.has(id)) {
+          state.expandedIds.delete(id);
+        } else {
+          state.expandedIds.add(id);
+        }
+        renderNewsList();
+        return;
+      }
       const saveBtn = ev.target.closest("[data-save-id]");
       if (saveBtn && state.current) {
         const item = (state.current.items || []).find((x) => x.id === saveBtn.dataset.saveId);
@@ -406,11 +525,27 @@
       const copyBtn = ev.target.closest("[data-copy-id]");
       if (copyBtn && state.current) {
         const item = (state.current.items || []).find((x) => x.id === copyBtn.dataset.copyId);
-        if (item && navigator.clipboard) {
-          const txt = `${item.title}\n${item.summary}\n关注点：${item.why_it_matters || ""}\n来源：${item.url}`;
-          navigator.clipboard.writeText(txt).then(() => showToast("已复制摘要与链接"));
+        if (item) {
+          const body = item.detail || item.summary || "";
+          copyText(`${item.title}\n${body}\n关注点：${item.why_it_matters || ""}\n来源：${item.source_name || ""}`);
         }
       }
+    });
+
+    // Delegate compact card expand/collapse and copy for BigTech, GitHub, DeepNote
+    [els.bigtechList, els.githubList, els.deepNoteBody].forEach((container) => {
+      container.addEventListener("click", (ev) => {
+        const cp = ev.target.closest("[data-copy-text]");
+        if (cp) {
+          copyText(cp.dataset.copyText || "");
+          return;
+        }
+        const trig = ev.target.closest(".compact-trigger");
+        if (trig) {
+          const card = trig.closest(".compact-card");
+          if (card) card.classList.toggle("expanded");
+        }
+      });
     });
 
     els.btnRefresh.addEventListener("click", async () => {
@@ -443,7 +578,6 @@
       }
     });
 
-    // Android Chrome PWA install prompt
     window.addEventListener("beforeinstallprompt", (ev) => {
       ev.preventDefault();
       state.deferredPrompt = ev;

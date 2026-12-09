@@ -126,7 +126,7 @@ def parse_rss_or_atom(xml_bytes: bytes, source_name: str, limit: int = 8) -> lis
                     link = guid
             summary = clean_text(
                 _child_text(node, "description", "encoded", "summary"),
-                320,
+                600,
             )
             pub = parse_datetime_iso(_child_text(node, "pubdate", "date", "published"))
             if title and link:
@@ -153,7 +153,7 @@ def parse_rss_or_atom(xml_bytes: bytes, source_name: str, limit: int = 8) -> lis
                         link = href
                         if rel == "alternate":
                             break
-            summary = clean_text(_child_text(entry, "summary", "content"), 320)
+            summary = clean_text(_child_text(entry, "summary", "content"), 600)
             pub = parse_datetime_iso(_child_text(entry, "published", "updated"))
             if title and link:
                 items.append(

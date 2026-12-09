@@ -1,4 +1,4 @@
-const CACHE_NAME = "daily-brief-v1";
+const CACHE_NAME = "daily-brief-v2";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
@@ -29,7 +29,6 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  // Network-first for JSON data so new 06:00 / 13:00 / 20:00 editions appear immediately
   if (url.pathname.includes("/data/")) {
     event.respondWith(
       fetch(req)
@@ -45,19 +44,15 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stale-while-revalidate for static shell
   event.respondWith(
-    caches.match(req).then((cached) => {
-      const networkFetch = fetch(req)
-        .then((res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
-          }
-          return res;
-        })
-        .catch(() => cached);
-      return cached || networkFetch;
-    })
+    fetch(req)
+      .then((res) => {
+        if (res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+        }
+        return res;
+      })
+      .catch(() => caches.match(req))
   );
 });

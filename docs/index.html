@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#0B0D10" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="color-scheme" content="light" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <title>全球要闻 · 个人简报</title>
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
@@ -92,15 +92,23 @@
         <div class="watch-points" id="fundWatchPoints"></div>
       </section>
 
-      <nav class="filter-bar" id="filterBar" aria-label="栏目筛选">
-        <button class="filter-pill active" data-filter="all" type="button">全部</button>
-        <button class="filter-pill" data-filter="high" type="button">高优先级</button>
-        <button class="filter-pill" data-filter="us_journalists" type="button">美国与记者</button>
-        <button class="filter-pill" data-filter="china_macro_fund" type="button">中国与基金</button>
-        <button class="filter-pill" data-filter="world" type="button">世界大事</button>
-        <button class="filter-pill" data-filter="ai_github" type="button">AI与开源</button>
-        <button class="filter-pill" data-filter="bigtech_deals" type="button">大厂与额度</button>
-      </nav>
+      <div class="list-toolbar">
+        <nav class="filter-bar" id="filterBar" aria-label="栏目与重要程度筛选">
+          <button class="filter-pill active" data-filter="all" type="button">全部</button>
+          <button class="filter-pill filter-red" data-filter="imp-3" type="button"><span class="dot dot-red"></span>重大</button>
+          <button class="filter-pill filter-orange" data-filter="imp-2" type="button"><span class="dot dot-orange"></span>关注</button>
+          <button class="filter-pill filter-green" data-filter="imp-1" type="button"><span class="dot dot-green"></span>常规</button>
+          <button class="filter-pill" data-filter="us_journalists" type="button">美国与记者</button>
+          <button class="filter-pill" data-filter="china_macro_fund" type="button">中国与基金</button>
+          <button class="filter-pill" data-filter="world" type="button">世界大事</button>
+          <button class="filter-pill" data-filter="ai_github" type="button">AI与开源</button>
+          <button class="filter-pill" data-filter="bigtech_deals" type="button">大厂与额度</button>
+        </nav>
+        <div class="legend-row">
+          <span class="legend-hint">点击小卡片展开全文，无需跳外网</span>
+          <button class="text-btn" id="btnToggleAll" type="button">全部展开</button>
+        </div>
+      </div>
 
       <section class="news-list" id="newsList" aria-live="polite"></section>
 

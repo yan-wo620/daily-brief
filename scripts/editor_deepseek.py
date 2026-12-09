@@ -63,7 +63,7 @@ def build_prompt_payload(
                 "published_at": it.get("published_at", ""),
                 "extra": it.get("extra", {}),
             }
-            summary_snippet = it.get("summary", "")[:220]
+            summary_snippet = it.get("summary", "")[:420]
             lines.append(
                 f"- [{cid}] ({it.get('source', '')}) {it['title']}\n"
                 f"  摘要: {summary_snippet}\n"
@@ -112,8 +112,9 @@ def build_prompt_payload(
       "category": "us_journalists | china_macro_fund | world | ai_github | bigtech_deals",
       "tag": "2-5字标签，如：顶级记者 / 美联储 / 国内政策 / 半导体催化 / CEO发言 / 额度政策 / 国际局势 / AI动向",
       "title": "精准中文标题（28字以内，直奔主题）",
-      "summary": "2-3句中文事实提炼，交代时间/主体/关键数字或措辞变化",
-      "why_it_matters": "1句直白判断：为什么值得关注，或对科技/半导体基金、AI工具的影响",
+      "summary": "小卡片折叠态简介：1-2句凝练中文（45字以内），让人扫一眼就懂发生了什么",
+      "detail": "小卡片点击展开后的站内完整精读（120-220字中文）：基于素材交代完整背景、关键主体、具体数字/措辞变化与事件脉络，确保读者不点开外网原链接也能彻底看懂（绝不编造素材里没有的细节）",
+      "why_it_matters": "1-2句直白判断：为什么值得关注，或对A股科技/AI/半导体基金、日常AI工具的具体影响",
       "importance": 3
     }}
   ],
@@ -143,10 +144,14 @@ def build_prompt_payload(
 }}
 
 要求：
-1. `importance` 取值 1-3（3 为最高优先级，本期最多 3 条标 3）。
-2. `github_hot` 严格从 `ai_github` 里的 GitHub Trending 素材中挑选最多 3 个最有实用或技术价值的开源项目。
-3. `bigtech_watch` 严格从素材中挑选 0-4 条涉及 Google / Nvidia / OpenAI / Anthropic / Meta / Microsoft 的 CEO 发言、优惠政策、定价或额度重置动态，没有就返回 `[]`。
-4. 所有 `ref_id` 必须严格是下方素材列表里真实存在的 `[Cxxx]`。{dedup_block}
+1. `importance` 严格区分 3 档并合理分布（不要全给同一级）：
+   - `3`（红色·重大）：真正影响全球格局、美联储/央行政策、中美重大博弈、科技/半导体主线大变动的事件，每期 2-3 条。
+   - `2`（橙色·关注）：重要行业进展、大厂 CEO 关键发言、重要额度/定价变化或值得跟进的记者深度报道，每期 4-5 条。
+   - `1`（绿色·常规）：背景补充、常规开源/技术动态或次级参考信息，每期 2-4 条。
+2. 读者在国内手机上经常打不开外媒原网页，因此 `detail` 必须尽量写扎实、信息完整、逻辑清楚，做到“展开小卡片即可看懂全貌，免去跳转原网页”。
+3. `github_hot` 严格从 `ai_github` 里的 GitHub Trending 素材中挑选最多 3 个最有实用或技术价值的开源项目。
+4. `bigtech_watch` 严格从素材中挑选 0-4 条涉及 Google / Nvidia / OpenAI / Anthropic / Meta / Microsoft 的 CEO 发言、优惠政策、定价或额度重置动态，没有就返回 `[]`。
+5. 所有 `ref_id` 必须严格是下方素材列表里真实存在的 `[Cxxx]`。{dedup_block}
 
 ## 本时段抓取的原始素材：
 {"".join(lines)}
@@ -262,6 +267,7 @@ def hydrate_and_validate(
                 "tag": str(raw.get("tag") or CATEGORY_META.get(cat, "要闻"))[:10],
                 "title": str(raw.get("title") or src["title"]).strip(),
                 "summary": str(raw.get("summary") or src["summary"]).strip(),
+                "detail": str(raw.get("detail") or raw.get("summary") or src["summary"]).strip(),
                 "why_it_matters": str(raw.get("why_it_matters") or "").strip(),
                 "importance": imp,
                 "source_name": src["source"],
@@ -362,9 +368,10 @@ def build_fallback_brief(
                         "category_label": CATEGORY_META.get(g, g),
                         "tag": CATEGORY_META.get(g, "要闻"),
                         "title": it["title"],
-                        "summary": it.get("summary") or "点击原文查看完整报道。",
-                        "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
-                        "importance": 3 if len(picked) < 2 else 2,
+                        "summary": (it.get("summary") or "暂无简介")[:120],
+                        "detail": it.get("summary") or "当前为未接入 DeepSeek API 的原始信源直出预览模式。",
+                        "why_it_matters": "配置 DEEPSEEK_API_KEY 后将自动生成完整中文精读与基金影响解读。",
+                        "importance": 3 if len(picked) < 2 else (2 if len(picked) < 7 else 1),
                         "source_name": it.get("source", ""),
                         "url": it["url"],
                         "published_at": it.get("published_at", ""),
