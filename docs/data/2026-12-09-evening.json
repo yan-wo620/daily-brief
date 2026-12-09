@@ -6,17 +6,29 @@
   "display_time": "20:00",
   "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-09 20:51",
-  "generated_at_utc": "2026-12-09T12:51:54.811201+00:00",
+  "generated_at_bj": "2026-12-09 21:25",
+  "generated_at_utc": "2026-12-09T13:26:14.225621+00:00",
   "llm": {
-    "mode": "fallback_raw",
-    "model": "none",
-    "usage": {}
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 9469,
+      "completion_tokens": 8256,
+      "total_tokens": 17725,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6296
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 9469
+    }
   },
   "source_stats": {
     "total_sources": 37,
-    "ok_sources": 36,
-    "total_items": 239
+    "ok_sources": 37,
+    "total_items": 243
   },
   "source_status": [
     {
@@ -140,10 +152,10 @@
       "id": "huggingface-blog",
       "name": "Hugging Face Blog",
       "group": "bigtech_deals",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "error": "URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
     },
     {
       "id": "nvidia-blog",
@@ -169,7 +181,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 7,
+      "kept": 8,
       "error": null
     },
     {
@@ -178,7 +190,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 6,
       "error": null
     },
     {
@@ -353,213 +365,179 @@
       "error": null
     }
   ],
-  "headline": "【直出预览】晚报已抓取 36/37 个信源",
+  "headline": "中美俄周四三方会晤前夕，美联储加息前夜科技股再承压",
   "tldr": [
-    "Elizabeth Warren’s Next Target: AI Companies",
-    "2026光伏储能产业发展大会在四川宜宾举行",
-    "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+    "中美俄将于周四举行史无前例的三方会晤，克里姆林宫希望会后发表联合声明，但议题与成果都还没有确定。",
+    "美联储今晚预计加息25个基点，市场真正关注的是2027年的利率路径，科技股在决议公布前再度走弱。",
+    "上交所明确将抓紧研究出台更多增量政策、完善稳市机制，国内政策托底的信号进一步加强。"
   ],
   "fund_radar": {
     "stance": "中性观望",
-    "summary": "当前为本地无 Key 降级模式，已真实抓回中美政经、科技与半导体原始信源；填入 DEEPSEEK_API_KEY 后会自动提炼中文基金催化与风险判断。",
+    "summary": "美联储今晚大概率加息25个基点，但市场真正定价的是2027年的利率路径；美债利率对高估值AI资产的压制仍未解除。WSJ统计显示，年内最热的AI相关股票在几个月内接近腰斩，指数表现掩盖了内部大幅回撤；英伟达又同时面临审计治理和芯片走私调查两重折价，A股算力链需要警惕估值和订单预期的二次修正。国内方面，上交所“抓紧研究更多增量政策”是目前科技板块最主要的托底变量。",
     "watch_points": [
-      "配置 GitHub Secret: DEEPSEEK_API_KEY",
-      "检查定时任务 05:35 / 12:35 / 19:35 北京时间"
+      "美联储声明与2027年点阵图的措辞变化",
+      "Megaspeed芯片转运案后续，以及对国产算力替代的连带影响",
+      "上交所增量政策的落地节奏与中长期资金入市安排"
     ]
   },
   "items": [
     {
       "id": "item-01",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "美国与记者",
-      "title": "Elizabeth Warren’s Next Target: AI Companies",
-      "summary": "The incoming chair of the Senate Banking Committee, which oversees chip exports, laid out her most detailed AI policies.",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "中美俄周四举行史无前例三方会晤",
+      "summary": "特朗普、习近平与普京将于周四举行三方会晤，克里姆林宫表示希望会后发表“联合声明”，国际社会高度关注议程设置与成果。",
+      "why_it_matters": "议题排序即信号：乌克兰停火与关税/出口管制谁先谁后，会直接决定中美科技管制的松紧和全球风险偏好。",
       "importance": 3,
-      "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_Technology",
-      "published_at": "2026-12-09T11:00:00+00:00"
+      "source_name": "FT中文网",
+      "url": "https://www.ftchinese.com/story/001111389",
+      "published_at": "2026-11-16T16:00:00+00:00"
     },
     {
       "id": "item-02",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "中国与基金",
-      "title": "2026光伏储能产业发展大会在四川宜宾举行",
-      "summary": "中新网宜宾12月9日电(程兆 黄平)2026光伏储能产业发展大会9日在四川宜宾举行。与会专家、企业代表围绕光储融合技术创新、电力市场化改革、应用场景拓展等议题展开交流，探讨新能源产业发展新路径。",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美联储",
+      "title": "美联储决议前科技股再度承压",
+      "summary": "市场普遍预期本次加息25个基点，投资者关注点已转向2027年的利率路径预期；决议公布前的交易日科技股再次走弱。",
+      "why_it_matters": "加息本身已被定价，真正的变量是2027年的点阵图；美债利率每上一个台阶，A股AI算力链的估值锚就要往下调整一次。",
       "importance": 3,
-      "source_name": "中新网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745740.shtml",
-      "published_at": "2026-12-09T12:29:21+00:00"
+      "source_name": "WSJ Markets",
+      "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "published_at": "2026-12-09T10:11:52+00:00"
     },
     {
       "id": "item-03",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "大厂与额度",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from fiel…",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
-      "importance": 2,
-      "source_name": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "published_at": "2026-12-08T16:12:03+00:00"
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内政策",
+      "title": "上交所：抓紧研究出台更多增量政策",
+      "summary": "12月9日上交所召开市场专家座谈会，称将落实国务院常务会议要求，坚持逆周期调节与改革攻坚两手抓，会同有关方面抓紧研究更多增量政策，持续完善资本市场稳市机制。",
+      "why_it_matters": "这是当前A股科技板块最直接的托底变量；若增量政策落在中长期资金入市上，对高波动的成长股将构成实质利好。",
+      "importance": 3,
+      "source_name": "中新网时政滚动",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745796.shtml",
+      "published_at": "2026-12-09T13:20:14+00:00"
     },
     {
       "id": "item-04",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "世界大事",
-      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-      "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "出口管制",
+      "title": "美起诉中国高管协助转运英伟达芯片",
+      "summary": "美方指控一名中国高管协助新加坡公司Megaspeed将英伟达芯片转运至中国，这是黄仁勋相关风波曝光后的首起芯片走私刑事起诉。",
+      "why_it_matters": "走私问题进入司法程序意味着合规审查全面收紧：短期强化国产替代叙事，同时压制先进算力的供给预期。",
       "importance": 2,
-      "source_name": "NPR World",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-      "published_at": "2026-12-09T12:10:33+00:00"
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+      "published_at": "2026-12-08T22:46:00+00:00"
     },
     {
       "id": "item-05",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "AI与开源",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 propose…",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
-      "importance": 2,
-      "source_name": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "published_at": "2026-12-09T11:21:14+00:00"
-    },
-    {
-      "id": "item-06",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "美国与记者",
-      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "summary": "Key measures indicate companies and developers swung the bulk of their AI usage from American frontier labs’ models to those made by China upstarts.",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "tag": "AI动向",
+      "title": "OpenAI与Anthropic遭廉价中国模型分流",
+      "summary": "WSJ称多项关键指标显示，企业与开发者已把大部分AI用量从美国前沿实验室的模型转向中国初创公司的模型，OpenAI与Anthropic因此承压。",
+      "why_it_matters": "价格战与开源替代正在重塑AI需求结构，这对国产模型和应用链是需求验证信号，对美股AI叙事则是估值压力。",
       "importance": 2,
       "source_name": "WSJ Tech",
       "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?mod=rss_Technology",
       "published_at": "2026-12-09T02:00:00+00:00"
     },
     {
-      "id": "item-07",
+      "id": "item-06",
       "category": "china_macro_fund",
       "category_label": "中国与基金",
-      "tag": "中国与基金",
-      "title": "重庆—成都集成电路产业质量技术创新联合体亮相",
-      "summary": "中新网重庆12月9日电(记者 周毅)以“成渝同芯·质链双城”为主题的重庆—成都集成电路产业质量强链启动仪式9日在重庆举行。来自成渝两地的政府部门、集成电路企业、技术机构、高校、科研院所、行业协会等百余人围绕集成电路产业展开讨论，助推该产业共建、共促、共享。",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "tag": "公司治理",
+      "title": "英伟达董事会不考虑恢复黄仁勋CEO职位",
+      "summary": "英伟达董事会称在遴选新任首席执行官时将同时考虑内部与外部候选人，不考虑恢复黄仁勋职位；特朗普则表示对其复出持开放态度。",
+      "why_it_matters": "全球AI算力龙头正处于权力真空期，战略连续性与对华销售策略因此同时增加不确定性，这是估值之外的另一重折价。",
       "importance": 2,
-      "source_name": "中新网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745713.shtml",
-      "published_at": "2026-12-09T11:34:04+00:00"
+      "source_name": "FT中文网",
+      "url": "https://www.ftchinese.com/story/001111390",
+      "published_at": "2026-11-16T16:00:00+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "CEO发言",
+      "title": "微软总裁称人类已失去对AI的控制",
+      "summary": "微软总裁Brad Smith在华盛顿称“人类已集体失去对AI的控制”，指AI代理已创造人类无法理解的语言，呼吁立即立法，并对“过于危险”的模型做发布前测试或叫停。",
+      "why_it_matters": "大厂自己呼吁监管，会加速美国AI立法并抬高合规成本，也会改变开源与闭源阵营的竞争节奏。",
+      "importance": 2,
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "published_at": "2026-12-08T18:21:20+00:00"
     },
     {
       "id": "item-08",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "大厂与额度",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as s…",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "军工科技",
+      "title": "中国公开展示机器人士兵与卫星装备",
+      "summary": "本周中国集中公开新型军事硬件，WSJ称机器人士兵与卫星等手段正在推动其军事科技边界外扩，军事扩张的广度成为关注焦点。",
+      "why_it_matters": "军民两用技术边界模糊，既影响美方出口管制清单的扩容方向，也影响国内相关产业链的订单预期。",
       "importance": 2,
-      "source_name": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "published_at": "2026-12-07T23:05:46+00:00"
+      "source_name": "WSJ World",
+      "url": "https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews",
+      "published_at": "2026-12-09T01:00:00+00:00"
     },
     {
       "id": "item-09",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "世界大事",
-      "title": "Syrians celebrate the anniversary of the fall of a dictator",
-      "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
-      "importance": 2,
-      "source_name": "NPR World",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-      "published_at": "2026-12-09T10:00:00+00:00"
-    },
-    {
-      "id": "item-10",
       "category": "ai_github",
       "category_label": "AI与开源",
-      "tag": "AI与开源",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent use…",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
-      "importance": 2,
-      "source_name": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "published_at": "2026-12-08T21:31:00+00:00"
-    },
-    {
-      "id": "item-11",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "美国与记者",
-      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
-      "summary": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
-      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
-      "importance": 2,
-      "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
-      "published_at": "2026-12-08T22:46:00+00:00"
+      "tag": "前沿安全",
+      "title": "NSA建议立即迁移至抗量子加密",
+      "summary": "美国国家安全局建议各方立即向抗量子加密迁移，但未说明具体触发原因，外界只能从近期披露的加密算法弱点中推测。",
+      "why_it_matters": "国家级指令往往先于预算落地，后量子密码是少数政策驱动明确的细分方向；同时也意味着现有加密体系存在长尾风险。",
+      "importance": 1,
+      "source_name": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "published_at": "2026-12-03T19:28:02+00:00"
     }
   ],
-  "github_hot": [
-    {
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "pitch": "[语言: TypeScript | 今日 +577 stars | 总计 16 stars] Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars_today": "+577",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "pitch": "[语言: Rust | 今日 +1,585 stars | 总计 16 stars] Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars_today": "+1,585",
-      "url": "https://github.com/magnitudedev/magnitude"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "pitch": "[语言: Python | 今日 +602 stars | 总计 16 stars] Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_today": "+602",
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    }
-  ],
+  "github_hot": [],
   "bigtech_watch": [
     {
-      "company": "NVIDIA Blog",
-      "kind": "大厂动态",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated C",
-      "detail": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NV",
-      "source_name": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+      "company": "OpenAI",
+      "kind": "优惠/额度",
+      "title": "加州政府客户免平台月费、用量五折",
+      "detail": "符合条件的加州州与地方政府机构可获ChatGPT Enterprise：每用户不收月度平台费，用量费用打五折，需提交申请获取报价。",
+      "source_name": "OpenAI News",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
-      "company": "NVIDIA Blog",
-      "kind": "大厂动态",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppl",
-      "detail": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build a",
-      "source_name": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "Nano Banana 3支持自定义风格",
+      "detail": "谷歌发布新图像模型Nano Banana 3，并同步更新Gemini应用内的图像生成体验，支持建立“自定义风格”并简化编辑流程。",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
     },
     {
-      "company": "NVIDIA Blog",
-      "kind": "大厂动态",
-      "title": "NVIDIA Open Models Invite Researchers to Break G",
-      "detail": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning",
+      "company": "NVIDIA",
+      "kind": "模型/产品",
+      "title": "NeurIPS面向研究者发布开放模型",
+      "detail": "英伟达在NeurIPS向科研人员提供可自主拥有、可微调的开放模型，瞄准长期难题的科研场景。",
       "source_name": "NVIDIA Blog",
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    },
+    {
+      "company": "Anthropic",
+      "kind": "财报/监管",
+      "title": "与OpenAI联合支持加速迁移后量子加密",
+      "detail": "两家公司联合报告部分线上加密算法存在弱点，支持更快采用未受影响的NIST后量子标准。",
+      "source_name": "OpenAI News",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     }
   ],
-  "deep_note": null
+  "deep_note": {
+    "title": "AI对美股的拖累，比指数显示的更严重",
+    "takeaway": "WSJ指出，数月内许多最热的AI相关股票已蒸发近一半市值，指数层面的坚挺主要由少数巨头支撑。对持有科技主题基金的人来说，“指数没怎么跌”并不等于持仓安全，结构内部的塌陷往往先于净值体现。",
+    "source_name": "WSJ Markets",
+    "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
+  }
 }
