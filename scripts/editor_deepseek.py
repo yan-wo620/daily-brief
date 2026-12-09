@@ -45,30 +45,50 @@ def build_prompt_payload(
     lines: list[str] = []
     idx = 1
 
+    def _add_item(gkey: str, it: dict[str, Any]) -> None:
+        nonlocal idx
+        cid = f"C{idx:03d}"
+        idx += 1
+        catalog[cid] = {
+            "id": cid,
+            "group": gkey,
+            "source_id": it.get("source_id", ""),
+            "title": it["title"],
+            "url": it["url"],
+            "summary": it.get("summary", ""),
+            "source": it.get("source", ""),
+            "published_at": it.get("published_at", ""),
+            "extra": it.get("extra", {}),
+        }
+        summary_snippet = it.get("summary", "")[:420]
+        lines.append(
+            f"- [{cid}] ({it.get('source', '')}) {it['title']}\n"
+            f"  摘要: {summary_snippet}\n"
+            f"  链接: {it['url']}"
+        )
+
+    # Always reserve a dedicated GitHub Trending section so Hacker News never crowds it out
+    gh_trending_items = [
+        it for it in grouped.get("ai_github", [])
+        if str(it.get("source_id", "")).startswith("github-trending")
+    ][:10]
+    if gh_trending_items:
+        lines.append("\n### 分类: github_trending (GitHub 今日热门开源 — 必须从中挑选 3 个写入 github_hot)")
+        for it in gh_trending_items:
+            _add_item("ai_github", it)
+
     for gkey in priority:
-        items = grouped.get(gkey, [])[: per_group_cap.get(gkey, 12)]
+        raw_items = grouped.get(gkey, [])
+        if gkey == "ai_github":
+            raw_items = [it for it in raw_items if not str(it.get("source_id", "")).startswith("github-trending")]
+        # Prefer fresher items first (keep undated items after dated ones)
+        sorted_items = sorted(raw_items, key=lambda x: x.get("published_at") or "", reverse=True)
+        items = sorted_items[: per_group_cap.get(gkey, 12)]
         if not items:
             continue
         lines.append(f"\n### 分类: {gkey} ({CATEGORY_META.get(gkey, gkey)})")
         for it in items:
-            cid = f"C{idx:03d}"
-            idx += 1
-            catalog[cid] = {
-                "id": cid,
-                "group": gkey,
-                "title": it["title"],
-                "url": it["url"],
-                "summary": it.get("summary", ""),
-                "source": it.get("source", ""),
-                "published_at": it.get("published_at", ""),
-                "extra": it.get("extra", {}),
-            }
-            summary_snippet = it.get("summary", "")[:420]
-            lines.append(
-                f"- [{cid}] ({it.get('source', '')}) {it['title']}\n"
-                f"  摘要: {summary_snippet}\n"
-                f"  链接: {it['url']}"
-            )
+            _add_item(gkey, it)
 
     dedup_block = ""
     if recent_titles:
@@ -282,11 +302,13 @@ def hydrate_and_validate(
         )
 
     valid_github: list[dict[str, Any]] = []
+    seen_gh_urls: set[str] = set()
     for raw in draft.get("github_hot", [])[:4]:
         ref_id = str(raw.get("ref_id", "")).strip()
         src = catalog.get(ref_id)
-        if not src or "github.com/" not in src["url"]:
+        if not src or "github.com/" not in src["url"] or src["url"] in seen_gh_urls:
             continue
+        seen_gh_urls.add(src["url"])
         extra = src.get("extra") or {}
         valid_github.append(
             {
@@ -298,6 +320,29 @@ def hydrate_and_validate(
                 "url": src["url"],
             }
         )
+
+    # Safety net: backfill from fetched GitHub Trending if model returned fewer than 3
+    if len(valid_github) < 3:
+        for src in catalog.values():
+            if not str(src.get("source_id", "")).startswith("github-trending"):
+                continue
+            if src["url"] in seen_gh_urls:
+                continue
+            seen_gh_urls.add(src["url"])
+            extra = src.get("extra") or {}
+            stars = str(extra.get("stars_today") or "").strip()
+            valid_github.append(
+                {
+                    "repo": str(extra.get("repo") or src["title"].replace("GitHub热榜: ", "")).strip(),
+                    "pitch": src["summary"],
+                    "ai_take": "",
+                    "language": str(extra.get("language") or "").strip(),
+                    "stars_today": f"+{stars}" if stars and not stars.startswith("+") else stars,
+                    "url": src["url"],
+                }
+            )
+            if len(valid_github) >= 3:
+                break
 
     valid_bigtech: list[dict[str, Any]] = []
     for raw in draft.get("bigtech_watch", [])[:5]:

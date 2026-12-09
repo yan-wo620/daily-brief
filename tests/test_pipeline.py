@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from editor_deepseek import hydrate_and_validate
+from editor_deepseek import build_prompt_payload, hydrate_and_validate
 from fetch_sources import parse_github_trending, parse_rss_or_atom
 from generate_brief import detect_slot, rebuild_index
 
@@ -134,6 +134,23 @@ class TestDailyBriefPipeline(unittest.TestCase):
                 "2026-12-09-morning",
                 "2026-12-08-evening",
             ])
+
+
+    def test_github_trending_not_crowded_out(self) -> None:
+        hn = [
+            {"title": f"HN {i}", "url": f"https://news.ycombinator.com/{i}", "summary": "s", "source": "HN", "source_id": "hackernews-top", "published_at": "2026-12-09T12:00:00+00:00"}
+            for i in range(18)
+        ]
+        gh = [
+            {"title": "GitHub热榜: org/repo1", "url": "https://github.com/org/repo1", "summary": "cool repo", "source": "GitHub Trending", "source_id": "github-trending-all", "published_at": "2026-12-09T10:00:00+00:00", "extra": {"repo": "org/repo1", "language": "Python", "stars_today": "500"}}
+        ]
+        fetched = {"grouped_items": {"us_journalists": [], "china_macro_fund": [], "bigtech_deals": [], "world": [], "ai_github": hn + gh}}
+        slot_cfg = {"label": "晚报", "display_time": "20:00", "role": "test", "max_items": 10, "priority_groups": ["us_journalists", "china_macro_fund", "bigtech_deals", "world", "ai_github"]}
+        _, user_prompt, catalog = build_prompt_payload("evening", slot_cfg, "2026-12-09", "20:00", fetched, [])
+        self.assertIn("org/repo1", user_prompt)
+        res = hydrate_and_validate({"headline": "h", "items": [], "github_hot": []}, catalog)
+        self.assertEqual(len(res["github_hot"]), 1)
+        self.assertEqual(res["github_hot"][0]["repo"], "org/repo1")
 
 
 if __name__ == "__main__":
