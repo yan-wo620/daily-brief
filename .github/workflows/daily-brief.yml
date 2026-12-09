@@ -1,0 +1,60 @@
+name: Daily Brief Generator
+
+on:
+  schedule:
+    # 北京时间 05:35 / 12:35 / 19:35（全在 DeepSeek 5 折空闲时段，提前于 06:00 / 13:00 / 20:00 同步完）
+    - cron: "35 21 * * *"
+    - cron: "35 4 * * *"
+    - cron: "35 11 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "手动生成指定时段（默认 auto 按北京时间识别）"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - morning
+          - noon
+          - evening
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-brief-publish
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate brief JSON
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
+        run: |
+          SLOT="${{ github.event.inputs.slot || 'auto' }}"
+          python3 scripts/generate_brief.py --slot "$SLOT"
+
+      - name: Commit updated data to docs/data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(brief): sync edition $(date -u +'%Y-%m-%dT%H:%MZ')"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "${GITHUB_REF_NAME}"

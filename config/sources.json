@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "name": "全球要闻 · 个人情报简报",
+    "timezone": "Asia/Shanghai",
+    "fund_focus": "A股 科技 / AI / 半导体",
+    "slots": {
+      "morning": {
+        "label": "晨报",
+        "display_time": "06:00",
+        "cron_bj": "05:35",
+        "role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
+        "max_items": 11,
+        "priority_groups": ["us_journalists", "bigtech_deals", "ai_github", "china_macro_fund", "world"]
+      },
+      "noon": {
+        "label": "午报",
+        "display_time": "13:00",
+        "cron_bj": "12:35",
+        "role": "中国全国局势与上午政策原文定调 + A股科技/AI/半导体主线催化 + 亚欧突发国际大事",
+        "max_items": 10,
+        "priority_groups": ["china_macro_fund", "world", "bigtech_deals", "ai_github", "us_journalists"]
+      },
+      "evening": {
+        "label": "晚报",
+        "display_time": "20:00",
+        "cron_bj": "19:35",
+        "role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
+        "max_items": 11,
+        "priority_groups": ["us_journalists", "china_macro_fund", "bigtech_deals", "world", "ai_github"]
+      }
+    }
+  },
+  "groups": {
+    "us_journalists": {
+      "label": "美国与顶级记者",
+      "sources": [
+        {
+          "id": "wsj-markets",
+          "name": "WSJ Markets",
+          "type": "rss",
+          "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+          "limit": 8
+        },
+        {
+          "id": "wsj-tech",
+          "name": "WSJ Tech",
+          "type": "rss",
+          "url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
+          "limit": 6
+        },
+        {
+          "id": "axios-top",
+          "name": "Axios",
+          "type": "rss",
+          "url": "https://api.axios.com/feed/",
+          "limit": 8
+        },
+        {
+          "id": "politico-playbook",
+          "name": "Politico Playbook",
+          "type": "rss",
+          "url": "https://rss.politico.com/playbook.xml",
+          "limit": 5
+        },
+        {
+          "id": "cnbc-economy",
+          "name": "CNBC Economy & Fed",
+          "type": "rss",
+          "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+          "limit": 8
+        },
+        {
+          "id": "capitalisnt-mclean",
+          "name": "Capitalisn't (Bethany McLean)",
+          "type": "rss",
+          "url": "https://feeds.simplecast.com/XytPkydI",
+          "limit": 3
+        },
+        {
+          "id": "gnews-top-journalists",
+          "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+          "type": "rss",
+          "url": "https://news.google.com/rss/search?q=%22Bethany+McLean%22+OR+%22Nick+Timiraos%22+OR+%22Mark+Gurman%22+OR+%22Bill+Bishop%22+OR+%22Matt+Levine%22+when%3A5d&hl=en-US&gl=US&ceid=US:en",
+          "limit": 8
+        },
+        {
+          "id": "ft-international",
+          "name": "Financial Times",
+          "type": "rss",
+          "url": "https://www.ft.com/rss/home/international",
+          "limit": 6
+        }
+      ]
+    },
+    "china_macro_fund": {
+      "label": "中国局势与基金主线",
+      "sources": [
+        {
+          "id": "chinanews-finance",
+          "name": "中新网财经",
+          "type": "rss",
+          "url": "https://www.chinanews.com.cn/rss/finance.xml",
+          "limit": 8
+        },
+        {
+          "id": "chinanews-china",
+          "name": "中新网时政滚动",
+          "type": "rss",
+          "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+          "limit": 8
+        },
+        {
+          "id": "ft-chinese",
+          "name": "FT中文网",
+          "type": "rss",
+          "url": "https://www.ftchinese.com/rss/news",
+          "limit": 6
+        },
+        {
+          "id": "scmp-china",
+          "name": "SCMP China",
+          "type": "rss",
+          "url": "https://www.scmp.com/rss/4/feed",
+          "limit": 6
+        },
+        {
+          "id": "scmp-tech",
+          "name": "SCMP Tech & Chips",
+          "type": "rss",
+          "url": "https://www.scmp.com/rss/36/feed",
+          "limit": 6
+        },
+        {
+          "id": "solidot-tech",
+          "name": "Solidot 奇客科技",
+          "type": "rss",
+          "url": "https://www.solidot.org/index.rss",
+          "limit": 8
+        },
+        {
+          "id": "ithome-tech",
+          "name": "IT之家",
+          "type": "rss",
+          "url": "https://www.ithome.com/rss/",
+          "limit": 8
+        },
+        {
+          "id": "gnews-china-policy",
+          "name": "全国局势与宏观政策",
+          "type": "rss",
+          "url": "https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+%E6%94%BF%E7%AD%96+%E5%A4%AE%E8%A1%8C+OR+%E5%8F%91%E6%94%B9%E5%A7%94+OR+%E5%9B%BD%E5%8A%A1%E9%99%A2+OR+A%E8%82%A1+when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "limit": 8
+        },
+        {
+          "id": "gnews-china-semicon",
+          "name": "A股科技AI半导体主线",
+          "type": "rss",
+          "url": "https://news.google.com/rss/search?q=%E5%8D%8A%E5%AF%BC%E4%BD%93+OR+%E7%AE%97%E5%8A%9B+OR+%E8%8A%AF%E7%89%87+OR+%E5%85%89%E6%A8%A1%E5%9D%97+OR+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E4%B8%AD%E5%9B%BD+when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "limit": 8
+        }
+      ]
+    },
+    "world": {
+      "label": "世界大事",
+      "sources": [
+        {
+          "id": "bbc-world",
+          "name": "BBC World",
+          "type": "rss",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "limit": 8
+        },
+        {
+          "id": "wsj-world",
+          "name": "WSJ World",
+          "type": "rss",
+          "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+          "limit": 6
+        },
+        {
+          "id": "npr-world",
+          "name": "NPR World",
+          "type": "rss",
+          "url": "https://feeds.npr.org/1004/rss.xml",
+          "limit": 6
+        },
+        {
+          "id": "bbc-chinese",
+          "name": "BBC中文",
+          "type": "rss",
+          "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+          "limit": 6
+        }
+      ]
+    },
+    "ai_github": {
+      "label": "AI与GitHub开源",
+      "sources": [
+        {
+          "id": "github-trending-all",
+          "name": "GitHub Trending",
+          "type": "github_trending",
+          "url": "https://github.com/trending?since=daily",
+          "limit": 10
+        },
+        {
+          "id": "github-trending-py",
+          "name": "GitHub Trending Python",
+          "type": "github_trending",
+          "url": "https://github.com/trending/python?since=daily",
+          "limit": 6
+        },
+        {
+          "id": "hackernews-top",
+          "name": "Hacker News",
+          "type": "hackernews",
+          "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+          "limit": 18
+        },
+        {
+          "id": "simon-willison",
+          "name": "Simon Willison",
+          "type": "rss",
+          "url": "https://simonwillison.net/atom/everything/",
+          "limit": 5
+        },
+        {
+          "id": "techcrunch-ai",
+          "name": "TechCrunch AI",
+          "type": "rss",
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "limit": 6
+        },
+        {
+          "id": "theverge-ai",
+          "name": "The Verge AI",
+          "type": "rss",
+          "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+          "limit": 6
+        },
+        {
+          "id": "semiengineering",
+          "name": "Semiconductor Engineering",
+          "type": "rss",
+          "url": "https://semiengineering.com/feed/",
+          "limit": 5
+        },
+        {
+          "id": "tomshardware-all",
+          "name": "Tom's Hardware (Chips & GPU)",
+          "type": "rss",
+          "url": "https://www.tomshardware.com/feeds/all",
+          "limit": 5
+        }
+      ]
+    },
+    "bigtech_deals": {
+      "label": "科技巨头与政策额度",
+      "sources": [
+        {
+          "id": "google-ai-blog",
+          "name": "Google AI Blog",
+          "type": "rss",
+          "url": "https://blog.google/technology/ai/rss/",
+          "limit": 5
+        },
+        {
+          "id": "nvidia-blog",
+          "name": "NVIDIA Blog",
+          "type": "rss",
+          "url": "https://blogs.nvidia.com/feed/",
+          "limit": 5
+        },
+        {
+          "id": "openai-news",
+          "name": "OpenAI News",
+          "type": "rss",
+          "url": "https://openai.com/news/rss.xml",
+          "limit": 5
+        },
+        {
+          "id": "gnews-bigtech-ceo",
+          "name": "大厂CEO发言与战略",
+          "type": "rss",
+          "url": "https://news.google.com/rss/search?q=(%22Jensen+Huang%22+OR+%22Sundar+Pichai%22+OR+%22Sam+Altman%22+OR+%22Dario+Amodei%22+OR+%22Mark+Zuckerberg%22+OR+%22Satya+Nadella%22)+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+          "limit": 8
+        },
+        {
+          "id": "gnews-ai-pricing-quota",
+          "name": "AI优惠政策/定价/额度变动",
+          "type": "rss",
+          "url": "https://news.google.com/rss/search?q=(Google+Gemini+OR+OpenAI+OR+Claude+OR+Nvidia+OR+DeepSeek+OR+Anthropic)+(pricing+OR+quota+OR+%22free+tier%22+OR+%22rate+limit%22+OR+discount+OR+credits+OR+reset)+when%3A3d&hl=en-US&gl=US&ceid=US:en",
+          "limit": 8
+        },
+        {
+          "id": "huggingface-blog",
+          "name": "Hugging Face Blog",
+          "type": "rss",
+          "url": "https://huggingface.co/blog/feed.xml",
+          "limit": 5
+        },
+        {
+          "id": "google-developers-blog",
+          "name": "Google Developers Blog",
+          "type": "rss",
+          "url": "https://developers.googleblog.com/feeds/posts/default",
+          "limit": 5
+        },
+        {
+          "id": "arstechnica-tech",
+          "name": "Ars Technica",
+          "type": "rss",
+          "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+          "limit": 5
+        }
+      ]
+    }
+  }
+}

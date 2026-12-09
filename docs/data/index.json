@@ -1,0 +1,17 @@
+{
+  "updated_at_bj": "2026-12-09 20:51",
+  "count": 1,
+  "editions": [
+    {
+      "edition_id": "2026-12-09-evening",
+      "date": "2026-12-09",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "【直出预览】晚报已抓取 36/37 个信源",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-09 20:51",
+      "file": "data/2026-12-09-evening.json"
+    }
+  ]
+}

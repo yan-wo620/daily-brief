@@ -1,0 +1,565 @@
+{
+  "edition_id": "2026-12-09-evening",
+  "date": "2026-12-09",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "display_time": "20:00",
+  "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-09 20:51",
+  "generated_at_utc": "2026-12-09T12:51:54.811201+00:00",
+  "llm": {
+    "mode": "fallback_raw",
+    "model": "none",
+    "usage": {}
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 36,
+    "total_items": 239
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 1,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 18,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 5,
+      "error": null
+    }
+  ],
+  "headline": "【直出预览】晚报已抓取 36/37 个信源",
+  "tldr": [
+    "Elizabeth Warren’s Next Target: AI Companies",
+    "2026光伏储能产业发展大会在四川宜宾举行",
+    "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+  ],
+  "fund_radar": {
+    "stance": "中性观望",
+    "summary": "当前为本地无 Key 降级模式，已真实抓回中美政经、科技与半导体原始信源；填入 DEEPSEEK_API_KEY 后会自动提炼中文基金催化与风险判断。",
+    "watch_points": [
+      "配置 GitHub Secret: DEEPSEEK_API_KEY",
+      "检查定时任务 05:35 / 12:35 / 19:35 北京时间"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美国与记者",
+      "title": "Elizabeth Warren’s Next Target: AI Companies",
+      "summary": "The incoming chair of the Senate Banking Committee, which oversees chip exports, laid out her most detailed AI policies.",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 3,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_Technology",
+      "published_at": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "中国与基金",
+      "title": "2026光伏储能产业发展大会在四川宜宾举行",
+      "summary": "中新网宜宾12月9日电(程兆 黄平)2026光伏储能产业发展大会9日在四川宜宾举行。与会专家、企业代表围绕光储融合技术创新、电力市场化改革、应用场景拓展等议题展开交流，探讨新能源产业发展新路径。",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 3,
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745740.shtml",
+      "published_at": "2026-12-09T12:29:21+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "大厂与额度",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from fiel…",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "published_at": "2026-12-08T16:12:03+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "世界大事",
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+      "published_at": "2026-12-09T12:10:33+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI与开源",
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 propose…",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "published_at": "2026-12-09T11:21:14+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美国与记者",
+      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "summary": "Key measures indicate companies and developers swung the bulk of their AI usage from American frontier labs’ models to those made by China upstarts.",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?mod=rss_Technology",
+      "published_at": "2026-12-09T02:00:00+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "中国与基金",
+      "title": "重庆—成都集成电路产业质量技术创新联合体亮相",
+      "summary": "中新网重庆12月9日电(记者 周毅)以“成渝同芯·质链双城”为主题的重庆—成都集成电路产业质量强链启动仪式9日在重庆举行。来自成渝两地的政府部门、集成电路企业、技术机构、高校、科研院所、行业协会等百余人围绕集成电路产业展开讨论，助推该产业共建、共促、共享。",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745713.shtml",
+      "published_at": "2026-12-09T11:34:04+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "大厂与额度",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as s…",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "published_at": "2026-12-07T23:05:46+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "世界大事",
+      "title": "Syrians celebrate the anniversary of the fall of a dictator",
+      "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+      "published_at": "2026-12-09T10:00:00+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI与开源",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent use…",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published_at": "2026-12-08T21:31:00+00:00"
+    },
+    {
+      "id": "item-11",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美国与记者",
+      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+      "summary": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
+      "why_it_matters": "当前为未接入 DeepSeek API 的原始信源直出预览模式；配置 DEEPSEEK_API_KEY 后将自动生成中文深度提炼与基金影响解读。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+      "published_at": "2026-12-08T22:46:00+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "pitch": "[语言: TypeScript | 今日 +577 stars | 总计 16 stars] Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_today": "+577",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "pitch": "[语言: Rust | 今日 +1,585 stars | 总计 16 stars] Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_today": "+1,585",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "pitch": "[语言: Python | 今日 +602 stars | 总计 16 stars] Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": "+602",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "NVIDIA Blog",
+      "kind": "大厂动态",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated C",
+      "detail": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NV",
+      "source_name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+    },
+    {
+      "company": "NVIDIA Blog",
+      "kind": "大厂动态",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppl",
+      "detail": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build a",
+      "source_name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+    },
+    {
+      "company": "NVIDIA Blog",
+      "kind": "大厂动态",
+      "title": "NVIDIA Open Models Invite Researchers to Break G",
+      "detail": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning",
+      "source_name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    }
+  ],
+  "deep_note": null
+}

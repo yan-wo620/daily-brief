@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0D10" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>全球要闻 · 个人简报</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="brand">
+          <svg class="icon brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+          </svg>
+          <div>
+            <h1 class="brand-title">全球要闻</h1>
+            <p class="brand-sub" id="updatedMeta">正在同步最新一期…</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="btnBookmarks" type="button" aria-label="我的收藏" title="我的收藏">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg>
+            <span class="badge-dot hidden" id="bookmarkCount">0</span>
+          </button>
+          <button class="icon-btn" id="btnRefresh" type="button" aria-label="刷新" title="刷新最新一期">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+              <polyline points="21 3 21 9 15 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <div class="slot-tabs" role="tablist" aria-label="时段切换">
+          <button class="slot-tab" data-slot="morning" type="button">
+            <span>晨报</span><small>06:00</small>
+          </button>
+          <button class="slot-tab" data-slot="noon" type="button">
+            <span>午报</span><small>13:00</small>
+          </button>
+          <button class="slot-tab" data-slot="evening" type="button">
+            <span>晚报</span><small>20:00</small>
+          </button>
+        </div>
+        <select class="date-select" id="dateSelect" aria-label="选择日期"></select>
+      </div>
+    </header>
+
+    <main class="content" id="mainContent">
+      <div class="install-banner hidden" id="installBanner">
+        <div class="install-banner-text">
+          <strong>添加到安卓桌面</strong>
+          <span>全屏阅读，像原生 App 一样随时点开</span>
+        </div>
+        <div class="install-banner-actions">
+          <button class="btn-primary-sm" id="btnInstallPwa" type="button">安装</button>
+          <button class="btn-ghost-sm" id="btnDismissInstall" type="button">稍后</button>
+        </div>
+      </div>
+
+      <section class="hero-card" id="heroSection">
+        <div class="hero-kicker-row">
+          <span class="edition-pill" id="editionPill">--</span>
+          <span class="mode-pill hidden" id="modePill">--</span>
+        </div>
+        <h2 class="headline" id="headline">正在加载本期简报…</h2>
+        <ul class="tldr-list" id="tldrList"></ul>
+      </section>
+
+      <section class="radar-card" id="fundRadarSection">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <svg class="icon" viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"></polyline><polyline points="15 7 21 7 21 13"></polyline></svg>
+            <h3>A股基金雷达 · 科技 / AI / 半导体</h3>
+          </div>
+          <span class="stance-pill" id="fundStance">中性观望</span>
+        </div>
+        <p class="radar-summary" id="fundSummary"></p>
+        <div class="watch-points" id="fundWatchPoints"></div>
+      </section>
+
+      <nav class="filter-bar" id="filterBar" aria-label="栏目筛选">
+        <button class="filter-pill active" data-filter="all" type="button">全部</button>
+        <button class="filter-pill" data-filter="high" type="button">高优先级</button>
+        <button class="filter-pill" data-filter="us_journalists" type="button">美国与记者</button>
+        <button class="filter-pill" data-filter="china_macro_fund" type="button">中国与基金</button>
+        <button class="filter-pill" data-filter="world" type="button">世界大事</button>
+        <button class="filter-pill" data-filter="ai_github" type="button">AI与开源</button>
+        <button class="filter-pill" data-filter="bigtech_deals" type="button">大厂与额度</button>
+      </nav>
+
+      <section class="news-list" id="newsList" aria-live="polite"></section>
+
+      <section class="panel-card" id="bigtechSection">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg>
+            <h3>大厂动向 · CEO 发言 / 优惠与额度</h3>
+          </div>
+        </div>
+        <div class="compact-list" id="bigtechList"></div>
+      </section>
+
+      <section class="panel-card" id="githubSection">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            <h3>GitHub 今日热门开源</h3>
+          </div>
+        </div>
+        <div class="compact-list" id="githubList"></div>
+      </section>
+
+      <section class="panel-card hidden" id="deepNoteSection">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <h3>深度排雷 / 反向视角</h3>
+          </div>
+        </div>
+        <div id="deepNoteBody"></div>
+      </section>
+
+      <footer class="status-footer">
+        <details class="status-details">
+          <summary id="statusSummary">信源与编审状态</summary>
+          <div class="status-grid" id="statusGrid"></div>
+        </details>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Bookmarks Modal Drawer -->
+  <div class="drawer-backdrop hidden" id="bookmarkDrawer" role="dialog" aria-modal="true" aria-label="我的收藏">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3>已收藏条目</h3>
+        <button class="icon-btn" id="btnCloseDrawer" type="button" aria-label="关闭">
+          <svg class="icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="bookmarkList"></div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
