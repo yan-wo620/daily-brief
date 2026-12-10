@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-10 17:55",
-  "count": 2,
+  "updated_at_bj": "2026-12-11 04:04",
+  "count": 3,
   "editions": [
+    {
+      "edition_id": "2026-12-11-morning",
+      "date": "2026-12-11",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "美联储暗示再加息2-3次，黄仁勋赴国会交出芯片追踪方案",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-11 04:03",
+      "file": "data/2026-12-11-morning.json"
+    },
     {
       "edition_id": "2026-12-10-evening",
       "date": "2026-12-10",
