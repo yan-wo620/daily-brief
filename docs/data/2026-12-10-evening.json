@@ -1,0 +1,572 @@
+{
+  "edition_id": "2026-12-10-evening",
+  "date": "2026-12-10",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "display_time": "20:00",
+  "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-10 17:55",
+  "generated_at_utc": "2026-12-10T09:55:55.840544+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 15145,
+      "completion_tokens": 6351,
+      "total_tokens": 21496,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2813
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 15017
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 245
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 1,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 18,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 5,
+      "error": null
+    }
+  ],
+  "headline": "美联储鹰派加息，英伟达财报延迟与CEO风波共振",
+  "tldr": [
+    "美联储加息25基点并预示2027年再加两次，特朗普施压未果，美股过山车",
+    "英伟达赶在截止前补交10-Q，承认内控重大缺陷、黄仁勋年薪降至1美元",
+    "英伟达支持的Nscale暂停450亿美元Anthropic数据中心，AI资本开支融资裂缝显现"
+  ],
+  "ai_overview": "本期真正的博弈主线不在需求端，而在“信用端”。美联储在股市波动与特朗普喊话下仍加息并放话2027再加，说明通胀黏性优先于资产价格；同时英伟达内控重大缺陷、被传票、CEO薪酬砍至1美元，叠加Nscale因融资受阻暂停450亿美元AI数据中心——这三件事指向同一件事：AI叙事的瓶颈正从“买不到芯片”转向“钱和治理能不能撑住”。市场仍在为算力需求兴奋，却低估了融资成本、公司治理与出口管制叠加对估值弹性的挤压。谷歌逆势上调顶级模型价格、把Gemini 4接入外部编程工具，是少数把“定价权”做实的一方。对国产替代链是结构性偏暖，但也别把美方治理危机误读为需求转向。",
+  "fund_radar": {
+    "stance": "偏谨慎",
+    "summary": "美联储鹰派路径抬升全球无风险利率预期，直接压制高估值科技股分母端；英伟达治理与融资链裂缝会通过情绪映射到A股算力/半导体。国产替代与自主算力逻辑不受美方内控风波影响，仍是政策底仓，但短期不宜把外围波动当加仓理由。",
+    "watch_points": [
+      "周四美国CPI（预期整体环比-0.1%）能否缓和再加息预期",
+      "英伟达10-Q披露的罚款与诉讼风险对算力链情绪的二次冲击"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美联储",
+      "title": "美联储加息25基点，预示2027年再加两次",
+      "summary": "美联储周三加息四分之一个百分点，点阵图显示多数官员认为2027年至少还需两次加息。",
+      "detail": "美联储将目标利率上调25个基点，并在最新预测中显示，几乎所有央行高层都认为2027年至少还需两次加息，才能把经历近六年快速涨价后的通胀压回目标。此举发生在特朗普持续公开要求降息、且股市近期波动加大的背景下。相关报道同时指出，美联储主席为再度加息辩护，未迎合白宫与华尔街的降息期待。市场当日先跌后部分收复，呈现过山车行情。",
+      "ai_analysis": "这是一次“政治压力测试下的独立性表态”。真正信号不是这25个基点，而是2027年还要加两次的前瞻指引——它把“高利率更久”钉进了估值模型。对高估值科技与AI资产是持续的分母端压制，短期反弹更可能是情绪修复而非趋势反转。",
+      "why_it_matters": "利率路径比单次加息更重要，压制科技估值弹性。",
+      "importance": 3,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+      "published_at": "2026-12-09T21:45:42+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "半导体",
+      "title": "英伟达补交10-Q，承认内控重大缺陷",
+      "summary": "英伟达赶在截止前近一小时提交延迟的季报，披露内控重大缺陷与多项调查、诉讼。",
+      "detail": "英伟达在到期前不到一小时提交了备受关注的10-Q季报。上周五其延迟申报时已承认财务报告内控存在“重大缺陷（material weaknesses）”。同期披露的信息还包括：因Megaspeed相关事宜收到传票、CEO黄仁勋年薪被砍至1美元、以及围绕其行为的一系列调查、诉讼与风险因素，并警告可能面临罚款。投资者正通过这份季报评估这场治理危机对公司财务的实际影响。",
+      "ai_analysis": "市场过去把黄仁勋等同于英伟达的“不可或缺”，如今公司自己把治理风险写进申报文件，等于给估值加了一个“治理折价”。这不是需求问题，是信任问题——一旦监管与诉讼成本显性化，会拖累整个AI算力板块的风险偏好，情绪传导比业绩更先到。",
+      "why_it_matters": "治理折价叠加监管风险，动摇AI龙头估值锚。",
+      "importance": 3,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+      "published_at": "2026-12-09T21:59:35+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "出口管制",
+      "title": "中企尝试在美境内获取英伟达芯片绕管制",
+      "summary": "WSJ报道中国科技公司高管赴硅谷，试探在美国本土获取英伟达芯片以规避出口管制的可行性。",
+      "detail": "据《华尔街日报》报道，中国科技公司高管Lydia Zhang在11月下旬花了一周时间待在硅谷，试图搞清楚“在美国境内获取英伟达芯片以绕开出口管制”这一思路是否行得通。报道将这一尝试置于美国对华芯片出口限制持续收紧的背景下，反映部分中国企业正主动寻找监管缝隙，而非被动等待。",
+      "ai_analysis": "这更像监管博弈的“试探气球”，而非成熟通道。它说明算力缺口真实存在，但也意味着美方后续可能收紧“境内使用/转售”环节，把管制从出口延伸到落地。对国产算力链是偏暖的边际催化——外部路径越堵，自主替代的政策确定性越强。",
+      "why_it_matters": "算力缺口驱动绕道尝试，或倒逼管制再升级。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_Technology",
+      "published_at": "2026-12-10T03:00:00+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "监管",
+      "title": "沃伦盯上AI公司，将主导芯片出口监管",
+      "summary": "即将出任参议院银行委员会主席的沃伦，公布迄今最详细的AI政策主张，直指AI企业。",
+      "detail": "即将接任参议院银行委员会主席的伊丽莎白·沃伦，公布了她迄今最详细的AI政策框架。该委员会对芯片出口拥有监督权，因此沃伦的立场对英伟达等公司的对华销售与合规环境具有直接影响。报道将其描述为“沃伦的下一个目标：AI公司”，暗示监管重心正从金融向科技与AI延伸。",
+      "ai_analysis": "别只看她“反AI”的标签，关键在委员会掌握芯片出口监督权。这意味着美国对华AI芯片管制的立法化、常态化概率上升，政策不确定性成为算力链的长期变量。对国产替代是偏暖的中期逻辑，但短期会加大美股科技与出口相关标的的波动。",
+      "why_it_matters": "芯片出口监管立法化风险上升，中长期变量。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_Technology",
+      "published_at": "2026-12-09T21:05:00+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "华尔街",
+      "title": "FT：黄仁勋并非大到不能倒，AI交易也是",
+      "summary": "FT评论指出，英伟达股价下跌戳破了“不可或缺CEO”的光环，AI交易同样脆弱。",
+      "detail": "《金融时报》刊发评论《黄仁勋并非大到不能倒，AI交易也是》，认为英伟达股价的下跌显示出“戳破一个不可或缺CEO形象”有多么容易。文章把黄仁勋个人声誉风险与更广泛的AI交易绑定，暗示市场此前对英伟达及其掌舵者的信仰式定价，可能低估了治理与信心层面的脆弱性。",
+      "ai_analysis": "这是华尔街叙事的一次“祛魅”。当龙头从“信仰资产”变成“需要辩护的资产”，资金会要求更高的风险补偿，AI板块的贝塔属性会被放大。对持有AI/半导体基金的人，真正要防的不是单日跌幅，而是“领袖光环消退”引发的估值中枢下移。",
+      "why_it_matters": "龙头信仰松动，AI板块波动率或系统性抬升。",
+      "importance": 2,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+      "published_at": "2026-12-10T05:00:12+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "以色列议会拟批准艾森科特取代内塔尼亚胡",
+      "summary": "反对派领袖艾森科特只需简单多数即可在周四信任投票中推翻以色列任期最长的总理。",
+      "detail": "据BBC报道，以色列议会预计将批准由反对派领袖加迪·艾森科特领衔的新政府，他只需在周四的信任投票中获得简单多数，就能取代以色列任期最长的总理内塔尼亚胡。这将是一次重大的政权更迭，可能改变以色列在加沙与地区安全议题上的政策走向与对外姿态。",
+      "ai_analysis": "中东权力更迭会重定价地缘风险溢价。若新政府调整军事与外交路线，油价、避险资产与防务板块的联动值得盯。对A股直接影响有限，但会通过能源价格与全球风险偏好间接传导，属需持续跟踪的二阶变量。",
+      "why_it_matters": "以色列政权更迭，或改写中东政策与风险溢价。",
+      "importance": 2,
+      "source_name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T05:49:20+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "普京举行年度记者会，战争仍无终局",
+      "summary": "普京召开年度年终记者会与问答，俄乌战争近五年仍看不到尽头。",
+      "detail": "俄罗斯总统普京举行年度年终新闻发布会与问答环节，此时距俄乌战争爆发已近五年，冲突仍无结束迹象。该记者会通常用于对内宣示稳定、对外释放信号，是观察俄方战略意图与谈判姿态的重要窗口。",
+      "ai_analysis": "在战事僵持、制裁持续下，这类记者会更多是“姿态管理”而非政策转向。对市场是背景噪音级别的信息，真正定价变量仍是能源与欧洲安全格局。把它当作情绪扰动即可，不必过度解读单场讲话。",
+      "why_it_matters": "俄乌僵局延续，能源与欧洲安全仍是慢变量。",
+      "importance": 1,
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070779/russian-president-vladimir-putin-holds-annual-press-conference",
+      "published_at": "2026-12-10T09:44:30+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "半导体催化",
+      "title": "HBM下一站：内存从标品变成AI系统共设计件",
+      "summary": "Semiconductor Engineering指出，cHBM、SPHBM、zHBM与ZAM等路线指向内存与AI系统深度共设计。",
+      "detail": "据Semiconductor Engineering分析，HBM的未来演进出现cHBM、SPHBM、zHBM以及ZAM等多条路线，共同指向一个趋势：内存不再是可替换的标准化商品部件，而成为与AI系统共同设计的核心要素。这意味着带宽、功耗与封装将更紧密地与算力架构绑定，产业链价值分配可能重塑。",
+      "ai_analysis": "这是被低估的产业信号。算力瓶颈正从GPU向内存与互联迁移，谁掌握HBM与先进封装，谁就握住AI系统的咽喉。对国产半导体基金而言，存储、封装、接口是值得长期跟踪的“卡脖子”环节，短期不追高，逻辑上盯紧国产HBM与先进封装的进展。",
+      "why_it_matters": "内存共设计化，价值向存储与封装迁移。",
+      "importance": 1,
+      "source_name": "Semiconductor Engineering",
+      "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+      "published_at": "2026-12-10T08:08:02+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美国经济",
+      "title": "周四CPI预期整体环比下降0.1%",
+      "summary": "备受关注的11月CPI将于周四公布，市场预期整体环比下降0.1%。",
+      "detail": "据CNBC报道，备受关注的月度消费者价格指数（CPI）将于周四公布，市场预期整体环比下降0.1%。这份数据紧随美联储鹰派加息与“2027年再加两次”的指引之后，成为检验通胀是否真正回落、进而影响后续利率路径的关键观测点。",
+      "ai_analysis": "在美联储刚放鹰的时点，CPI是“打脸还是背书”的关键。若读数低于预期，可能短暂缓和加息恐慌；若高于预期，则坐实鹰派、压制科技估值。对基金持有人，这是本周最该盯的单一数据，但别用它做短线择时，看趋势不看单点。",
+      "why_it_matters": "CPI是验证鹰派路径的关键数据，牵动估值。",
+      "importance": 1,
+      "source_name": "CNBC Economy & Fed",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "published_at": "2026-12-09T21:38:45+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "magnitudedev/magnitude",
+      "pitch": "开源推理引擎，把模型拆分到GPU、内存与SSD，让普通Mac/PC也能跑。",
+      "ai_take": "降低本地跑大模型门槛是真痛点，爆星合理；但工程成熟度需观望，适合折腾党先试。",
+      "language": "Rust",
+      "stars_today": "+1,598",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "pitch": "本地UI，一键运行与训练LLM和扩散模型，支持GGUF、MLX及多款新模型。",
+      "ai_take": "训练门槛下沉、生态适配快，实用价值高；想低成本微调模型的人值得跟进。",
+      "language": "Python",
+      "stars_today": "+344",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "pitch": "会“学习”的Agent记忆系统，解决智能体跨会话记忆与积累痛点。",
+      "ai_take": "Agent落地卡在记忆，方向对；但需验证是否只是检索包装，建议先观望再上手。",
+      "language": "Python",
+      "stars_today": "+1,573",
+      "url": "https://github.com/hindsightai/hindsight"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "Gemini 4接入外部编程工具，AI Ultra专属额度",
+      "detail": "Google官方称，AI Ultra订阅用户可在Amp Code、Vercel的fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi等合格编程Agent中直接使用Gemini 4，并配专属配额。",
+      "ai_take": "用额度绑定开发者生态，是抢入口的卡位；重度编码用户短期增益明显。",
+      "source_name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "谷歌把顶级模型价格翻倍，对标Anthropic",
+      "detail": "有分析指出，谷歌将其顶级模型价格上调约一倍，与Anthropic看齐，被视为Alphabet“定价权”的体现，而非单纯涨价。",
+      "ai_take": "定价权做实说明需求强，但也提示推理成本转嫁；靠免费额度薅羊毛的窗口在收窄。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHptY1BwX1FFWjBMTm83VGdPSzZhWnNuM2d0N2x5dzdUVEZYejhIcG53WkQyOVJIcEhOOTV1M3BqakFaTlZXWDhmYmFXbnN6LWFaQlM2MjVUV1BERlhIUEVFZUUxQXpoQ1BQdmxMMm5Tdk9rdWtSRmpxSjVkclV1aEVDTnVTNU1sMnVPWlVPTE1tTTF4RlZseXE4R21pZHZZYUxpVlUwRjdzX29KUXR4dnptMC1xbXVrT045Q0RCRlhMY0I1ZnV1Z0ZVNkw?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "Nscale暂停450亿美元Anthropic数据中心：AI资本开支的融资裂缝",
+    "takeaway": "这家英国初创公司在为旗舰项目争抢融资时按下暂停键，此前还叫停了旗下一笔软件初创收购——说明AI基建瓶颈正从“缺芯片”转向“缺钱与缺确定性”。数据中心动辄数百亿美元、回报周期长，一旦利率高企、融资收紧，最先承压的是二线算力承建方。需求叙事仍热，但融资链的脆弱点正在成为AI交易真正的排雷区。",
+    "source_name": "Financial Times",
+    "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+  }
+}
