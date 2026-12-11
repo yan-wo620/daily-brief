@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-11 04:04",
-  "count": 3,
+  "updated_at_bj": "2026-12-11 12:37",
+  "count": 4,
   "editions": [
+    {
+      "edition_id": "2026-12-11-noon",
+      "date": "2026-12-11",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "美联储加息恐惧重挫风险资产，A股半导体与英伟达同步承压",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-11 12:37",
+      "file": "data/2026-12-11-noon.json"
+    },
     {
       "edition_id": "2026-12-11-morning",
       "date": "2026-12-11",
