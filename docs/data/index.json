@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-11 19:08",
-  "count": 5,
+  "updated_at_bj": "2026-12-12 05:19",
+  "count": 6,
   "editions": [
+    {
+      "edition_id": "2026-12-12-morning",
+      "date": "2026-12-12",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "英伟达改卖为租，芯片管制成习特会前的定价主线",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-12 05:18",
+      "file": "data/2026-12-12-morning.json"
+    },
     {
       "edition_id": "2026-12-11-evening",
       "date": "2026-12-11",
