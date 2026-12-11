@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-11 12:37",
-  "count": 4,
+  "updated_at_bj": "2026-12-11 19:08",
+  "count": 5,
   "editions": [
+    {
+      "edition_id": "2026-12-11-evening",
+      "date": "2026-12-11",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "加息阴影撞上AI资本开支降温，中美会前摩擦升温",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-11 19:06",
+      "file": "data/2026-12-11-evening.json"
+    },
     {
       "edition_id": "2026-12-11-noon",
       "date": "2026-12-11",
