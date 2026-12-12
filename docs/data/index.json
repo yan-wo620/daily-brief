@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-12 19:28",
-  "count": 8,
+  "updated_at_bj": "2026-12-13 04:00",
+  "count": 9,
   "editions": [
+    {
+      "edition_id": "2026-12-13-morning",
+      "date": "2026-12-13",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "习特G20晚宴管控分歧，Vance施压AI巨头分利，数据中心投机现裂缝",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-13 03:59",
+      "file": "data/2026-12-13-morning.json"
+    },
     {
       "edition_id": "2026-12-12-evening",
       "date": "2026-12-12",
