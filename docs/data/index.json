@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-12 05:19",
-  "count": 6,
+  "updated_at_bj": "2026-12-12 12:28",
+  "count": 7,
   "editions": [
+    {
+      "edition_id": "2026-12-12-noon",
+      "date": "2026-12-12",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "算力控制权之争升温：人民日报定调国产自主，马来西亚拒当美管制执行者",
+      "item_count": 9,
+      "generated_at_bj": "2026-12-12 12:26",
+      "file": "data/2026-12-12-noon.json"
+    },
     {
       "edition_id": "2026-12-12-morning",
       "date": "2026-12-12",
