@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-13 17:16",
-  "count": 11,
+  "updated_at_bj": "2026-12-14 03:27",
+  "count": 12,
   "editions": [
+    {
+      "edition_id": "2026-12-14-morning",
+      "date": "2026-12-14",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "习特会前中美AI对话停摆，芯片管制成最大变量",
+      "item_count": 9,
+      "generated_at_bj": "2026-12-14 03:26",
+      "file": "data/2026-12-14-morning.json"
+    },
     {
       "edition_id": "2026-12-13-evening",
       "date": "2026-12-13",
