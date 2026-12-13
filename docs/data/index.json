@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-13 04:00",
-  "count": 9,
+  "updated_at_bj": "2026-12-13 11:09",
+  "count": 10,
   "editions": [
+    {
+      "edition_id": "2026-12-13-noon",
+      "date": "2026-12-13",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "习近平赴迈阿密G20，美方'全球化终结'定调，算力管制与定价权之争升级",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-13 11:09",
+      "file": "data/2026-12-13-noon.json"
+    },
     {
       "edition_id": "2026-12-13-morning",
       "date": "2026-12-13",
