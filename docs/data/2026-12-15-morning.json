@@ -1,0 +1,622 @@
+{
+  "edition_id": "2026-12-15-morning",
+  "date": "2026-12-15",
+  "slot": "morning",
+  "slot_label": "晨报",
+  "display_time": "06:00",
+  "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-15 05:28",
+  "generated_at_utc": "2026-12-14T21:29:24.096907+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 15522,
+      "completion_tokens": 16909,
+      "total_tokens": 32431,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12036
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 15522
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 246
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 17,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    }
+  ],
+  "headline": "美芯片管制扩围误伤荷兰，G20习特会前中美各说各话",
+  "tldr": [
+    "美拟立法扩围打击中国芯片厂，连带冲击欧洲亚洲供应商，荷兰公开不满",
+    "白宫为解雇美联储理事库克开听证会，司法部却无立案，联储独立性风险被低估",
+    "谷歌把Gemini个人代理免费化、OpenAI用Skydive接管Mac操作，操作入口战升级"
+  ],
+  "ai_overview": "本时段主线是同一条：美国把「安全」变成产业与货币两端的行政工具。芯片端扩围管制连带欧亚供应商，中期强化中国设备与材料国产替代空间，短期压低链条估值。更需警惕货币端：白宫以听证会推动解雇联储理事库克，司法部却无立案；一旦成先例，美债风险溢价将重估所有高估值AI资产。大厂侧，Gemini个人代理免费、OpenAI的Skydive接管Mac操作，竞争焦点转向操作入口，推理调用量继续放大。",
+  "fund_radar": {
+    "stance": "中性观望",
+    "summary": "海外两条线互相拉扯：美国会扩围芯片管制误伤盟友，强化国产替代逻辑；白宫围猎美联储理事，抬升美债与美元波动风险。叠加内存价格明显走高（DDR5套条贵过旗舰CPU），存储与算力链景气有硬支撑，但高估值AI资产对无风险利率更敏感。",
+    "watch_points": [
+      "周二特朗普—习近平会晤及随后执行层表态",
+      "库克案听证后续与美联储官员（含沃什）表态",
+      "美国芯片新法案细节、荷兰与欧亚供应商回应",
+      "存储与HBM报价链条，判断内存涨价可持续性"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "半导体管制",
+      "title": "美芯片新法案扫到盟友，荷兰公开不满",
+      "summary": "WSJ：国会新立法要压制中国芯片厂，却同时打击欧亚供应商，荷兰反弹",
+      "detail": "《华尔街日报》报道，美国国会正推动新立法，目标是以立法与管制手段进一步压制中国半导体制造商；但同一批措施会连带打击欧洲与亚洲的设备、零部件与材料供应商。报道以荷兰为代表：荷兰方面对美国「管到他们的中国芯片利益」公开表示愤怒，认为本国企业的订单与合规成本被华盛顿的政治议程绑走。此前华盛顿已多次收紧对华设备与算力出口，这次的不同在于代价由盟友共同分担，欧洲与亚洲供应链的政治意愿正在被消耗。",
+      "ai_analysis": "表面是对华管制加码，实质是美国把合规成本外溢给盟友。这会加速欧洲的「去风险的去风险」——荷兰、日本企业在对华业务上更不愿完全跟随，为中国设备与材料国产替代腾出窗口。对A股半导体基金：国产替代逻辑继续被强化，但设备与材料链的海外客户订单、合规摩擦与欧方反制是被忽视的反向风险。中长期趋势，不是一两天情绪。",
+      "why_it_matters": "管制外溢伤盟友，反手抬升国产替代的政治空间。",
+      "importance": 3,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/the-dutch-are-mad-at-the-u-s-for-policing-their-china-chip-interests-b420e4e3?mod=rss_Technology",
+      "published_at": "2026-12-14T15:25:00+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "中美博弈",
+      "title": "G20：特朗普为关税辩护，习近平批保护主义",
+      "summary": "迈阿密峰会上双方定调相反：特朗普称建厂免税即奖励，习近平不点名批保护主义，周二会谈",
+      "detail": "在迈阿密（特朗普自家度假村）举行的G20峰会首场全体会议上，特朗普为全球关税辩护：「关税正在奖励企业，因为你在美国建厂就没有关税。」习近平则在不点名美国的前提下尖锐批评保护主义，主张以更大程度的经济合作解决全球贸易失衡——北京正因顺差扩大而承受压力。巴西总统卢拉强硬呼应，抨击贸易壁垒与国际机构失灵，并反驳美方「产能过剩」叙事（美国以此作为对华新关税依据）；墨西哥避免正面冲突。两国领导人定于周二会晤。",
+      "ai_analysis": "典型的「各讲一套」：美国把关税包装成产业回流奖励，中国把开放包装成多边道义，双方都没有让步空间。周二会面更可能是管控分歧而非达成交易。对市场而言，关税已从谈判筹码变成结构性常态——真正的变量在AI与半导体管制执行端，而非税率口径。巴西这类摇摆阵营的声音才是中期值得跟踪的变量。",
+      "why_it_matters": "会晤难有实质让步，重点看执行端而非措辞。",
+      "importance": 3,
+      "source_name": "SCMP China",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting",
+      "published_at": "2026-12-14T20:52:05+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美联储",
+      "title": "库克听证会开场即尴尬：司法部并无立案",
+      "summary": "白宫周一开听证会为解雇联储理事库克造势，关键时点披露司法部根本没在查她",
+      "detail": "CNBC：周一早间白宫举行听证会，旨在为解雇美联储理事丽莎·库克建立法律依据。听证开始前后出现关键披露：司法部并没有在针对她的案件，但仍将出席听证会。此前数日双方就程序激烈交锋，库克律师称这场听证会是「伏击」。Axios 称，听证原定展示她涉嫌在房贷申请中把第二套住房写成其他用途的「房贷欺诈」证据。CNBC另指出，库克案已考验过鲍威尔，接下来轮到沃什——新主席难以长期回避此案。",
+      "ai_analysis": "这不是一桩房产纠纷，而是白宫测试「能否解雇联储理事」的先例。若成立，联储独立性从制度假设变成政治变量。被忽视的是资产端而非新闻端：美债风险溢价、美元波动率、全球无风险利率锚都会被重估，这是高估值AI与半导体资产最不利的传导渠道。对A股是外资风险偏好层面的扰动，而非直接利空。中长期制度性风险，不是当日噪音。",
+      "why_it_matters": "联储独立性被政治化，是科技股估值最大的隐性折价。",
+      "importance": 3,
+      "source_name": "CNBC Economy & Fed",
+      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "published_at": "2026-12-14T14:21:00+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "普京同意延长假期停火，窗口覆盖圣诞新年",
+      "summary": "特朗普称普京同意停火延至12月24-26日，共9天含前线与远程打击；BBC称实际喘息或仅6天",
+      "detail": "Axios：特朗普周一表示，普京已同意应他与泽连斯基的要求，将假期停火延长至12月24-26日；停火由此覆盖圣诞、新年与东正教圣诞，据俄国防部称包含前线与远程打击。BBC指出，若12月与1月两次停火都被遵守，乌克兰总共只能获得六天喘息——更像节日性战术暂停而非谈判突破。同期普京以视频方式现身G20，声称乌克兰战争「不是侵略」并抨击西方制裁，欧洲领导人当场谴责。",
+      "ai_analysis": "假期停火的信号价值低，谈判进展的信号价值高——目前后者没有。普京选在G20视频露面并否认侵略，是把停火当公关而非让步。对大类资产：地缘风险溢价短期回落但结构性不降，避险需求只是被延后，能源与航运的波动仍在。对A股属于情绪级影响，缺乏基本面延续性。",
+      "why_it_matters": "停火是节日公关，谈判与制裁才是主线。",
+      "importance": 2,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+      "published_at": "2026-12-14T17:25:20+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI动向",
+      "title": "OpenAI推出Skydive：ChatGPT直接替你操作Mac",
+      "summary": "macOS版ChatGPT大更新，可用语音指令让它点应用、跨软件干活，官方称比人快得多",
+      "detail": "OpenAI 推出 Skydive：ChatGPT 桌面端（macOS）重大升级，可用口语或文字指令让它实时「看见」并操作你的 Mac，用户可在它工作时随时接管引导。The Verge 称它能点击应用、完成任务，官方说法是「用人类所需时间的一小部分」，底层为新模型 GPT-6.1 Terra；TechCrunch 强调这是高速语音控制的电脑使用。WSJ CIO Journal 同期以《模型更聪明，瓶颈更大》为题，提到 OpenAI 发布 GPT-6.3 Astra，并称更强模型正把瓶颈推向系统与工程侧。",
+      "ai_analysis": "竞争焦点已从「模型多强」转向「谁接管你的操作入口」。一旦ChatGPT能稳定代点软件，Token消耗与失败成本会比聊天阶段高一个量级，推理算力需求继续向上。风险同样明显：权限、误操作、企业合规都是硬门槛，苹果把常听功能往后推正是这种阻力的镜像。个人用户应先给低权限账号试用；对国内基金，仍是推理算力与推理成本曲线的逻辑，不是纯题材。",
+      "why_it_matters": "AI从对话走到动手，推理算力与权限治理成两大瓶颈。",
+      "importance": 2,
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "published_at": "2026-12-14T19:34:24+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "大厂战略",
+      "title": "谷歌重做Gemini个人代理，对标Meta与OpenAI",
+      "summary": "WSJ：谷歌发布重新设计的Gemini个人代理，更直接对标Meta的Muse与OpenAI的Dot，随后该代理转免费",
+      "detail": "《华尔街日报》：Google 发布重新设计的 Gemini 个人代理（personal agent），让它在个人代理赛道更直接对标 Meta 的 Muse 与 OpenAI 的 Dot。随后 The Tech Buzz 报道称，Google 已将 Gemini Agent 转为免费以挑战 Meta 的 Muse；Moomoo 等媒体将其解读为「AI平台竞赛升级」。个人代理正从概念演示进入「免费换入口」的补贴阶段：谷歌用免费额度把用户拉进自家Agent生态，成本则转移到API与云计费侧。",
+      "ai_analysis": "个人代理是2026年最容易同质化的产品，胜负不在模型，而在免费额度与系统权限。谷歌选免费，本质是在OpenAI与企业入口之间抢终端用户，后续几乎必然靠API和云算力回收。这是真让利，但额度条款会更快变化，要盯官方说明而非二手报道。对基金：Agent免费化等于推理调用量放大，而不是算力价格战结束。",
+      "why_it_matters": "个人代理进入免费换入口阶段，推理调用量是受益方。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "开源监管",
+      "title": "美两党SAFE/TRACE法案：可封锁开放权重下载",
+      "summary": "两项两党法案拟加重AI开发者责任，允许美国阻断开放权重下载，并要求模型平台做银行式实名核验",
+      "detail": "Tom's Hardware：美国两党联合提出 SAFE AI 与 TRACE Act 两项法案，目标是开始对本国AI模型施加更严监管，含争议性条款：赋予美国政府阻止开放权重（open-weight）模型下载的权力，对 HuggingFace 这类模型托管平台施加类似银行的KYC式身份核验，并追究开发者严格责任。支持者强调安全与生物、网络风险外溢，反对者则看到开源生态被「许可化」的前兆。目前仍在提案阶段，尚未成法。",
+      "ai_analysis": "这是本期最容易被国内开发者忽略、实质影响却最直接的信号：一旦开放权重可被行政阻断、下载需实名，闭源大厂在合规上的优势将被制度化，开源分发成本上升。Llama式开放权重路线与HuggingFace的中立地位都会受压；中国开源模型出海路径天然受限。属中长期趋势拐点，短期只是噪音，但自建工具与模型选型要提前留地域与合规冗余。",
+      "why_it_matters": "开源权重从技术自由话题，变成行政许可话题。",
+      "importance": 2,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
+      "published_at": "2026-12-14T18:23:09+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI动向",
+      "title": "苹果暂缓Siri Recap与Live Rewind，常听手表延期",
+      "summary": "两项会把Apple Watch变成常听设备的AI功能推迟发布，苹果称继续打磨并回应社区反馈",
+      "detail": "The Verge：苹果推迟 Siri Recap 与 Live Rewind 的公开发布——它们本会让 Apple Watch Series 12 与 Ultra 4 变成「一直听着」的设备。苹果声明称将推迟公开发布，同时继续打磨并回应客户与更广泛社区的反馈。TechCrunch 补充：两项功能不会随最新软件更新上线，苹果会继续完善 Audio Intelligence，同时扩展 Siri AI 工具。同期 iOS/iPadOS/watchOS/macOS/visionOS 27.3 已推送。苹果CEO John Ternus 在播客中称自己每天多次使用AI，强调苹果并非在AI上「被动」，只是不愿「为技术而技术」。",
+      "ai_analysis": "AI硬件的第一道坎不是模型，而是监听合规与隐私舆论——苹果宁可延期也不放行常听功能，说明消费级Agent的「永远在场」仍是雷区。这对国内做AI硬件的厂商是同样约束：录音与常听会成为监管和舆情高压线。对市场影响有限，但「技术已就绪、场景被合规拖慢」决定了端侧AI落地比叙事慢得多。",
+      "why_it_matters": "端侧AI瓶颈正从模型换成监听合规与用户信任。",
+      "importance": 2,
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "published_at": "2026-12-14T18:24:00+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国内灾情",
+      "title": "甘肃地震致61人遇难，寒潮下搜救困难",
+      "summary": "甘肃地震已致61人死亡，建筑住宅倒塌，数十人据信被困，救援在严寒中推进",
+      "detail": "BBC：中国甘肃发生地震，已造成61人死亡；地震导致建筑与住宅倒塌，据信仍有数十人被困，搜救在严寒天气中进行。冬季夜间低温压缩了救援黄金期。素材未提供进一步的官方通报、震级与经济损失数据，后续以中国官方通报为准。",
+      "ai_analysis": "灾情的交易价值不在灾情本身，而在政策与财政的边际反应：冬季地震一般触发应急资金与重建需求，但规模不足以改变宏观。若官方通报伤亡与损失扩大，留意区域基建与银行的短期情绪，不必当系统性事件。它不构成任何配置逻辑，只是提醒宏观数据背后仍有真实脆弱性。",
+      "why_it_matters": "关注官方通报与重建政策，不构成配置逻辑。",
+      "importance": 1,
+      "source_name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T15:03:43+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "半导体",
+      "title": "Nova Lake原生DDR5-8000，32GB套条710美元起",
+      "summary": "泄露主板图显示Intel Nova Lake原生支持DDR5-8000，但32GB高频套条起价710美元，内存或贵过旗舰CPU",
+      "detail": "Tom's Hardware：泄露的主板布线示意图显示，下一代 Intel Nova Lake 桌面处理器将原生支持 DDR5-8000 内存。现实问题是价格——32GB 的 DDR5-8000 套条起价约 710 美元，报道直言内存价格可能轻松超过一颗旗舰CPU。这意味着内存厂商在涨价周期里掌握议价权，PC平台升级的成本结构正在被内存重新定价。素材未说明品牌与统计口径。",
+      "ai_analysis": "这是存储涨价周期向消费端传导的具体切片：高频DDR5套条已贵到「贵过CPU」的程度，背后是产能向HBM与服务器DRAM倾斜后的挤出效应。对A股半导体基金，存储与封装链的价格弹性是当前最硬的景气线索，但也是双刃——上游涨价对整机与模组厂是成本压力。属周期中段信号而非短期噪音，应盯服务器与手机内存报价，而非单一桌面产品。",
+      "why_it_matters": "内存贵过旗舰CPU，存储涨价正在向终端传导。",
+      "importance": 1,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+      "published_at": "2026-12-14T20:00:00+00:00"
+    },
+    {
+      "id": "item-11",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "资本动向",
+      "title": "Trump Media与核聚变公司合并获批准",
+      "summary": "Truth Social背后公司将与一家亏损核聚变企业合并，推进人造太阳商业化，是其最新一次转型",
+      "detail": "FT：Trump Media 集团（Truth Social 背后的实体）与一家核聚变公司的合并获得批准。报道称，两家都是有亏损的公司，合并旨在推进「驱动太阳的那种反应」（核聚变）的商业化，这也是该实体最新的一次转型。素材未披露交易金额、合并后控制权与融资安排细节。",
+      "ai_analysis": "把社交媒体壳与核聚变资产装在一起，是典型的叙事驱动交易：AI算力带来的电力焦虑让核聚变成为最容易融资的题材，而真正稀缺的是工程验证与时间。对A股映射，可控核聚变概念会被再度点燃（上期「洪荒70」破世界纪录已在情绪里），但合并获批只是起点，不是商业化里程碑。当情绪指标看，别当基本面。",
+      "why_it_matters": "AI电力焦虑让核聚变成最好卖的叙事，里程碑远未到。",
+      "importance": 1,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T17:52:19+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "pitch": "开源AI视频编辑器：写HTML直接渲染MP4，也能让编码代理改片",
+      "ai_take": "火在把剪辑变成代码任务，省掉时间轴；创作者与开发者值得试，成片质量仍要自己卡。",
+      "language": "TypeScript",
+      "stars_today": "+1,923",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "pitch": "把工具输出移出编码代理上下文窗口，SQLite检索，上下文减99%",
+      "ai_take": "解决Agent最真痛点：上下文被日志挤爆。值得先试，但要留意本地沙箱权限。",
+      "language": "JavaScript",
+      "stars_today": "+1,524",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "pitch": "金融市场「语言」基础模型：把K线行情当序列建模，做走势研究",
+      "ai_take": "适合做量化研究基线，别当实盘信号；亮点是金融时序的大模型化路径。",
+      "language": "Python",
+      "stars_today": "+352",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "NVIDIA",
+      "kind": "CEO发言",
+      "title": "黄仁勋受邀但缺席G20晚宴，国会要其备忘录",
+      "detail": "CNBC引消息人士：黄仁勋受邀参加G20晚宴但无法出席，Politico称其退出。同期康涅狄格州众议员称民主党将发传票，向鲁比奥索要「黄仁勋备忘录」。",
+      "ai_take": "老黄正被卷进政治程序，其涉华表态对Nvidia情绪的影响开始高于财报。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOczlzRHlVejUwcVlBYno5Qm9YSGF3ZnZ0dzRJaFkwajlKVERTeGRoVDRzaUVQcFpFbV8yRHlKRFcydjBCRkZ0Vkk2ZmhMbUhFeHpNU3NNZEFzV2w5QTR1WEEyT1hxUEJsX2tnUXg0MDRpOWdhdXFSZi1LbndSVjFYbEVUbzRqdUFaczhJdUd1T1htMEppeDBxZTNWdzNzS2drUGxac3hBV2V3MjViQWswRGVyLXFTV1lhRXhBV05B?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Gemini Agent转免费，对打Meta Muse",
+      "detail": "据 The Tech Buzz，Google 将 Gemini Agent 转为免费以挑战 Meta 的 Muse；Moomoo 等将其视为AI平台竞赛升级。",
+      "ai_take": "免费是真让利，意在抢入口；细读额度与后续条款比看二手报道重要。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXhyNmFSaXNvckhmSHpUY3l0a2RwcEk3NENycEowaTdkXzZSbVJSeHN5TWJLRUtYSzd1Vk1OQnppemJZVFA4V3dxYW1WbW52UTgyWnZaR19ldFJsUEMzdTg3NHJCRlhRbHNsX0pOUzZHRm9aNjRzbEoyMG4tSEw3SXN3THotQ3B6WUVmWDlaZmVRUU0?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Google AI Ultra额度可用于云算力与Gemini API",
+      "detail": "据 Howl.Link，Google AI Ultra 订阅额度现同时覆盖 Google Cloud 计算与 Gemini API 消耗。",
+      "ai_take": "把月费变成算力预付，重度用户要重算账；对开发者是降门槛。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YME9fNUROaTdTY29SOVBjT09MY3dsSmwxSThiaWluTS1fZnZIcml3MW94dmJoY1dxeXln?oc=5"
+    },
+    {
+      "company": "Anthropic",
+      "kind": "CEO发言",
+      "title": "Amodei：我也不真正理解AI如何运作",
+      "detail": "在《60分钟》访谈中，Anthropic CEO Dario Amodei 反复表示自己并不真正理解AI如何运作；Fortune 指出其他AI公司CEO也有类似表述。BI 整理了访谈的12条要点。",
+      "ai_take": "CEO公开承认不可解释，是为监管留门，也为能力叙事提前降风险。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUdTcDBjTHBwcTEwUDlBbUtuSjlhYkpkaE9TbGtCUVh5MFhSdXRlS1pJcEJrOUtLdXdndmVaQk9GcmR3Vk5HUGN4XzNSWkd3U2ZMQXVObzg4a1JfUWhELWhzMzVLUW1hMGNoYlNwdGFlMndXQzZyZEdRZ1hodUxDMHhpWFNvYWRuVUNpaWxvbGtBa3BPelRYTWhodHZrd2ZWS2QxdA?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "WSJ：中国「疲惫的下层」把经济苦涩写成诗",
+    "takeaway": "报道以说唱歌手夏杰等年轻人切入：他们在增速放缓中长大，「苦已经吃够了」。这类侧写比宏观数据更早暴露内需与青年信心的裂口。对依赖消费复苏的政策预期应当打折——科技与AI的景气无法独自对冲就业与收入预期的走弱。",
+    "source_name": "WSJ World",
+    "url": "https://www.wsj.com/world/china/chinas-weary-underclass-turns-economic-bitterness-into-poetry-5c5045ef?mod=rss_worldnews"
+  }
+}
