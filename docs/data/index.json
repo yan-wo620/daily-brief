@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-14 03:27",
-  "count": 12,
+  "updated_at_bj": "2026-12-14 10:37",
+  "count": 13,
   "editions": [
+    {
+      "edition_id": "2026-12-14-noon",
+      "date": "2026-12-14",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "G20迈阿密开场：习会见默茨，美称全球化终结，AI债务破2000亿",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-14 10:36",
+      "file": "data/2026-12-14-noon.json"
+    },
     {
       "edition_id": "2026-12-14-morning",
       "date": "2026-12-14",
