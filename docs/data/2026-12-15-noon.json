@@ -1,0 +1,598 @@
+{
+  "edition_id": "2026-12-15-noon",
+  "date": "2026-12-15",
+  "slot": "noon",
+  "slot_label": "午报",
+  "display_time": "13:00",
+  "slot_role": "中国全国局势与上午政策原文定调 + A股科技/AI/半导体主线催化 + 亚欧突发国际大事",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-15 16:52",
+  "generated_at_utc": "2026-12-15T08:52:57.132138+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 14945,
+      "completion_tokens": 12119,
+      "total_tokens": 27064,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 8054
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 14689
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 246
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 16,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    }
+  ],
+  "headline": "中国内需再失速，海光DCU-4G补位，英伟达回吐黄仁勋上任以来涨幅",
+  "tldr": [
+    "11月中国投资与内需继续低于预期、出口支撑，10年国债收益率跌至1.5%，市场押注通缩。",
+    "中央定调算力网“十五五”新增直接投资约4万亿，海光发DCU-4G加码国产系统级替代。",
+    "英伟达回吐黄仁勋回归以来全部涨幅，黄仁勋临时退出特朗普G20聚会，AI交易被再定价。"
+  ],
+  "ai_overview": "本时段主线是“内外两套定价”。国内总量走弱，资金转向政府可主导的资本开支：算力网“十五五”新增直接投资约4万亿，海光发DCU-4G并与松应做具身智能国产底座适配；10年国债收益率跌至1.5%，说明宽松预期已充分、市场在押注通缩。外部则是AI交易从“算力稀缺”转向“现金流回收”：英伟达回吐黄仁勋回归以来全部涨幅，他退出特朗普G20聚会，Oracle强调2030年前资金到位。易被忽略的风险是全球capex放缓滞后传导至国产订单，易被高估的是发布会。",
+  "fund_radar": {
+    "stance": "中性观望",
+    "summary": "内部流动性预期友好（10年国债1.5%、宽松预期充分），需求端却靠财政订单：算力网4万亿与海光DCU-4G国产系统配套；外围AI交易正对“capex回收速度”再定价，英伟达已回吐黄仁勋回归以来全部涨幅。取向是结构重于仓位：国产算力系统集成与具身智能仿真链条逻辑更实，纯情绪跟涨的算力外围需降权。",
+    "watch_points": [
+      "今晚美股科技股与AI基建链是否延续回吐，尤其算力、云厂信用相关叙事",
+      "年底政策落地口径：“六张网”与算力网的资金结构、项目清单",
+      "海光DCU-4G及集群方案是否披露具体客户与订单",
+      "11月数据后债市与汇率走向，是否触发更强宽松预期"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内经济",
+      "title": "11月关键指标全面低于预期，出口成唯一亮点",
+      "summary": "中国11月投资端低迷延续、地产资本开支拖累，零售等内需指标不及预期，外需支撑制造业。",
+      "detail": "CNBC 12月15日报道，中国11月主要经济指标普遍低于市场预期，投资低迷延续，并称房地产投资的“干旱”在加剧，海外需求则让工厂维持健康。华尔街日报同步以“中国经济进一步失速，出口是唯一加分项”为题，指出内需与地产资本开支的双重拖累。数据发布时点在中央经济工作会议定调“六张网”之后，市场对“政策托底与内需缺位”的分歧进一步放大（同期FT记录10年期国债收益率降至1.5%，见另一条）。",
+      "ai_analysis": "内需短期难靠消费自愈，政策资源因此集中投向政府可主导的资本开支，这也是A股算力主线订单来自财政与国企、消费复苏并非主因的基本原因。代价是结构越偏投资，通缩与收益率的压力越难自然解除。对科技基金，这意味着“分母端宽松、分子端靠订单”的组合，但总量走弱最终会压风险偏好。",
+      "why_it_matters": "内需失速把政策资金推向算力基建，主线靠财政",
+      "importance": 3,
+      "source_name": "CNBC Economy & Fed",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "published_at": "2026-12-15T03:30:00+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "半导体催化",
+      "title": "海光发布DCU-4G与超节点架构，冲击英伟达受限位",
+      "summary": "海光信息推出新一代AI处理器DCU-4G及配套集群架构，定位训练与推理，直接填补受限的英伟达高端产品空位。",
+      "detail": "SCMP 12月15日报道，中国芯片设计公司海光信息发布新一代AI处理器DCU-4G，并配套下一代计算集群（超节点）架构，设计目标同时覆盖大模型的训练与推理负载。报道将其置于美国出口管制推动中国“去英伟达化”的背景下：华盛顿限制高端英伟达芯片入华，国产厂商以“芯片+集群+软件适配”整体方案填空。同日IT之家消息，海光与松应科技签署战略合作，推动具身智能仿真训练平台运行在国产算力底座（海光CPU、DCU）上，此前已完成运动控制训练验证。",
+      "ai_analysis": "这已超出单卡追平，指向“集群+软件栈”整套交付，这正是出口管制下最现实的国产路径。对市场的信号是：国产算力叙事从“替代订单”升级为“系统级配套（含物理AI仿真）”，可验证性落在板卡、互联、内存、散热与系统集成，而非单一GPU参数。风险是生态成熟度、良率产能，短期公告多于收入；别把发布当业绩。",
+      "why_it_matters": "国产算力从单卡替代升级为系统级交付，可验证性上移",
+      "importance": 3,
+      "source_name": "SCMP Tech & Chips",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+      "published_at": "2026-12-15T08:09:24+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美股映射",
+      "title": "英伟达回吐黄仁勋回归CEO以来全部涨幅",
+      "summary": "CNBC称英伟达股价已抹去黄仁勋回归任CEO以来的全部涨幅，同日科技股领跌大盘。",
+      "detail": "CNBC 12月15日报道，英伟达股价已回吐自黄仁勋回归担任CEO以来的全部涨幅；同日华尔街日报市场栏目以“科技股领跌”为题，提到全球领导人齐聚与Anthropic走强。另有Politico与Newser报道，黄仁勋临时退出特朗普在G20期间的聚会、未出席晚宴。报道并列的语境是：市场开始重新定价AI资本开支向收入与利润转化的节奏，单卡性能不再是唯一定价依据。",
+      "ai_analysis": "英伟达跌回“黄仁勋回归以来起点”，说明AI交易的定价基准正从“算力稀缺”切换到“现金流回收速度”。对A股映射：此前跟涨的算力、光模块、PCB情绪面承压，但国产替代链因外部越紧可能反而受益。注意别把美股回撤简单读作“利好国产”，全球AI资本开支若整体放缓，国内订单节奏也会滞后受波及；这是再定价，不是一天情绪。",
+      "why_it_matters": "AI交易基准从算力稀缺转向现金流回收速度",
+      "importance": 3,
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
+      "published_at": "2026-12-15T04:29:00+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内政策",
+      "title": "算力网“十五五”新增直接投资预计约4万亿",
+      "summary": "中央经济工作会议部署加快推进“六张网”，算力网是其中之一，新增直接投资预计约4万亿元。",
+      "detail": "中新网财经12月15日报道，中央经济工作会议在定调明年经济时，将加快推进“六张网”规划建设列为重要部署，算力网是“六张网”的重要组成部分。“十五五”期间，算力网新增直接投资预计约4万亿元。报道沿产业链走访多个大型智算集群，指向国产算力产业正在获得新订单与新机遇。",
+      "ai_analysis": "4万亿的统计口径是“新增直接投资”，落地形态更可能是国家与地方智算中心、网络与电力配套，资金先落到电网、制冷、IDC、光模块、服务器集成，再到国产GPU/DCU订单。对基金持仓的含义是“国产替代+基建”双轮，但必须分清谁真拿单、谁只是概念。另一重风险是投资形成产能后利用率不足的老问题会重现，需盯上架率。",
+      "why_it_matters": "4万亿资金先落在配套基建，订单顺序决定受益差异",
+      "importance": 2,
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749040.shtml",
+      "published_at": "2026-12-15T08:10:28+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "利率信号",
+      "title": "中国10年期国债收益率触及1.5%纪录低位",
+      "summary": "FT报道中国10年期收益率降至1.5%，在全球债市遭抛售时逆势走强，投资者押注通缩。",
+      "detail": "英国《金融时报》12月15日报道，中国借款成本跌至历史低位，10年期国债收益率触及1.5%，在全球债市普遍抛售的背景下逆势上行（价格走高）。报道称投资者正以此押注通缩压力与需求疲弱，这与同日公布的中国11月经济指标不及预期互相印证。",
+      "ai_analysis": "1.5%的长端利率意味着市场在给“低名义增长”定价，宽松预期已相当充分，时间点也解释了成长股仍能维持估值的原因。但低收益率会放大长久期资产的波动：一旦政策转向再通胀，或债券供给放量，回撤空间不小。对科技/AI基金，利率本身就是这一轮估值的主要杠杆，不能只看产业新闻。",
+      "why_it_matters": "宽松预期已较充分，利率成为成长股估值的杠杆",
+      "importance": 2,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
+      "published_at": "2026-12-15T05:00:17+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "中美局势",
+      "title": "特朗普与习近平今年第四次会晤，障碍仍多",
+      "summary": "BBC中文报道，美中领导人将举行今年第四次、也是最后一次会晤，双边关系仍面临多项结构性阻碍。",
+      "detail": "BBC中文12月15日报道，在美中领导人今年第四次、也是最后一次会晤之际，双边关系面临若干结构性障碍。同期G20峰会在美国迈阿密举行，SCMP记录第一天动态：在中日关系紧张背景下习近平与日本首相高市早苗握手，英伟达CEO黄仁勋未出席晚宴。BBC另报道，美国在G20与越南、印度签署贸易协议，特朗普称将降低美国出口关税、利好农业、国防与航空航天。",
+      "ai_analysis": "高频会晤本身说明双方都要控制风险，但立法与管制线并不同步：美国众议院于12月9日通过《2026年联网车辆安全法》，把中国主要车企挡在门外至约2042年（见另一条），可见“国家安全”立法具跨党派黏性。结论是别用“关系缓和”去交易管制风险，管制是慢变量、会被包装成国家安全而非谈判筹码。",
+      "why_it_matters": "会晤控风险，但“安全立法”线仍在单向前进",
+      "importance": 2,
+      "source_name": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T03:15:06+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "CEO动向",
+      "title": "黄仁勋临时退出特朗普G20聚会、未赴晚宴",
+      "summary": "Politico与Newser报道，英伟达CEO黄仁勋退出特朗普在迈阿密俱乐部办的G20相关聚会，跳过晚宴。",
+      "detail": "Politico与Newser 12月15日报道，英伟达CEO黄仁勋退出（pulls out of）特朗普的G20相关聚会，未出席晚宴；SCMP的G20首日综述同样记录了“黄仁勋跳过晚宴”。该消息与同日“英伟达股价回吐其回归CEO以来全部涨幅”的报道同时出现，缺席时机引发市场讨论。",
+      "ai_analysis": "芯片公司CEO在政治场合缺席通常出于风险控制：在中美双向管制周期，最怕被两边同时当作筹码。真正看点是英伟达在华可售产品线持续收窄、且美国政府在AI算力分配上的行政影响力在上升。对个人的提醒：把CEO行程当作政治压力而非产品节奏的代理变量，别过度解读。",
+      "why_it_matters": "CEO缺席政治场合，说明企业正主动降低政策风险",
+      "importance": 2,
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWRnSG5TYThRYjgzc2pyZW9DTkpkOTl1Yy1yTER3OWlrdnRxQ3RMNDhkYXB0YjZTMllzN0hoV0RUcFJmV1hNX1hXbXJDVUhBaTNKZ3pDZURCeGVtMkdMNzZ4VGxiLVRVdXpZYkxsNGNNQUpsMDd6TWJrMjZjY2k2dFF2cGxNaHZDLXpqc29jZmItTWtjWFMwZktTSGJNdU9KUG9QM0dtT1dLSnhZbGRmaTB2X05CM0U?oc=5",
+      "published_at": "2026-12-14T21:09:00+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "AI资本开支",
+      "title": "Oracle称AI基建2030年前资金到位，但缺口仍在",
+      "summary": "Oracle回应AI看空者称AI基建“资金完全到位到2030年”，报道同时点出其RPO与资本开支的缺口。",
+      "detail": "TechCrunch 12月14日报道，Oracle公开回应AI看空者，称其AI基础设施建设“至2030年资金完全到位”（fully funded）。报道同时指出，公司的剩余履约义务（RPO）凸显了资本开支与收入兑现之间的差距，这正是市场质疑AI基建回报的核心所在。",
+      "ai_analysis": "AI基建争论已从“需求真假”变成“融资结构与兑现节奏”：RPO能否转成收入、靠经营现金流还是债务支撑capex，是分水岭。若云厂与算力商开始依赖债务扩张，利率与信用利差就会进入算力股的定价方程。对A股服务器、光模块、电源链，这意味着客户融资能力决定订单含金量，账面订单不等于现金流。",
+      "why_it_matters": "算力订单的含金量取决于客户现金流，而不只订单",
+      "importance": 2,
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "published_at": "2026-12-15T00:46:47+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "模型开源",
+      "title": "Unsloth量化DeepSeek V4.1-Flash：64GB内存可跑",
+      "summary": "Unsloth推出动态量化GGUF版，1-bit版保留约91.2%精度、体积从515GB压至250GB。",
+      "detail": "IT之家12月15日报道，UnslothAI宣布成功量化DeepSeek V4.1-Flash-1214，推出动态量化GGUF版本。官方文档称内存要求为“64GB RAM+VRAM（或统一内存）”，最低可跑1-bit量化版；存储需至少233GB固态硬盘，其中110GB的Engram表按需从硬盘读取，MoE部分用LRU缓存只常驻一小部分内存。据Unsloth，1-bit版保留约91.2%精度的同时体积由515GB压缩至250GB（约减54%），并在Terminal Bench等基准上做了测试。",
+      "ai_analysis": "现实意义是本地部署门槛继续下探：统一内存64GB的机器就能跑Flash级国产模型，精度代价约9%，个人与小团队可开始私有化推理。但233GB SSD需求与按需读盘意味着瓶颈在IO，不适合延迟敏感的实时服务。对产业链的张力在于：模型侧能效压缩会削弱对高端算力的“短边”需求。",
+      "why_it_matters": "本地推理门槛再降，模型压缩与算力需求互相牵制",
+      "importance": 1,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/042/195.htm",
+      "published_at": "2026-12-15T08:10:35+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "贸易壁垒",
+      "title": "美联网车法把中国车企挡到约2042年",
+      "summary": "SCMP称美国众议院12月9日通过的《2026联网车辆安全法》主要限制自实施起15年，可每5年延续。",
+      "detail": "SCMP 12月15日刊发评论并回顾：12月9日美国众议院通过《2026年联网车辆安全法》，主要限制自法案实施起15年有效，并可按国家安全理由每5年延期，评论测算将中国主要车企挡在美国市场之外直到约2042年。文章并称华盛顿此前已有高壁垒，2024年美方已提高301条款相关关税。评论的核心观点是：缺少中国竞争，美国车企失去的可能多于获得。",
+      "ai_analysis": "这项法案超出汽车新闻范畴，是“国家安全化立法”模板向联网、数据、软件定义产品复制的又一例，且具备十几年周期与跨党派延续性——谈判可调空间有限。对A股的含义：整车出海美国基本无路径，机会转向非美市场与零部件、软件出海；同一套立法逻辑也可用来预判AI芯片与算力设备的下一轮限制。",
+      "why_it_matters": "安全立法模板外溢，出口链路径被长期压缩",
+      "importance": 1,
+      "source_name": "SCMP Tech & Chips",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3377933/without-chinese-competition-us-carmakers-may-lose-more-they-gain",
+      "published_at": "2026-12-15T08:30:06+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "mksglu/context-mode",
+      "pitch": "把工具输出挡在编码代理上下文窗口外，沙箱+SQLite FTS5检索，号称上下文字节减99%",
+      "ai_take": "切中长会话变慢与费用痛点，兼容Claude Code、Codex、Gemini CLI多宿主，值得试用但注意本地插件权限",
+      "language": "JavaScript",
+      "stars_today": "+1,527",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "pitch": "开源AI视频编辑器：写HTML渲染MP4，可用Claude Code/Codex改写或复刻素材",
+      "ai_take": "HeyGen把“代码即视频”开源抢位，做批量视频的开发者可跟；项目极新，成熟度待验",
+      "language": "TypeScript",
+      "stars_today": "+1,514",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "pitch": "一条命令，从数百模型与提供商中筛出能跑在你当前硬件上的那个",
+      "ai_take": "本地模型选型工具，门槛极低；配合DeepSeek量化可在低配机器上先看能跑什么再下载",
+      "language": "Rust",
+      "stars_today": "+547",
+      "url": "https://github.com/AlexsJones/llmfit"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "云配额页提前露出Lyria 4与Gemini Decision 2",
+      "detail": "Crypto Briefing 12月15日报道，Google Cloud的配额（quotas）页面列出了尚未发布的Lyria 4与Gemini Decision 2两个模型，通常被视为发布节奏的侧证。",
+      "ai_take": "配额页先泄漏是谷歌惯常路径；可提前规划接入，但别把列表当发布承诺",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Jd2I0NV91NmRzNl9EclZMaFZIN0YtcGw4V2s3MF9hX0EyaHk0VVkwTEhMZTFSNHY4YUlTR1dQTW90ei13dGhvUk14QzIyendBLVkzN19HamhBbG1JemFwSm51LWJCSF9LZ29QdGtHWW9ISjI5Nnc?oc=5"
+    },
+    {
+      "company": "Anthropic",
+      "kind": "CEO发言",
+      "title": "Amodei：我并不真正知道AI如何运作",
+      "detail": "Fortune 12月15日报道，Anthropic CEO Dario Amodei多次表示他并不真正理解AI模型内部如何运作，并称自己不是唯一这么说的AI公司CEO。",
+      "ai_take": "可解释性缺位是行业真实短板，也是监管准入的抓手；用户仍须人工复核关键输出",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkRVTnhVUmlwMHZ0QlFjT3lXdHhUb0hfU0tZR0NUV0RWUk1PeVMzVFNIX1NqWjlYM2xqVTJOUEY4TTVrRmItQ3hkalg0NHlibnZoS1pjWGJVT0Rhb0lpUWZoQkNwN1BpeHBOVV8wN3htNzc3OW8yUnh5OFZsZDh0ZEJOUHVlVlk2X1huWlNMaklFWElHS0RWREMxVzJKNXBxa1dxT2d3?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "谷歌修补Antigravity耗损SSD的缺陷",
+      "detail": "据Pasquale Pillitteri报道，谷歌已为Antigravity的一处缺陷发布补丁，该问题被指会持续写盘、损耗固态硬盘。",
+      "ai_take": "代理类工具的高频写盘在制造新运维坑，装前先看版本与磁盘写入量",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlcGg1X2syeXBxSHotb2VPRHE2VGFzVlN1NjZTN1pYbHdvSGUtTE5CZmxENUoxTnZGay1xS0NXdklXZ0haaDRkRUlPWGV5bW1yVDBrRVk2bFZkSTN0ZWwzMFhGaXppb2R1YUVCNjZTU3JjV3p2ZER2LVZwb0EtSk0?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "Oracle自证“2030年前资金到位”，但RPO与capex的缺口仍在",
+    "takeaway": "Oracle用“fully funded through 2030”回应AI看空者，报道同时点出剩余履约义务与资本开支、收入兑现之间仍有差距。反共识视角：AI基建的风险已从“需求有无”转到“融资结构与兑现节奏”，一旦云厂更多靠债务加杠杆，利率与信用利差就会成为算力股的定价变量。对A股算力链的启示是——客户融资能力决定订单含金量，账面订单不等于现金流。",
+    "source_name": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+  }
+}

@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-15 05:29",
-  "count": 15,
+  "updated_at_bj": "2026-12-15 16:52",
+  "count": 16,
   "editions": [
+    {
+      "edition_id": "2026-12-15-noon",
+      "date": "2026-12-15",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "中国内需再失速，海光DCU-4G补位，英伟达回吐黄仁勋上任以来涨幅",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-15 16:52",
+      "file": "data/2026-12-15-noon.json"
+    },
     {
       "edition_id": "2026-12-15-morning",
       "date": "2026-12-15",
