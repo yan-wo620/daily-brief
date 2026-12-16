@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-16 23:36",
-  "count": 20,
+  "updated_at_bj": "2026-12-17 04:24",
+  "count": 21,
   "editions": [
+    {
+      "edition_id": "2026-12-17-morning",
+      "date": "2026-12-17",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "美联储多数派酝酿2027年多次加息，AI资本开支撞上电力与估值天花板",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-17 04:23",
+      "file": "data/2026-12-17-morning.json"
+    },
     {
       "edition_id": "2026-12-16-evening",
       "date": "2026-12-16",
