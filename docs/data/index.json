@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-16 17:37",
+  "updated_at_bj": "2026-12-16 23:36",
   "count": 20,
   "editions": [
     {
@@ -8,9 +8,9 @@
       "slot": "evening",
       "slot_label": "晚报",
       "display_time": "20:00",
-      "headline": "中美元首谈芯片合作，美联储担忧压住美股，黄仁勋风险升级",
-      "item_count": 11,
-      "generated_at_bj": "2026-12-16 17:36",
+      "headline": "中美缓和信号遇新国会考验，AI监管与芯片禁令成主线",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-16 23:35",
       "file": "data/2026-12-16-evening.json"
     },
     {

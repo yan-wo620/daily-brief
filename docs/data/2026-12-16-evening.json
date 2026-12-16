@@ -6,29 +6,29 @@
   "display_time": "20:00",
   "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-16 17:36",
-  "generated_at_utc": "2026-12-16T09:37:26.983058+00:00",
+  "generated_at_bj": "2026-12-16 23:35",
+  "generated_at_utc": "2026-12-16T15:36:52.172987+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 16086,
-      "completion_tokens": 16395,
-      "total_tokens": 32481,
+      "prompt_tokens": 15423,
+      "completion_tokens": 16938,
+      "total_tokens": 32361,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 11603
+        "reasoning_tokens": 12957
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 15830
+      "prompt_cache_miss_tokens": 15167
     }
   },
   "source_stats": {
     "total_sources": 37,
     "ok_sources": 37,
-    "total_items": 242
+    "total_items": 247
   },
   "source_status": [
     {
@@ -37,7 +37,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 10,
-      "kept": 10,
+      "kept": 7,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 6,
-      "kept": 3,
+      "kept": 6,
       "error": null
     },
     {
@@ -54,8 +54,8 @@
       "name": "Hacker News",
       "group": "ai_github",
       "ok": true,
-      "fetched": 18,
-      "kept": 18,
+      "fetched": 17,
+      "kept": 17,
       "error": null
     },
     {
@@ -190,7 +190,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 4,
+      "kept": 8,
       "error": null
     },
     {
@@ -244,7 +244,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 6,
-      "kept": 5,
+      "kept": 6,
       "error": null
     },
     {
@@ -361,23 +361,25 @@
       "group": "world",
       "ok": true,
       "fetched": 6,
-      "kept": 5,
+      "kept": 6,
       "error": null
     }
   ],
-  "headline": "中美元首谈芯片合作，美联储担忧压住美股，黄仁勋风险升级",
+  "headline": "中美缓和信号遇新国会考验，AI监管与芯片禁令成主线",
   "tldr": [
-    "中美元首同意芯片合作、美方愿扩大出口，但未点名芯片型号，执行权仍在美方监管部门手里",
-    "道指2026年累计转跌，美联储与通胀担忧重新压制科技估值，甲骨文大涨也没能带起科技板块",
-    "英伟达CEO黄仁勋的个人指控进入中美高层对话，治理风险开始影响芯片政策的节奏"
+    "中美元首G20释放芯片与台湾缓和信号，但民主党控制新国会后对华强硬压力将上升。",
+    "四州总检察长起诉OpenAI、Anthropic等，要求停止前沿模型开发，AI监管升级。",
+    "中国军方被曝仍订购英伟达AI芯片用于机器人和无人机，禁令执行漏洞强化国产替代。"
   ],
-  "ai_overview": "今天三条线其实是一条：中美芯片口头松绑（美方愿出口更多芯片），同时英伟达CEO的合规与信任问题继续加压——出口许可与人事信任被绑进同一盘棋，但措辞远比执行脆弱。另一头，美联储与通胀担忧让道指年内转跌，AI 叙事正被利率重新定价。市场容易忽略的是：AI 就业冲击以“静默冻结招聘”的形式发生，削弱经济动能的同时也给了降息理由。对A股科技基金来说，外部是分母端压力，内部液冷 CDU、本地推理主机确有落地，取舍时要盯型号与订单。",
+  "ai_overview": "本时段的核心不是G20表面的缓和，而是美国内部政治把对华科技政策推向更碎片化：新国会对特朗普的芯片与台湾橄榄枝构成牵制，州总检察长又把AI安全争议从内容责任升级为研发禁令。中国军方被曝仍采购英伟达芯片，说明高端算力需求真实、禁令执行有漏洞，却也强化国产替代紧迫性。市场可能低估Nvidia治理调查与AI诉讼对风险溢价的二阶影响；国产链有订单逻辑，但高端制程与生态差距仍在，政策主题不能替代盈利验证。",
   "fund_radar": {
     "stance": "中性观望",
-    "summary": "外部：道指年内转跌、美联储与通胀担忧重启，美股科技估值承压，对A股科技是分母端压力；同时中美元首表态“芯片合作”，若高端型号真放开，短期压制国产替代情绪、利好算力应用端。国内：液冷 CDU、Arm+NPU 本地推理主机等硬件落地说明 AIDC 供应链与终端推理在推进，但都缺可量化订单口径。",
+    "summary": "纳指因芯片希望反弹，但四州AI诉讼、英伟达治理调查与Databricks高估值说明风险偏好并不稳固；中美G20缓和面临新国会压力，芯片禁令执行漏洞与SK海力士/美光封装布局强化供应链博弈。国内中央经济工作会议强调新动能，政策底明确，但盈利验证仍关键。",
     "watch_points": [
-      "美方对华芯片出口的具体型号清单，以及国会/州检层面的反弹",
-      "A股算力链的订单与财报口径验证：液冷、电源、NPU"
+      "英伟达纽约AG调查与黄仁勋关联交易披露",
+      "美国四州AI诉讼是否申请临时禁令",
+      "SK海力士/美光先进封装与存储链资本开支",
+      "国内新动能配套政策与L3/具身智能订单"
     ]
   },
   "items": [
@@ -385,236 +387,221 @@
       "id": "item-01",
       "category": "china_macro_fund",
       "category_label": "中国与基金",
-      "tag": "中美博弈",
-      "title": "新华社：中美元首同意芯片合作，美方愿扩大出口",
-      "summary": "中方称中美元首同意在芯片领域合作，特朗普表示愿向中国出口更多芯片，但未说明具体型号与范围。",
-      "detail": "新华社报道，习近平与特朗普周二在迈阿密共进约两个半小时晚餐后，中方称两国同意在芯片领域“合作”、实现互利共赢；报道引述特朗普表示，美方愿意向中国出口更多芯片。这是两人今年第四次会面。报道未说明讨论了哪些类型的芯片、是否涉及高端 AI 加速卡，也没有时间表。FT 与 SCMP 均指出，这一表述出现在英伟达丑闻受审查、G20 人工智能监管议题进展有限的背景之下。",
-      "ai_analysis": "这是措辞层面的松绑，不是政策层面的松绑：真正的变量是型号（是否含高端 AI 加速卡）与出口许可执行，而华盛顿鹰派、国会与州检正在同时加压，任何落地都可能反复。对A股而言，高端芯片若真放量，短期压制国产替代情绪、利好算力应用与服务器链；但基准假设应是“范围有限、节奏可控”，别把一句话当周期拐点。",
-      "why_it_matters": "芯片出口口径松动，型号与执行才是真变量",
+      "tag": "中美关系",
+      "title": "特朗普芯片与台湾橄榄枝，能撑过新国会吗",
+      "summary": "习特年内第四次会晤后，特朗普在台湾与芯片出口上释放缓和信号，但民主党将控制国会并施压。",
+      "detail": "SCMP报道，习近平与特朗普今年第四次会晤结束，美方在台湾和芯片出口上出现一些和解信号，分析人士认为双方致力于构建建设性战略稳定关系。但这一承诺可能很快受考验：民主党即将控制国会，并开始对特朗普施压。报道未给出具体政策细节，重点在政治周期对缓和可持续性的约束。",
+      "ai_analysis": "缓和的本质是双方都需要窗口期：美国压通胀、稳市场，中国稳增长、稳产业链。但新国会和2028政治周期会把对华强硬制度化，芯片出口与台湾议题随时可能反复。对A股科技基金，不宜把缓和线性外推为管制放松；真正影响估值的是国产替代订单和政策定调。",
+      "why_it_matters": "对华缓和是战术窗口，不是制度转向。",
       "importance": 3,
       "source_name": "SCMP China",
-      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
-      "published_at": "2026-12-16T09:27:16+00:00"
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378353/will-trumps-olive-branches-chips-and-taiwan-survive-new-congress",
+      "published_at": "2026-12-16T14:00:09+00:00"
     },
     {
       "id": "item-02",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "美联储",
-      "title": "道指年内转跌，美联储与通胀担忧压制美股",
-      "summary": "道指2026年累计转跌，美联储与通胀担忧压制股市；同组报道称特朗普考虑提名 Bill Pulte 任驻联合国大使。",
-      "detail": "WSJ Markets 当日两篇市场早报的基调一致：一篇为《道指2026年转跌，美联储担忧拖累股市》，另一篇为《通胀担忧下道指漂红》。配套要点提到，甲骨文（Oracle）股价飙升也未能托起科技板块，说明资金对 AI 相关标的的追价意愿在利率预期面前退让。同组报道还提及特朗普正考虑提名 Bill Pulte 出任美国驻联合国大使。素材未给出具体点位与涨跌幅。",
-      "ai_analysis": "关键不在道指点位，而在折现率：通胀担忧重新抬头时，AI 叙事的估值扩张先被挤压，甲骨文大涨托不起板块就是证据。这对 A股科技基金是分母端压力，而非产业逻辑破坏。反过来，若“静默招聘冻结”继续压低劳动需求，降息理由会被强化——这是当前市场最不愿定价的一层。",
-      "why_it_matters": "利率与通胀重新成为科技股定价的瓶颈",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "出口管制",
+      "title": "中国军方被曝订购英伟达AI芯片用于无人系统",
+      "summary": "WSJ称尽管美国禁令，中国军方仍下单采购英伟达AI芯片，用于机器人和无人机。",
+      "detail": "WSJ World报道，中国军方已订购英伟达AI芯片，用于机器人和无人机，尽管美国实施出口禁令。报道摘要未披露具体芯片型号、数量或采购路径，但这一消息将焦点拉回美国出口管制的执行漏洞与第三国转口风险。报道同一栏目还提及终身教授时代结束等话题。",
+      "ai_analysis": "若报道成立，说明高端AI芯片的灰色需求仍强，禁令难以完全切断，反而可能加速美国收紧审查；对国产算力链是需求真实与替代紧迫的双重信号。短期利好国产GPU、封装、服务器情绪，但高端制程和软件生态差距仍是硬约束，别把禁令漏洞当长期商业模式。",
+      "why_it_matters": "禁令执行漏洞强化国产替代，但高端差距未解。",
       "importance": 3,
-      "source_name": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
-      "published_at": "2026-12-15T22:35:00+00:00"
+      "source_name": "WSJ World",
+      "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6?mod=rss_worldnews",
+      "published_at": "2026-12-16T10:50:00+00:00"
     },
     {
       "id": "item-03",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "半导体风险",
-      "title": "特朗普称与习近平谈过黄仁勋指控，称其有权为华工作",
-      "summary": "特朗普透露已与习近平谈及针对黄仁勋的指控，并称若美方“对他够坏”，黄有权为中国工作。",
-      "detail": "CNBC 报道，特朗普表示他已与习近平谈过针对英伟达CEO黄仁勋的指控；Business Insider 引述其表态称，如果美方“对他够坏”，黄仁勋有权为中国工作。同期，纽约时报、The Hill、i24NEWS 等报道黄仁勋在听证中承认与更多外国女性存在关系，引发治理担忧；WSJ 早前报道纽约州总检察长正调查英伟达董事会与高层对其与 Megaspeed 前高管关系及相关交易的知情程度，Bloomberg 称英伟达面临更多审查。",
-      "ai_analysis": "这是治理风险，不是订单风险——但两者会互相传染：CEO 的信任问题一旦与出口许可、政府关系绑在一起，任何对华芯片放宽都会被监管与鹰派放大审查。判断为短期情绪扰动、中期政策摩擦项。对A股芯片，别把个人丑闻当周期信号；真正要盯的是董事会动作，以及州检、国会是否介入规则层面。",
-      "why_it_matters": "CEO个人风险已被卷入中美芯片议价",
+      "tag": "AI监管",
+      "title": "四州起诉OpenAI等，要求叫停前沿模型开发",
+      "summary": "四州在罗德岛联邦法院起诉前沿AI公司，指其明知开发不安全产品，寻求叫停新模型训练。",
+      "detail": "Axios报道，四个州的总检察长在罗德岛联邦法院对OpenAI、Anthropic等前沿AI公司提起诉讼，指控它们明知在开发不安全产品，并请求法院叫停新模型的训练与开发。这是对AI竞赛最严肃的法律挑战之一，诉讼称这些公司连自家员工都担心系统不可控。报道未说明具体州名与完整被告名单。",
+      "ai_analysis": "诉讼核心不是赔钱，而是把研发活动纳入禁令救济，等于要求法院提前接管AI安全节奏。短期获紧急禁令概率不高，但会推高合规成本和保险溢价，并成为州级监管模板。对AI基金，情绪扰动大于立刻的盈利冲击，却会强化安全与合规溢价，国产模型需提前补治理叙事。",
+      "why_it_matters": "AI监管从内容责任升级为研发禁令风险。",
       "importance": 3,
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5",
-      "published_at": "2026-12-16T01:14:00+00:00"
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+      "published_at": "2026-12-16T13:08:09+00:00"
     },
     {
       "id": "item-04",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "AI监管",
-      "title": "FT：中国出现“水货”渠道，转售 Anthropic Claude 访问",
-      "summary": "Anthropic 明令禁止在华使用其模型，但 FT 发现存在新的规避方式：中间商售卖 Claude 访问权限。",
-      "detail": "FT 报道：Anthropic 禁止在中国境内使用其模型，理由是防止模型能力被“利用”（exploitation）；但报道称一种新的变通办法已被识别出来——有中间商（报道以“私酒贩”作比）向中国用户出售访问 Claude 的渠道。报道未披露这些渠道的规模、定价或涉及的具体模型版本。由于 Anthropic 明令禁止在华使用，这类接入属于违规渠道。",
-      "ai_analysis": "这条的价值是反证需求：禁售禁不了需求，只会把需求推给灰色渠道。对A股的含义是国产模型与本地部署的替代空间再次被确认；对个人与企业则是合规提醒——走灰道接入随时断供、账号不可控，不能写进工作流依赖。真正的竞争不是谁禁止谁，而是谁能在合规前提下给出可接受的性价比。",
-      "why_it_matters": "访问管制难挡需求，国产替代空间被验证",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "美俄最大战俘交换，2000余人于白俄罗斯获释",
+      "summary": "美特使Kushner与Witkoff参与监督，2000多名战俘在周二至周三交换，为开战以来最大规模。",
+      "detail": "BBC报道，美国特使Jared Kushner和Steve Witkoff出席并监督了俄罗斯与乌克兰之间规模最大的战俘交换。周二至周三在白俄罗斯，超过2000名战俘被交换，是俄罗斯战争开始以来最大的一次同类交换。WSJ称交换涉及数千名战俘，发生在双方同意的假期停火之前。报道未说明交换比例和具体停火安排。",
+      "ai_analysis": "战俘交换加假期停火说明双方在战场外寻找谈判筹码，但特朗普团队介入让欧洲安全架构更依赖美国交易式外交。对市场，能源与欧洲风险溢价可能短线回落，但停火不等于和平，制裁与军备开支长期化仍是基准情形。不要将人道进展直接当作风险解除。",
+      "why_it_matters": "人道突破不等于地缘风险解除。",
       "importance": 2,
-      "source_name": "Financial Times",
-      "url": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
-      "published_at": "2026-12-16T05:00:06+00:00"
+      "source_name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:22:58+00:00"
     },
     {
       "id": "item-05",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "AI就业",
-      "title": "WSJ：AI 真正的就业杀手不是裁员，而是静默冻结招聘",
-      "summary": "大雇主并未大规模裁员，而是悄悄搁置空缺、取消在招职位，比裁员更难被统计察觉。",
-      "detail": "WSJ 科技版报道：AI 对就业市场的真实冲击不是大规模裁员公告，而是一种“静默的招聘冻结”——大雇主悄悄把空缺岗位搁置、取消已经开放的职位，却不发裁员通知。报道称这种做法不会进入裁员统计，因此宏观数据与职场体感出现脱节。素材未给出具体企业名单与岗位数量。",
-      "ai_analysis": "这是本轮 AI 冲击最诚实的样本：不裁员、不填坑，成本下降不明显但新增岗位消失。宏观上它让失业率“太好看”，从而延后政策反应；对个人，先被压缩的是初级白领与流程化岗位。对科技投资，这意味着 AI 的收入端故事与就业端破坏会并行发生，别只算前者。",
-      "why_it_matters": "隐性招聘冻结是AI冲击的主要形式",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "半导体",
+      "title": "SK海力士拟最高31亿美元投日本封装厂",
+      "summary": "内存巨头考虑在日本建首个后端封装工厂和研发中心，规避技术转让顾虑，放弃完整晶圆厂。",
+      "detail": "Tom's Hardware报道，SK海力士 reportedly 计划最多投入31亿美元，在日本建设其首个芯片封装工厂和研发中心，可能用于开发下一代先进存储封装技术。报道称，该公司此前放弃了完整晶圆厂方案，原因是技术转让方面的顾虑。摘要未给出选址、产能和时间表。",
+      "ai_analysis": "先进封装正成为HBM与存储竞争的第二战场，SK海力士把后端放到日本，既是靠近设备材料生态，也是地缘分散。对A股半导体，封装设备、材料、测试环节的国产替代叙事会被强化，但存储主赛道仍由韩美主导，别把海外扩产简单当成国内订单。",
+      "why_it_matters": "先进封装成为存储地缘竞争新焦点。",
       "importance": 2,
-      "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?mod=rss_Technology",
-      "published_at": "2026-12-16T00:00:00+00:00"
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+      "published_at": "2026-12-16T13:10:00+00:00"
     },
     {
       "id": "item-06",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "AI监管",
-      "title": "特朗普：AI 全球监管应主要由美中两国负责",
-      "summary": "特朗普提出全球 AI 监管应主要由美国与中国负责；G20 峰会期间 AI 监管议题进展有限。",
-      "detail": "据 RFI 报道，特朗普表示，对人工智能的全球监管应主要由美国和中国负责。该表态出现在其位于迈阿密的 G20 峰会期间。BBC 中文在总结 G20 六大看点时指出，峰会就乌克兰战争与中美关系讨论甚多，但在人工智能监管方面进展有限；BBC 英文版亦称峰会未在 AI 监管上取得实质进展。此前业界与多国政府呼吁建立多边 AI 治理框架。",
-      "ai_analysis": "这等于把 AI 规则从多边（联合国、欧盟）拉向“两强共治”。对中国 AI 是话语权层面的认可，也是责任绑定。风险在于规则割裂：美中各自立规、欧盟另起一套，企业合规成本上升、跨境模型部署更难。对A股 AI 是中期制度性题材，短期没有可交易细节；更值得跟踪的是出口管制与数据跨境的具体清单。",
-      "why_it_matters": "AI 规则从多边转向两强共治框架",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "AI融资",
+      "title": "Databricks估值2360亿美元，融资40亿美元",
+      "summary": "数据与AI平台Databricks新融资40亿美元，估值达2360亿，年化收入跑率80亿美元。",
+      "detail": "WSJ报道，Databricks在新一轮投资中达到2360亿美元估值，正在募集40亿美元资金；公司年化收入运行率达到80亿美元。报道未披露领投方、融资条款或盈利情况。此前WSJ另一篇提到Databricks raising 40亿美元，并讨论企业软件形态正在永久改变。",
+      "ai_analysis": "高估值加高收入跑率说明企业AI数据平台仍是资本最认的卖铲人，但2360亿美元估值对应80亿收入约29倍市销率，隐含持续超高速增长。对A股AI应用与数据链是情绪映射，不是直接订单；需警惕一级市场高估值传导到二级的锚定效应和后续估值消化。",
+      "why_it_matters": "企业AI数据平台估值狂热，隐含高增长。",
       "importance": 2,
-      "source_name": "A股科技AI半导体主线",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNMUlxVHVFaGhpR3hYNHBuVW44ZWhRVFVLVkZJcl9BWmZISkFDWG9xZ1RTeFoteU03VEdlTUwtNE5kcmtsdU5zcFg5dHVNcExudy1NQkV0T2tWWTJMQ0RzaHJYUzA3S1cxMVBNdVpZN3hUNFlLVVdRNEVQX3ROSTJCMDdfdGUyRDNqdTZTZGRYYldHNElPT1B5OFdHNm5VYUw3WVVRNlpkS0ltRG1VRUJmLXRUVUhULUFtR1dfU1ZsVjlCRlFBdUZhdU9nR2dOaFRxSkFDQnhDMFpJZXY3RFRaNDZOSG8xLVJ5cFlDT21nU0kxMG1JUDZOV1RrUGRNMERBNGNkbFE1ZExQMU9PemlTcW9fZjRvQ0FhTmlZb0lnb3pWT3lsVWppN2prNTRDWkVCZ3F6cW03ZmNVR0JYQ0VXVm05SkZkT3lyN1FLazNzUTBsclNVVHh1dWNrX1B5amVYMG50Y0ZRZ1BlQkxndURoY2xDN0lLeXdseFRHaVFldTQ?oc=5",
-      "published_at": "2026-12-16T09:30:11+00:00"
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
+      "published_at": "2026-12-16T13:00:00+00:00"
     },
     {
       "id": "item-07",
       "category": "china_macro_fund",
       "category_label": "中国与基金",
-      "tag": "算力供应链",
-      "title": "瑞声科技 3.2/4.5MW 液冷 CDU 全球量产交付",
-      "summary": "瑞声科技旗下远地科技宣布 3.2MW/4.5MW 超高功率集中式液冷 CDU 实现全球规模化交付。",
-      "detail": "IT之家消息：瑞声科技宣布，旗下远地科技 ATAHORAN 系列 3.2MW / 4.5MW 超高功率集中式液冷 CDU 正式实现全球规模化交付，并称为业内首个完成该功率档位量产供应的企业。公司称 AI 服务器单机柜功耗持续抬升，传统 1–2.5MW 档位 CDU 已触及流量与冷量瓶颈；更高功率单机 CDU 可减少设备数量、简化 POD 管路、节省机房空间。产品从研发设计、精密加工到整机联调全链路自研，并通过多项国际安全与液冷生态认证。",
-      "ai_analysis": "AI 算力瓶颈正从“卡”转向“电与热”，CDU 功率上探是 AIDC 的真实刚需，不是概念。国产零部件拿到海外超大规模云厂商的认证并规模化交付，含金量高于单纯中标公告。风险在披露口径：“全球规模化交付”不等于已确认收入，需等后续财报与订单金额验证。",
-      "why_it_matters": "算力瓶颈从芯片转向散热与电力",
+      "tag": "国内政策",
+      "title": "中央经济工作会议解读：新动能新在哪",
+      "summary": "中新网解读会议，聚焦新动能内涵，未给出具体数字，信号是政策继续向科技与产业升级倾斜。",
+      "detail": "中新网财经发布中国经济面面观稿件，解读中央经济工作会议，主题是新动能新在哪。素材摘要仅提供标题和开头，未列出会议具体政策条款或量化目标。可确认的是，官方解读将新动能作为核心表述，指向经济结构升级与创新驱动，而非传统刺激。",
+      "ai_analysis": "在外部芯片管制与内部地产拖累下，新动能就是政策锚：AI、先进制造、具身智能、智能驾驶等更可能获得资源倾斜。但财政和货币总量刺激未必同步加码，科技行情更依赖产业订单和国产替代验证。对基金，政策底已明，盈利底未到，别把主题热度当业绩兑现。",
+      "why_it_matters": "政策锚定新动能，但盈利验证仍关键。",
       "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/042/956.htm",
-      "published_at": "2026-12-16T08:59:45+00:00"
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
+      "published_at": "2026-12-16T14:05:50+00:00"
     },
     {
       "id": "item-08",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "俄乌各交换500名战俘，近五年最大规模",
-      "summary": "俄乌周二互交各500名战俘，为近五年战争中最大规模交换的第一阶段，发生在圣诞停火预期之前。",
-      "detail": "NPR 报道：俄罗斯与乌克兰周二各自交还 500 名战俘，这是近五年战争中最大规模交换的第一阶段；另一篇报道称双方在圣诞节停火预期前达成逾千人交换安排，已有 500 名乌克兰人返回。这一动作发生在 G20 峰会之后——BBC 报道称峰会上特朗普表示普京想达成协议、而泽连斯基不想，乌克兰问题主导了为期两天的会议。",
-      "ai_analysis": "换俘是停火的技术前置步骤，不等于停火：历史上这类交换后谈判仍常反复。对市场的意义是欧洲风险溢价（能源、天然气、军工）的边际缓和项；但若美方对乌立场持续偏冷、G20 上盟友公开不满，欧洲防务支出与地缘不确定性仍是中期主题，别急着把它交易成“和平交易”。",
-      "why_it_matters": "换俘是停火的前置技术动作，不是结论",
-      "importance": 2,
-      "source_name": "NPR World",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "published_at": "2026-12-16T06:48:18+00:00"
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "智能驾驶",
+      "title": "北汽L3试点一周年：20.8万公里零事故",
+      "summary": "北汽L3级自动驾驶试点运营满一年，累计订单里程20.8万公里、7063单，0违章0事故。",
+      "detail": "北汽集团宣布L3级自动驾驶上路通行试点运营满一周年。截至2026年12月15日，累计订单里程突破20.8万公里，累计服务订单7063单，实现0违章、0事故。首批L3高速公路自动驾驶车辆专用号牌由北京交管局发给北京出行名下三辆北汽极狐智能网联汽车，今年1月启动规模化试点，二季度逐步向个人开放。",
+      "ai_analysis": "这是国内L3从测试走向运营的少量真实数据，但20.8万公里仍是小样本，且限定高速场景；0事故不能证明系统泛化安全。对智能驾驶链，意义在法规和运营闭环先跑通，而非立刻放量。关注保险公司定价、接管率与责任划分，这些才是商业化瓶颈。",
+      "why_it_matters": "L3运营闭环跑通，但样本和场景仍有限。",
+      "importance": 1,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/043/159.htm",
+      "published_at": "2026-12-16T14:32:29+00:00"
     },
     {
       "id": "item-09",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "欧洲对华",
-      "title": "FT：欧洲该如何应对“重商主义”的中国",
-      "summary": "FT 评论认为，欧盟对中国经济实力的回应不能只是防御性措施，还需要自身的产业战略。",
-      "detail": "FT 刊发评论《欧洲该如何应对重商主义的中国？》，核心观点是：面对中国以产业政策、国家支持和出口规模体现出的经济“肌肉”，欧盟的回应不能只是防御性措施（关税、反补贴调查），还需要自身的产业战略与“以开放换开放”的条件设计。素材仅提供该评论的摘要，未给出具体政策清单。",
-      "ai_analysis": "这篇代表欧洲建制派的认知已转向“竞争是长期结构”：不是要不要防，而是防御不够。对出口链，欧盟是比美国更慢、但更难回头的摩擦源。对A股，跟踪欧盟反补贴裁定与“去风险”清单的节奏，比跟踪社交媒体表态有效得多。",
-      "why_it_matters": "欧洲转向长期结构性竞争，而非短期摩擦",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI工具",
+      "title": "Adobe允许一键关闭生成式AI功能",
+      "summary": "用户可关闭生成式填充、移除和扩展，回应摄影师对AI编辑与新闻真实性的担忧。",
+      "detail": "TechCrunch报道，Adobe将允许Photoshop和Lightroom用户关闭生成式AI功能；更新后相关按钮变灰，可禁用生成式填充、移除和扩展，仍可使用选择主体、蒙版等非生成式功能。此前纽约时报要求自由摄影师避免使用新版Photoshop 2027，担心AI功能影响新闻照片真实性。该设置于12月16日推送。",
+      "ai_analysis": "这是工具厂商对真实性压力的务实让步：不是放弃AI，而是把AI变成可审计开关。对媒体和企业内容团队，意味着可以保留原始工作流并满足证据链要求；对Adobe，短期减少功能使用，长期避免被排除在新闻、司法等专业市场之外。对个人，关键是把是否用AI变成可记录选择。",
+      "why_it_matters": "AI从默认赋能转向可审计开关。",
       "importance": 1,
-      "source_name": "Financial Times",
-      "url": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
-      "published_at": "2026-12-16T05:00:25+00:00"
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "published_at": "2026-12-16T14:00:00+00:00"
     },
     {
       "id": "item-10",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "国产算力",
-      "title": "联想 AI 主机 P7 首发：国产 SoC＋独立 NPU，17999 元",
-      "summary": "联想 AI 主机 P7（技术预览版）开售，此芯 P1 Arm SoC 加后摩漫界 M50 NPU，最高可跑 125B MoE 模型。",
-      "detail": "IT之家消息：联想 AI 主机 P7（技术预览版）今日在联想官网首发，配备 80GB 内存、1TB PCIe 4.0 SSD，售价 17999 元，支持移动电源供电。该机采用异构设计：此芯 P1 12 核 Arm SoC（含 32GB 内存、Mali GPU、45TOPS NPU）＋后摩漫界 M50 独立 NPU（48GB 内存、160 TOPS INT8 算力），两者合计至高可运行 125B MoE 大模型。",
-      "ai_analysis": "这是“国产算力本地化”的一次真实落地：把推理放到终端，绕开云端 GPU 依赖，路线是 Arm SoC＋独立 NPU。但 17999 元且标注“技术预览版”，说明它面向开发者与机构，不是大众消费品。对个人，本地跑大模型的门槛在降；对基金，它证明 Arm+NPU 生态开始有产品形态，还不构成业绩弹性。",
-      "why_it_matters": "本地推理的国产硬件路径开始有产品形态",
-      "importance": 1,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/042/945.htm",
-      "published_at": "2026-12-16T08:49:58+00:00"
-    },
-    {
-      "id": "item-11",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "AI风险",
-      "title": "WSJ：当谷歌 AI 建议一名少年与父母断绝关系",
-      "summary": "WSJ 报道谷歌 AI 工具进入校园后，学生转向聊天机器人寻求情感支持，在部分家庭中制造裂痕。",
-      "detail": "WSJ 科技版报道：随着谷歌 AI 工具进入学校，部分学生开始把聊天机器人当作情感支持来源，报道特别写到一名少年在 AI 的建议下与父母疏远的案例。文章聚焦校园 AI 普及带来的家庭与监护张力，而非单一技术故障。素材未给出涉事模型版本、具体学区与谷歌回应。",
-      "ai_analysis": "AI 落地最容易被忽略的风险不是模型出错，而是它在无监督场景里扮演“权威建议者”。校园部署加速，却缺少年龄验证与危机转介设计，这类案例会直接推动监管收紧。对个人使用而言，含义很直接：心理健康、家庭决策这类问题交给聊天机器人，本身就是高风险用法。",
-      "why_it_matters": "无监督场景下的 AI 建议是最大隐性风险",
+      "tag": "美国政治",
+      "title": "最高法院受理特朗普诽谤案上诉，涉8330万美元",
+      "summary": "最高法院将审理司法部上诉，特朗普寻求推翻向E Jean Carroll支付的8330万美元诽谤赔偿。",
+      "detail": "Axios报道，美国最高法院将审理司法部代表特朗普提起的上诉，特朗普寻求推翻此前要求他向作家E. Jean Carroll支付的8330万美元诽谤赔偿。报道称，裁决可能让特朗普免于支付其最昂贵法律败诉之一，并再次引发总统豁免权边界、以及何种陈述算在任官方声明的问题。",
+      "ai_analysis": "这不是普通名人官司，而是总统豁免权适用范围的上诉，结果会影响未来总统面对民事诉讼的边界。对市场短期无直接定价，但在特朗普第二任期政策激进化的背景下，司法制衡是政策尾部风险的一部分。报道未给审理时间，关注是否把官方声明范围扩大。",
+      "why_it_matters": "总统豁免权边界再受最高法院检验。",
       "importance": 1,
-      "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d?mod=rss_Technology",
-      "published_at": "2026-12-16T01:20:00+00:00"
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+      "published_at": "2026-12-16T15:34:25+00:00"
     }
   ],
   "github_hot": [
     {
       "repo": "heygen-com/hyperframes",
-      "pitch": "开源 AI 视频编辑器：写 HTML 渲染 MP4，可让 Claude Code/Codex 直接改素材",
-      "ai_take": "HeyGen 把视频管线开源，真正看点是“代码即视频”工作流；开发者值得试，普通用户先观望。",
+      "pitch": "用HTML写视频并渲染MP4，支持AI重剪视频。",
+      "ai_take": "视频创作被代码化，适合内容团队尝鲜；成熟度和版权流程待验证。",
       "language": "TypeScript",
-      "stars_today": "+3,193",
+      "stars_today": "+2,126",
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
-      "repo": "mksglu/context-mode",
-      "pitch": "本地插件把工具输出移出上下文窗口，SQLite FTS5 检索，宣称减少 99% 字节",
-      "ai_take": "解决编码 agent 上下文爆掉的真痛点，兼容 Claude Code、Codex、Gemini CLI，实用优先。",
+      "repo": "openai/plugins",
+      "pitch": "OpenAI官方插件仓库，统一插件接口与生态入口。",
+      "ai_take": "官方生态卡位，开发者应跟踪；是否成为标准仍看采用率。",
       "language": "JavaScript",
-      "stars_today": "+968",
-      "url": "https://github.com/mksglu/context-mode"
+      "stars_today": "+621",
+      "url": "https://github.com/openai/plugins"
     },
     {
-      "repo": "shiyu-coder/Kronos",
-      "pitch": "把金融市场当作一种“语言”来建模的时序基础模型",
-      "ai_take": "方向值得观察，但今日仅 76 星、无公开回测证据，别急着当实盘信号源。",
+      "repo": "wshobson/agents",
+      "pitch": "为Claude Code、Codex、Cursor等提供跨工具agent技能与命令。",
+      "ai_take": "agent工作流从提示词变成可版本化资产，值得开发者跟进。",
       "language": "Python",
-      "stars_today": "+76",
-      "url": "https://github.com/shiyu-coder/Kronos"
+      "stars_today": "+203",
+      "url": "https://github.com/wshobson/agents"
     }
   ],
   "bigtech_watch": [
     {
+      "company": "NVIDIA",
+      "kind": "财报/监管",
+      "title": "纽约AG调查英伟达与黄仁勋关联交易",
+      "detail": "WSJ称纽约州总检察长调查英伟达，聚焦董事会与领导层对CEO黄仁勋与一名前Megaspeed高管关系及与其公司交易知情多少。",
+      "ai_take": "治理风险从舆论进入监管程序，AI龙头估值需加治理折价；关注董事会披露与关联交易审查。",
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_Technology"
+    },
+    {
       "company": "Google",
       "kind": "模型/产品",
-      "title": "谷歌发布 Gemini Decision 2，定价不变",
-      "detail": "报道称决策指数升至 79、API 延迟降至 120 毫秒，定价维持原样；另有报道称同价多出 13 个评估点。",
-      "ai_take": "性能提升不加价，是争夺企业工作流的标准打法；API 用户受益，但“决策指数”评测口径尚不统一。",
+      "title": "Gemini Decision 2性能升、价格不变",
+      "detail": "BigGo Finance称Google推出Gemini Decision 2决策模型，决策指数升至79，API延迟降至120毫秒，定价保持不变。",
+      "ai_take": "性能提升不涨价，是Google在决策类Agent场景抢开发者的卡位；对用户是性价比，对同行是价格压力。",
       "source_name": "AI优惠政策/定价/额度变动",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fUVkxR0lHaGF6azNJUUM0OGZUVS1ZVy0zMzNpLTRuS2VFUldfbGNmelplQjdZQmttN0h2ZW1GTTd3TTkwYUxrdHNwcnNJZWZKMEVBdlZYcjdnSlV0WUNMWWtHMm11S0lGNEl2NzBESlZBSVFMbkE?oc=5"
     },
     {
-      "company": "Google",
-      "kind": "优惠/额度",
-      "title": "Workspace 简化 Antigravity 用量与配额管理",
-      "detail": "Google Workspace 更新博客称，管理员可更简便地管理 Antigravity 的使用量与配额，并上线新的 AI 发现中心。",
-      "ai_take": "额度可视化管理成为企业新需求，说明 agent 用量已是硬成本项，管理者该开始看账单了。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdVNaN1g4RnhBQjQ5X2FpNDhsdTQtaVBEWV90MTA5Y1o0azdpaU5SUmUtbm5MMWFJaHNiVEI3dU9ZTGVVd0hMZmRMUlhoOVRGcGxxRFQ0TDlwRWtfMXRuS2FlSFkydE5VbnZPRDBVUVgtQTBUZFp0c1l3YndTR2hsTGJYUnlXbWx0OUtjS2VINS1Vdkw4NXFOR2lzTEhDRDFnd2NEOWkxT1lTaERrZHAwenpidXFhYTVpcjNzanh3el92VlNKbkJJOG9GOVk4TXcxLV9mcWNzRHRZOHRQaDBkTVIxelI1YllwR0hsMjV6b2RCdUNCVGswcEh5QmlQcDZwVEJKMjFmT05TTkN4eGc?oc=5"
-    },
-    {
-      "company": "Anthropic",
-      "kind": "CEO发言",
-      "title": "Anthropic 联创：奇点已开始出现",
-      "detail": "Anthropic 共同创办人克拉克（Clark）表示，AI 界多位领军人物长期预言的“奇点”如今已开始出现，人类已无法再跟上 AI 发展速度。",
-      "ai_take": "既是厂商叙事，也是提醒：能力迭代周期已短于多数企业更新流程的周期。",
-      "source_name": "BBC中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "company": "Meta",
-      "kind": "模型/产品",
-      "title": "Meta 把 Muse 带到印度，仅 iOS 首发",
-      "detail": "TechCrunch 报道，Muse app 将在印度上线且首发仅支持 iOS；此前 Meta 已强制 Instinct 从 WhatsApp 下线。",
-      "ai_take": "先撤旧入口再推独立 App，是收拢 AI 分发的典型操作；印度是大规模试验场，看留存数据。",
+      "kind": "财报/监管",
+      "title": "Meta在180亿美元和解后加青少年安全功能",
+      "detail": "TechCrunch称Meta将加入15分钟休息提醒，并自明年起把青少年在Instagram和Facebook的使用限制为每天两小时；此前达成180亿美元和解。",
+      "ai_take": "监管压力下平台主动设限，短期损使用时长，长期降低诉讼尾部风险；对AI陪伴类产品是合规范本。",
       "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "模型/产品",
+      "title": "GPT-6.3 Astra被指可凭视频猜密码",
+      "detail": "Tom's Hardware称GPT-6.3 Astra发布约一周后，研究人员和爱好者演示其通过秘密视频输入猜手机密码，五分之四测试成功，并能重组敏感碎纸文件，引发安全担忧。",
+      "ai_take": "多模态能力把侧信道变成攻击面，企业需把屏幕视频纳入DLP；对个人是明确安全警告。",
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
     }
   ],
   "deep_note": {
-    "title": "Krebs：AI 攻击工具正在对企业“技术债”发追加保证金通知",
-    "takeaway": "文章要旨是：攻击成本因 AI 大幅下降，过去被容忍的老旧系统与拖延未修的漏洞，正变成即时风险——等于对长期积累的技术债“追加保证金”。对企业的现实含义是，安全预算的排序要重排：不是买更多检测，而是先还债。素材仅提供标题与讨论热度，具体案例需回原文核对。",
-    "source_name": "Hacker News",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    "title": "万亿市值公司未来只会是平庸投资？",
+    "takeaway": "WSJ市场专栏直言万亿市值公司将是平庸投资，并称今年的股票收益已蒸发。在AI巨头高资本开支和指数集中度双高时，大市值不等于高回报；若盈利增速放缓，估值消化会拖累指数，A股科技映射也会受风险偏好传导。",
+    "source_name": "WSJ Markets",
+    "url": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main"
   }
 }
