@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-15 23:39",
-  "count": 17,
+  "updated_at_bj": "2026-12-16 08:41",
+  "count": 18,
   "editions": [
+    {
+      "edition_id": "2026-12-16-morning",
+      "date": "2026-12-16",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "英伟达董事会酝酿罢免黄仁勋，习近平定调AI不能是富人游戏",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-16 08:40",
+      "file": "data/2026-12-16-morning.json"
+    },
     {
       "edition_id": "2026-12-15-evening",
       "date": "2026-12-15",
