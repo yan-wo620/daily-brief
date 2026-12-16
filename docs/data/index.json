@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-16 08:41",
-  "count": 18,
+  "updated_at_bj": "2026-12-16 13:12",
+  "count": 19,
   "editions": [
+    {
+      "edition_id": "2026-12-16-noon",
+      "date": "2026-12-16",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "纽约AG查英伟达黄仁勋；G20闭幕美欧裂痕，中美热络难掩对抗",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-16 13:10",
+      "file": "data/2026-12-16-noon.json"
+    },
     {
       "edition_id": "2026-12-16-morning",
       "date": "2026-12-16",
