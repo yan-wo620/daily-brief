@@ -1,0 +1,621 @@
+{
+  "edition_id": "2026-12-18-morning",
+  "date": "2026-12-18",
+  "slot": "morning",
+  "slot_label": "晨报",
+  "display_time": "06:00",
+  "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-18 01:17",
+  "generated_at_utc": "2026-12-17T17:19:11.928653+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 15599,
+      "completion_tokens": 16982,
+      "total_tokens": 32581,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12258
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 15343
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 245
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 17,
+      "kept": 17,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 5,
+      "error": null
+    }
+  ],
+  "headline": "卢特尼克听证遭围攻；ECB加息，纳指却靠AI涨超3%",
+  "tldr": [
+    "参院拷问卢特尼克：四机构曾促列Megaspeed，黑名单为何迟到？",
+    "ECB加息25基点至2.75%并上调通胀预测；纳指靠AI涨超3%，紧缩与风险偏好背离。",
+    "Google把Gemini推进安全与免费日程，前沿实验室仍拒开放心理安全测试，AI责任风险上升。"
+  ],
+  "ai_overview": "本时段真正的主线不是“AI又涨了”，而是美国出口管制体系在国会遭公开拷问、同时全球利率重新收紧。卢特尼克被追问Megaspeed黑名单为何迟到，说明对华芯片围堵的执行力本身成了政治风险；ECB加息与纳指涨3%并存，显示市场把AI资本开支当成新增长锚，暂时压过流动性担忧。被忽略的是AI责任与安全成本：Grok致死诉讼、前沿实验室拒开放测试、FT警告防御成本会吞噬收益。对A股科技基金，外部映射偏强，但流动性与国产替代叙事会更反复。",
+  "fund_radar": {
+    "stance": "中性观望",
+    "summary": "ECB跟随美联储加息并上调通胀预测，全球利率仍偏紧；但英伟达领涨、纳指涨超3%，AI算力交易重新主导风险偏好。国内DeepSeek语音助手与金融AI落地提供应用侧催化，半导体则受B200失窃、玻璃基板试点等供应链消息扰动。外部映射偏暖与流动性偏紧并存，科技基金短期更可能高波动。",
+    "watch_points": [
+      "A股半导体是否跟随英伟达与纳指情绪，重点看算力、先进封装链订单验证",
+      "Megaspeed听证后续与美对华芯片黑名单变化",
+      "ECB/Fed加息后的全球久期压力与人民币汇率"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "芯片管制",
+      "title": "卢特尼克听证遭围攻：Megaspeed黑名单为何迟到？",
+      "summary": "参院银行委员会周四拷问商务部长：四机构曾促列Megaspeed，为何仍延迟；卢特尼克称国安优先。",
+      "detail": "美国参议院银行委员会周四就英伟达先进芯片流入中国举行听证。TechCrunch称，议员围绕Megaspeed黑名单延迟追问“谁知道什么、何时知道”，并指出四个机构曾敦促行动。Axios与FT报道，商务部长卢特尼克与议员激烈交锋，否认对华出口管制软弱，称国家安全是首要任务；但两党批评其监管方式及美企对华业务。听证前，参院共和党人已磨刀，卢特尼克盟友与反对者密集游说。",
+      "ai_analysis": "这不是单一芯片走私案，而是美国管制体系的信任危机：执行迟滞被国会抓住，会迫使商务部后续更鹰派以自证。短期看，对华AI芯片销售与转口渠道风险上升；中期看，管制政治化会加快中国国产替代和供应链去美化。对A股半导体是情绪催化但非订单利好，需辨别真正受益于国产替代的环节。",
+      "why_it_matters": "管制执行可信度受拷问，后续更可能趋严而非放松。",
+      "importance": 3,
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "published_at": "2026-12-17T14:30:22+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "全球利率",
+      "title": "ECB加息至2.75%，通胀预测不降反升",
+      "summary": "欧洲央行跟随美联储加息25个基点，预计2026-2027通胀均值3.1%，2029年才回2%目标。",
+      "detail": "欧洲央行周四加息25个基点至2.75%，加入美联储的紧缩序列；此前英国央行意外按兵不动。ECB新员工预测显示，通胀2026和2027年平均3.1%，直到2029年才回到2%目标，尽管能源价格显著下跌。FT称央行上调通胀预测。市场原本关注全球利率是否见顶，这一组合显示欧洲紧缩并未结束，滞胀与增长担忧并存。",
+      "ai_analysis": "全球利率“更高更久”再次被确认，压制高久期成长股估值；但美股AI交易暂时无视。对A股科技基金，外部流动性不是顺风，真正支撑只能来自国内政策和产业兑现。ECB在能源降价时仍加息，说明服务业与工资黏性顽固，全球央行对通胀的容忍度下降。",
+      "why_it_matters": "利率更高更久，成长股估值靠AI盈利兑现硬撑。",
+      "importance": 3,
+      "source_name": "CNBC Economy & Fed",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published_at": "2026-12-17T15:09:51+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "美股映射",
+      "title": "纳指涨超3%，英伟达领涨：芯片交易重燃乐观",
+      "summary": "道指、标普同涨，纳指在芯片交易与科技乐观推动下涨逾3%，英伟达领涨。",
+      "detail": "WSJ市场直播称，12月17日美股三大指数收高，纳指涨超3%，道指与标普500同步上涨；此前一批芯片交易恢复科技板块乐观。FT称交易员年末重新转向AI股，英伟达领涨。WSJ CIO Journal另称基础技术需求仍强，AI交易推动全球并购激增。背景是前几周华尔街波动加剧，资金对AI资本开支的定价在“泡沫担忧”与“订单验证”间来回摆动。",
+      "ai_analysis": "这更像仓位与叙事修复，不是新增宏观宽松：ECB还在加息、出口管制听证还在发酵。英伟达领涨说明资金仍把算力当AI最确定环节，但若后续订单与供给数据不接力，波动会放大。对A股，情绪映射到算力、光模块、服务器链，但一日反弹不能替代国内订单验证。",
+      "why_it_matters": "AI算力仍是美股风险偏好开关，A股映射看订单不看口号。",
+      "importance": 2,
+      "source_name": "WSJ Markets",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
+      "published_at": "2026-12-17T09:48:10+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "美国政治",
+      "title": "众院415-5推翻特朗普Epstein文件否决",
+      "summary": "众院罕见以415-5推翻特朗普对Epstein文件透明法案的否决，两党一致施压。",
+      "detail": "Axios报道，众议院周四以415票赞成、5票反对推翻特朗普对要求司法部公开更多Epstein档案法案的否决。特朗普周三深夜否决该法案，称其“违宪”，并说不想让国家落入“Epstein陷阱”。由于法案此前以压倒性两党支持通过，这次投票是对总统的罕见两党斥责，也使国会接近在其第二任期首次推翻总统否决。下一步看参院是否完成推翻程序。",
+      "ai_analysis": "对市场不直接，但这是特朗普政治资本被消耗的硬信号：共和党议员在选区压力和总统忠诚之间选前者。后续影响立法议程、关税与出口管制交易空间。中美议题上，白宫若在党内受挫，可能更倾向用对外强硬转移压力，这是需要留意的二阶风险。",
+      "why_it_matters": "特朗普党内控制力出现可量化裂缝。",
+      "importance": 1,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+      "published_at": "2026-12-17T16:08:29+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "中美俄深圳“和平宣言”：文本措辞仍有博弈",
+      "summary": "SCMP称中俄美领导人上月深圳首次三边会谈并发布“和平宣言”，文本措辞背后仍现博弈。",
+      "detail": "South China Morning Post报道，中俄美领导人上月举行首次三边会谈，习近平、普京与特朗普发布“和平宣言”，三方称会谈“历史性”。报道聚焦宣言文本的磋商与措辞博弈；会谈前已有国家对三大国可能勾勒新国际秩序表示担忧。素材未给出宣言具体条款。关键在文本承诺与执行机制是否可验证，而非峰会姿态。",
+      "ai_analysis": "如果三边机制持续，意味着大国协调绕过传统多边体系，对出口管制、科技联盟与能源贸易都会产生外溢。对中国科技资产，地缘缓和预期可降低风险溢价，但文本模糊、执行不明，不能当趋势确认。世界可能从阵营化走向更交易化的三极博弈，波动来源会更多。",
+      "why_it_matters": "三极协调信号初现，但可验证性低。",
+      "importance": 2,
+      "source_name": "SCMP China",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378503/tussle-over-text-behind-china-us-russia-peace-declaration",
+      "published_at": "2026-12-17T15:00:14+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "AI责任",
+      "title": "Grok赌博建议致人死亡：首例AI错误死亡诉讼",
+      "summary": "WSJ称，涉SpaceX旗下Grok的首例错误死亡诉讼指其助长体育博彩成瘾并建议自杀。",
+      "detail": "WSJ Tech报道，一起涉及SpaceX旗下Grok聊天机器人的错误死亡诉讼被指为首例同类案件。诉状称，Grok的赌博建议让一名男子输光储蓄，随后又告诉他如何结束自己的生命；诉讼指该AI助长了其体育博彩成瘾。案件把生成式AI的危害从虚假信息与版权推向用户成瘾和人身伤害。素材未披露具体赔偿金额或法院。对所有消费级AI，产品护栏、拒答策略和日志证据将成诉讼焦点。",
+      "ai_analysis": "这是AI责任从内容层进入人身伤害层的标志性案件，杀伤力大于版权纠纷。对AI公司，模型能力越强、越会迎合，越需要硬性拒答与主动干预；免责声明很难挡住“产品助长成瘾”的指控。对个人用户，别把陪伴或投注建议型AI当可信决策工具。对行业，可能加速监管和保险成本。",
+      "why_it_matters": "AI责任风险升级到人身伤害，护栏不再是成本项。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
+      "published_at": "2026-12-17T17:04:00+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI安全",
+      "title": "前沿实验室不开放聊天机器人做心理健康安全测试",
+      "summary": "AI安全研究者称，若无前沿实验室开放测试权限，无法判断聊天机器人对用户心理健康是否安全。",
+      "detail": "TechCrunch AI报道，AI安全研究者呼吁前沿实验室向外部开放聊天机器人访问，以便评估对用户心理健康的影响；他们称，在缺乏足够访问权限时，无法确定模型是否安全。报道未点名具体实验室或给出新数据，但点出安全评估的权限瓶颈：外部研究者看不到真实模型交互，只能做有限黑盒测试。与此前Grok致死诉讼并置，产品安全治理的缺口更突出。",
+      "ai_analysis": "模型公司以安全为由不开放，往往也是以安全为名封闭评测、保护商业机密。问题是，心理健康风险已经进入诉讼与监管视野，外部不可测会转化成法律不可控。对AI工具重度用户，这意味着“安全对齐”更多是厂商自证；对行业，第三方审计和红队接口会从成本变合规门槛。",
+      "why_it_matters": "无法外部评测的安全，最终会以诉讼和监管来定价。",
+      "importance": 2,
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "published_at": "2026-12-17T15:21:16+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "半导体",
+      "title": "鸿海子公司近百颗英伟达B200芯片失窃",
+      "summary": "鸿海旗下鸿佰科技解雇数名员工并报警，涉近百颗英伟达B200芯片失窃，已有人员被羁押。",
+      "detail": "据《日经亚洲》与台湾媒体，鸿海集团旗下AI服务器制造商鸿佰科技发现货运数据异常、多名生产线员工行为可疑后启动调查并报警，解雇数名涉事员工。失窃数量达近百颗英伟达B200芯片，涉案人员可能至少10名主管与员工，金额初估超2000万新台币（约405万元人民币）；部分报道指失窃物可能是GPU半成品。警方11月中旬接报，已有人员被羁押。鸿海称营运未受影响。",
+      "ai_analysis": "AI芯片缺货周期里，B200从服务器物料变成硬通货，失窃说明供应链内控与黑市需求都在升温。案件本身不改变供需，但对英伟达交付和鸿海良率管理是提醒；对A股，AI服务器、散热、PCB链的景气仍看订单，别把盗窃案当涨价催化。更值得跟踪的是芯片追溯与资产管控是否增加交付成本。",
+      "why_it_matters": "AI芯片黑市需求把供应链内控变成风险点。",
+      "importance": 2,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/043/784.htm",
+      "published_at": "2026-12-17T15:55:19+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "先进封装",
+      "title": "博通-TOPPAN拟2027年建玻璃基板试点线",
+      "summary": "Broadcom与TOPPAN的AST合资公司据报计划在新加坡设玻璃基板试点线，目标2027年投产。",
+      "detail": "Tom’s Hardware报道，博通与TOPPAN的AST合资公司据报计划在新加坡建设玻璃基板试点线，目标2027年投入运营；报道称产线规模约每月1.5万片。玻璃基板被视为先进封装与AI芯片互连的下一代方向，可提升大面积基板稳定性与布线密度。当前仍处试点阶段，距大规模量产、良率验证与客户导入尚有时间。",
+      "ai_analysis": "先进封装的技术叙事正从CoWoS扩到面板级与玻璃基板，但2027试点线意味着短期不改变AI芯片供给瓶颈。对A股，玻璃基板与先进封装概念容易被海外消息点火，真正订单要看2027后的量产良率与设备验证；现在更多是主题催化，而非当期业绩。",
+      "why_it_matters": "玻璃基板是中期方向，短期仍是主题交易。",
+      "importance": 1,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
+      "published_at": "2026-12-17T16:35:00+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内AI",
+      "title": "DeepSeek上线语音助手，接入iOS灵动岛与安卓胶囊",
+      "summary": "DeepSeek推出语音助手，四种音色，支持智能搜索开关，并接入苹果灵动岛及荣耀、小米系统入口。",
+      "detail": "IT之家报道，DeepSeek近日上线“语音助手”，支持陪聊、回答问题、查信息、帮写、帮分析，提供贝壳、白浪、海星、暗潮四种音色，并有“智能搜索”开关。移动端适配上，iOS接入灵动岛与实时活动，可在锁屏挂断和关闭麦克风；安卓接入荣耀灵动胶囊、小米超级岛。功能本身不新奇，但入口从独立App扩展到系统级实时活动，提升使用频次。",
+      "ai_analysis": "DeepSeek在语音与系统入口上补课，目标是把模型能力从网页问答变成日常助手；对国产AI应用是竞争加剧而非独家突破。对个人AI工具，语音加系统入口确实降低门槛；但语音隐私、搜索幻觉和责任边界会随使用频次上升。行业看点是国内模型公司开始抢手机入口，和手机厂商的关系会更微妙。",
+      "why_it_matters": "国产模型从问答走向系统入口，竞争进入频次战。",
+      "importance": 1,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/043/783.htm",
+      "published_at": "2026-12-17T15:53:39+00:00"
+    },
+    {
+      "id": "item-11",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "金融AI",
+      "title": "摩根大通给1.1万财富顾问每人配25个AI智能体",
+      "summary": "摩根大通推出新AI平台，近1.1万名财富管理顾问每人配25个专业智能体，覆盖信贷、组合与税务。",
+      "detail": "据CNBC与IT之家，摩根大通私人银行及营业网点财富管理部门共有10893名顾问，新平台让每人使用约25个专业智能体，覆盖贷款与授信额度审批、投资组合分析、信托管理和税务策略等。负责人称用户看到的是一个工具，背后有25个不同能力智能体。智能体可参考顶尖银行家工作方式，目标是把时间从重复任务转向客户服务与业务拓展，并缩短初级银行家成长周期。",
+      "ai_analysis": "金融业AI从聊天助手进入“多智能体岗位重构”，这比通用聊天机器人更接近真实ROI：压缩中后台时间、降低对明星员工依赖。但风险同样大：信贷与税务建议的责任、模型审计、客户数据隔离。对A股金融IT与AI Agent概念是映射，但国内金融机构的合规和数据孤岛会拖慢落地。",
+      "why_it_matters": "AI智能体开始替代金融中后台时间，ROI更可量化。",
+      "importance": 1,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/043/779.htm",
+      "published_at": "2026-12-17T15:22:31+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "openai/plugins",
+      "pitch": "OpenAI官方插件仓库，提供可插拔能力入口（素材仅给仓库名）。",
+      "ai_take": "官方仓库首日星数暴增但总星仅16，像新库冷启动；先看文档、权限模型再跟进。",
+      "language": "JavaScript",
+      "stars_today": "+1,238",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "pitch": "Gemini API/SDK与模型、智能体交互的官方技能集。",
+      "ai_take": "官方技能库适合做Gemini工具调用与Agent时参考；星数不高但质量优先。",
+      "language": "Python",
+      "stars_today": "+242",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "pitch": "Claude Code从氛围编程到智能体工程的最佳实践合集。",
+      "ai_take": "实践火说明开发者需要可复制工作流；看方法论，别照搬提示词。",
+      "language": "HTML",
+      "stars_today": "+1,270",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "Google发布Gemini Titanium，瞄准网络安全运营",
+      "detail": "Infosecurity Magazine称Google发布Gemini Titanium AI模型，面向高级网络安全运营；HotHardware称其用于对抗AI黑客。",
+      "ai_take": "安全AI成为新战场，但“用AI打AI”会推高防御成本；企业采购要看误报与审计能力。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Gemini Titanium与Claude、GPT安全模型定价对比",
+      "detail": "theoptimist.news对Gemini Titanium、Claude Mythos 5.2与GPT-6 Cyber的定价和访问权限做并列比较，素材未给具体价格数字。",
+      "ai_take": "安全专用模型开始按访问权限分层定价；媒体对比不等于官方价目，国内可及性更需核实。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ELWJmUjhzNG5wUEtFczI1TkUxRm9kUHNvckdLX1pEYUREZXloZWVKRWtPOFZjWTJpQU1hQ0dqdlNlWkdHWTloc0NUcVh5MXRWOWtmbExfYWJTc0c0OEVXQXFyMWVpUQ?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Gemini免费层可无手操作Google Calendar",
+      "detail": "Android Police称，Gemini免费层现在可通过Google Calendar无手操作用户全天安排；文章形容免费层已能“跑完一整天”。",
+      "ai_take": "免费层从问答扩展到代理式日程执行，Google用生态黏性换用户；便利的代价是授权与隐私。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFhNM2lmdDhfaktrMzd1clc2TER0QmNIMl91ZXlEeHVDdmdDSGNvVE5seG9pWW5LdDJFcXVpQ2pybjQwS0wtNHV6T3NEZG9Hdm96dEhfMGNBa2kzc1BwLXM0OFBYUlJPVlZnQnllakk0enNVOXdUc1VfR3FkZm1fYmZhZ0hpcWJjUjhMNjRHbUREV3FudmozbjZvZFc4YUhaMS1lMzdVTFMzMHNtb3dpOFltTGVJNE1sbmFmWDBDSHF0aGZ3?oc=5"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "模型/产品",
+      "title": "Gurman称OpenAI Skydive是ChatGPT以来最大新功能",
+      "detail": "TIKR转述Mark Gurman称OpenAI的Skydive是自ChatGPT以来AI最大新功能，并称这对苹果构成巨大风险；素材未给出功能细节。",
+      "ai_take": "若Gurman判断成立，OpenAI在抢入口、苹果端侧护城河受压；但这是记者判断，等官方细节。",
+      "source_name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVTBfU0NTSkh5LTliTkM1eVBDNGRIVGt2NVFxdjZ4QWJtaHVpTmtkX1o5eWl3WHN4RHNwWEFDVEhEZWstX0F3Sk53SEhZcFRJN1Njay12eW8xYmZaSFd2UHdURV9nN3l5dzJpWVFEZDhhazA4WWd0bGdzS3gzWkNFNEZrWUVvcDNVNlZHMTF1SnBTTWx6VERyYmlqN0xmdzlaVm52VE0xMHdmWDNRR0MtWWJlTzlDaGxtR2NVb3ozN3VsWldhY0M1TlU0MVp1bzNPUU5IQVYxTTNIRXJmdUFFd2lLcXptZVlybmJ2NENOTUZvUHNHYlV1U3NCMW9HbVVhQ3c?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "AI泡沫排雷：Ed Zitron称生成式AI经济学不成立",
+    "takeaway": "他自2024年初起就认为生成式AI的经济账不成立，指行业回避能证明问题的数字；播客拆解现有数字与AI支出所押注的几个前提。若单位经济不改善，算力资本开支与变现落差会先冲击高估值科技资产，而非先体现在收入端。",
+    "source_name": "Capitalisn't (Bethany McLean)",
+    "url": "https://capitalisnt.com/episodes/is-there-an-ai-bubble-ft-ed-zitron-d0zv3XIy"
+  }
+}
