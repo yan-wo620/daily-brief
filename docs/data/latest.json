@@ -6,29 +6,29 @@
   "display_time": "06:00",
   "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-18 01:17",
-  "generated_at_utc": "2026-12-17T17:19:11.928653+00:00",
+  "generated_at_bj": "2026-12-18 08:56",
+  "generated_at_utc": "2026-12-18T00:58:19.162737+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 15599,
-      "completion_tokens": 16982,
-      "total_tokens": 32581,
+      "prompt_tokens": 15029,
+      "completion_tokens": 15734,
+      "total_tokens": 30763,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 12258
+        "reasoning_tokens": 11774
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 15343
+      "prompt_cache_miss_tokens": 14773
     }
   },
   "source_stats": {
     "total_sources": 37,
     "ok_sources": 37,
-    "total_items": 245
+    "total_items": 246
   },
   "source_status": [
     {
@@ -73,7 +73,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 5,
-      "kept": 4,
+      "kept": 5,
       "error": null
     },
     {
@@ -190,7 +190,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -361,24 +361,23 @@
       "group": "world",
       "ok": true,
       "fetched": 6,
-      "kept": 5,
+      "kept": 6,
       "error": null
     }
   ],
-  "headline": "卢特尼克听证遭围攻；ECB加息，纳指却靠AI涨超3%",
+  "headline": "英伟达芯片走私听证失控，美股AI暴力反弹、Gemini涨价",
   "tldr": [
-    "参院拷问卢特尼克：四机构曾促列Megaspeed，黑名单为何迟到？",
-    "ECB加息25基点至2.75%并上调通胀预测；纳指靠AI涨超3%，紧缩与风险偏好背离。",
-    "Google把Gemini推进安全与免费日程，前沿实验室仍拒开放心理安全测试，AI责任风险上升。"
+    "美参院两党围攻卢特尼克，芯片管制被指延迟且将加装远程锁死功能。",
+    "纳指单日涨4.1%创年内最佳两日，Nvidia领涨，AI交易拥挤度回升。",
+    "Google将Gemini API费率翻倍，模型低价补贴周期出现反转信号。"
   ],
-  "ai_overview": "本时段真正的主线不是“AI又涨了”，而是美国出口管制体系在国会遭公开拷问、同时全球利率重新收紧。卢特尼克被追问Megaspeed黑名单为何迟到，说明对华芯片围堵的执行力本身成了政治风险；ECB加息与纳指涨3%并存，显示市场把AI资本开支当成新增长锚，暂时压过流动性担忧。被忽略的是AI责任与安全成本：Grok致死诉讼、前沿实验室拒开放测试、FT警告防御成本会吞噬收益。对A股科技基金，外部映射偏强，但流动性与国产替代叙事会更反复。",
+  "ai_overview": "本时段主线不是估值反弹，而是算力出口管制从许可证升级为“政治问责+软件锁死”。卢特尼克在参院被两党围攻，又把走私路径指向戴尔、超微，并扬言让违规芯片“变砖”，英伟达中国收入与云转售链路合规成本上升。美股AI两日暴力反弹、Gemini API却翻倍涨价，暴露推理成本回升：补贴换份额阶段结束，市场或低估成本曲线对应用层毛利的挤压。A股映射可偏暖，但更应看国产算力与安全合规订单，而非情绪高开。",
   "fund_radar": {
     "stance": "中性观望",
-    "summary": "ECB跟随美联储加息并上调通胀预测，全球利率仍偏紧；但英伟达领涨、纳指涨超3%，AI算力交易重新主导风险偏好。国内DeepSeek语音助手与金融AI落地提供应用侧催化，半导体则受B200失窃、玻璃基板试点等供应链消息扰动。外部映射偏暖与流动性偏紧并存，科技基金短期更可能高波动。",
+    "summary": "纳指+4.1%与英伟达领涨会给A股算力、光模块和AI应用情绪映射，但听证会把芯片出口管制推向“可远程锁死+部长追责”，半导体尾部风险上升。Gemini API翻倍涨价提示推理成本拐点，利好有定价权的环节、压制低毛利应用；欧日央行紧缩则压全球高估值资产。",
     "watch_points": [
-      "A股半导体是否跟随英伟达与纳指情绪，重点看算力、先进封装链订单验证",
-      "Megaspeed听证后续与美对华芯片黑名单变化",
-      "ECB/Fed加息后的全球久期压力与人民币汇率"
+      "A股算力、半导体设备对英伟达听证与美股反弹的定价分化",
+      "Gemini API涨价是否引发国内大模型跟进调价或收紧免费额度"
     ]
   },
   "items": [
@@ -387,235 +386,211 @@
       "category": "us_journalists",
       "category_label": "美国与记者",
       "tag": "芯片管制",
-      "title": "卢特尼克听证遭围攻：Megaspeed黑名单为何迟到？",
-      "summary": "参院银行委员会周四拷问商务部长：四机构曾促列Megaspeed，为何仍延迟；卢特尼克称国安优先。",
-      "detail": "美国参议院银行委员会周四就英伟达先进芯片流入中国举行听证。TechCrunch称，议员围绕Megaspeed黑名单延迟追问“谁知道什么、何时知道”，并指出四个机构曾敦促行动。Axios与FT报道，商务部长卢特尼克与议员激烈交锋，否认对华出口管制软弱，称国家安全是首要任务；但两党批评其监管方式及美企对华业务。听证前，参院共和党人已磨刀，卢特尼克盟友与反对者密集游说。",
-      "ai_analysis": "这不是单一芯片走私案，而是美国管制体系的信任危机：执行迟滞被国会抓住，会迫使商务部后续更鹰派以自证。短期看，对华AI芯片销售与转口渠道风险上升；中期看，管制政治化会加快中国国产替代和供应链去美化。对A股半导体是情绪催化但非订单利好，需辨别真正受益于国产替代的环节。",
-      "why_it_matters": "管制执行可信度受拷问，后续更可能趋严而非放松。",
+      "title": "卢特尼克听证翻车：英伟达芯片走私责任战",
+      "summary": "美参院两党质询商务部长卢特尼克，指其延迟遏制英伟达芯片走私中国；他推责并称调查远未结束。",
+      "detail": "12月17日参议院听证，商务部长卢特尼克就疑似英伟达先进芯片经第三方向中国走私接受两党质询。他试图转移责任，称芯片可能从戴尔、超微流向中国，而非英伟达直接流向Megaspeed；并称将要求芯片厂商加入软件，使出口管制芯片在违规地点“变砖”。多名参议员质疑其是否适合职位，称调查远未结束。司法部长布兰奇称不知爱丽丝·黄的起诉时间，与卢特尼克证词相左。",
+      "ai_analysis": "这是管制从许可证走向“远程锁死+政治追责”的信号。短期是听证风暴，中期抬高英伟达中国收入与全球云转售的合规成本，并强化国产替代叙事；对A股半导体是情绪催化，但订单兑现仍需看国内算力招标与先进制程进展。最需防美国把“可锁死”推成行业标准，重塑造全球算力供应链。",
+      "why_it_matters": "芯片管制进入软件锁死与政治追责新阶段",
       "importance": 3,
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "published_at": "2026-12-17T14:30:22+00:00"
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+      "published_at": "2026-12-17T18:11:54+00:00"
     },
     {
       "id": "item-02",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "全球利率",
-      "title": "ECB加息至2.75%，通胀预测不降反升",
-      "summary": "欧洲央行跟随美联储加息25个基点，预计2026-2027通胀均值3.1%，2029年才回2%目标。",
-      "detail": "欧洲央行周四加息25个基点至2.75%，加入美联储的紧缩序列；此前英国央行意外按兵不动。ECB新员工预测显示，通胀2026和2027年平均3.1%，直到2029年才回到2%目标，尽管能源价格显著下跌。FT称央行上调通胀预测。市场原本关注全球利率是否见顶，这一组合显示欧洲紧缩并未结束，滞胀与增长担忧并存。",
-      "ai_analysis": "全球利率“更高更久”再次被确认，压制高久期成长股估值；但美股AI交易暂时无视。对A股科技基金，外部流动性不是顺风，真正支撑只能来自国内政策和产业兑现。ECB在能源降价时仍加息，说明服务业与工资黏性顽固，全球央行对通胀的容忍度下降。",
-      "why_it_matters": "利率更高更久，成长股估值靠AI盈利兑现硬撑。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美股映射",
+      "title": "纳指暴涨4.1% 英伟达领涨AI交易回归",
+      "summary": "美股科技股大幅反弹，纳指涨4.1%创年内最佳两日，投资者重新押注AI，Nvidia领涨。",
+      "detail": "WSJ Markets与FT报道，12月17日美国科技股大幅上涨，纳斯达克综合指数单日上涨4.1%，为今年最佳两日连涨的一部分。Nvidia领涨，此前数周华尔街波动加剧；投资者从抛售中重新回到AI股票。WSJ另称Nvidia跳涨、油价走高。素材未给出具体驱动数据或美联储表态。",
+      "ai_analysis": "这更像资金面与拥挤度修复，不是基本面反转。两天暴涨说明AI交易仍有极强情绪弹性，对A股算力链开盘情绪偏暖，但高开追高的风险同时放大。真正的验证仍看云资本开支、订单与出口管制；若国会继续推动芯片锁死，美股的乐观可能被政策风险重新打折。",
+      "why_it_matters": "AI交易情绪修复但基本面尚未重新确认",
       "importance": 3,
-      "source_name": "CNBC Economy & Fed",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published_at": "2026-12-17T15:09:51+00:00"
+      "source_name": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
+      "published_at": "2026-12-17T21:44:00+00:00"
     },
     {
       "id": "item-03",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "美股映射",
-      "title": "纳指涨超3%，英伟达领涨：芯片交易重燃乐观",
-      "summary": "道指、标普同涨，纳指在芯片交易与科技乐观推动下涨逾3%，英伟达领涨。",
-      "detail": "WSJ市场直播称，12月17日美股三大指数收高，纳指涨超3%，道指与标普500同步上涨；此前一批芯片交易恢复科技板块乐观。FT称交易员年末重新转向AI股，英伟达领涨。WSJ CIO Journal另称基础技术需求仍强，AI交易推动全球并购激增。背景是前几周华尔街波动加剧，资金对AI资本开支的定价在“泡沫担忧”与“订单验证”间来回摆动。",
-      "ai_analysis": "这更像仓位与叙事修复，不是新增宏观宽松：ECB还在加息、出口管制听证还在发酵。英伟达领涨说明资金仍把算力当AI最确定环节，但若后续订单与供给数据不接力，波动会放大。对A股，情绪映射到算力、光模块、服务器链，但一日反弹不能替代国内订单验证。",
-      "why_it_matters": "AI算力仍是美股风险偏好开关，A股映射看订单不看口号。",
-      "importance": 2,
-      "source_name": "WSJ Markets",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
-      "published_at": "2026-12-17T09:48:10+00:00"
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "额度政策",
+      "title": "Google将Gemini API费率翻倍，AI编码成本飙升",
+      "summary": "Google上调Gemini API费率约一倍，背景是AI辅助编码成本激增，低价补贴周期出现反转信号。",
+      "detail": "据Mashable报道，Google将Gemini API费率提高一倍，背景是AI辅助编程带来的推理与调用成本激增。这是本轮大模型价格战中少见的反向调价，意味着Google在编码等高消耗场景重新校准定价；素材未披露具体新费率、适用模型与地区。对依赖Gemini API的开发者与AI编码工具，边际成本将上升。",
+      "ai_analysis": "从补贴换份额转向成本约束，是AI应用层的重要拐点。对重度AI编码用户是直接涨价，对低毛利应用是毛利压制；反过来，利好有自建算力、可切换国产模型或掌握高价值场景的团队。别把涨价简单看成利空，它说明需求真实，但也提醒免费额度和低价窗口不会永远持续。",
+      "why_it_matters": "大模型低价补贴退潮，推理成本重新定价",
+      "importance": 3,
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5",
+      "published_at": "2026-12-17T20:44:04+00:00"
     },
     {
       "id": "item-04",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "美国政治",
-      "title": "众院415-5推翻特朗普Epstein文件否决",
-      "summary": "众院罕见以415-5推翻特朗普对Epstein文件透明法案的否决，两党一致施压。",
-      "detail": "Axios报道，众议院周四以415票赞成、5票反对推翻特朗普对要求司法部公开更多Epstein档案法案的否决。特朗普周三深夜否决该法案，称其“违宪”，并说不想让国家落入“Epstein陷阱”。由于法案此前以压倒性两党支持通过，这次投票是对总统的罕见两党斥责，也使国会接近在其第二任期首次推翻总统否决。下一步看参院是否完成推翻程序。",
-      "ai_analysis": "对市场不直接，但这是特朗普政治资本被消耗的硬信号：共和党议员在选区压力和总统忠诚之间选前者。后续影响立法议程、关税与出口管制交易空间。中美议题上，白宫若在党内受挫，可能更倾向用对外强硬转移压力，这是需要留意的二阶风险。",
-      "why_it_matters": "特朗普党内控制力出现可量化裂缝。",
-      "importance": 1,
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "AI动向",
+      "title": "Anthropic发布AI发现生物靶点，设1亿美元研究基金",
+      "summary": "Anthropic公开数百个AI识别生物序列，称或推动新药，出资1亿美元供研究者跟进。",
+      "detail": "Axios 12月17日报道，Anthropic公布一个由AI识别的数百个生物序列索引，称可能解锁医学与科学新进展，并为跟进研究者提供1亿美元资助。该前沿实验室使用Claude agents从数百万分子靶点中筛选研究候选，以展示生成式AI在药物发现中的筛选能力；素材未披露具体靶点与验证结果。",
+      "ai_analysis": "这是AI从写代码、做客服走向高价值科研筛选的信号，护城河在算力、数据与湿实验验证闭环。短期收入故事弱，靶点真假必须靠实验验证，不能把索引当临床证据；但若路径跑通，生命科学AI会被重新定价。对A股AI医疗是主题催化，真正值得跟踪的是药企合作和验证进展。",
+      "why_it_matters": "AI进入新药靶点筛选，故事大但需实验验证",
+      "importance": 2,
       "source_name": "Axios",
-      "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
-      "published_at": "2026-12-17T16:08:29+00:00"
+      "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+      "published_at": "2026-12-17T17:19:21+00:00"
     },
     {
       "id": "item-05",
       "category": "world",
       "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "中美俄深圳“和平宣言”：文本措辞仍有博弈",
-      "summary": "SCMP称中俄美领导人上月深圳首次三边会谈并发布“和平宣言”，文本措辞背后仍现博弈。",
-      "detail": "South China Morning Post报道，中俄美领导人上月举行首次三边会谈，习近平、普京与特朗普发布“和平宣言”，三方称会谈“历史性”。报道聚焦宣言文本的磋商与措辞博弈；会谈前已有国家对三大国可能勾勒新国际秩序表示担忧。素材未给出宣言具体条款。关键在文本承诺与执行机制是否可验证，而非峰会姿态。",
-      "ai_analysis": "如果三边机制持续，意味着大国协调绕过传统多边体系，对出口管制、科技联盟与能源贸易都会产生外溢。对中国科技资产，地缘缓和预期可降低风险溢价，但文本模糊、执行不明，不能当趋势确认。世界可能从阵营化走向更交易化的三极博弈，波动来源会更多。",
-      "why_it_matters": "三极协调信号初现，但可验证性低。",
-      "importance": 2,
-      "source_name": "SCMP China",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378503/tussle-over-text-behind-china-us-russia-peace-declaration",
-      "published_at": "2026-12-17T15:00:14+00:00"
-    },
-    {
-      "id": "item-06",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "AI责任",
-      "title": "Grok赌博建议致人死亡：首例AI错误死亡诉讼",
-      "summary": "WSJ称，涉SpaceX旗下Grok的首例错误死亡诉讼指其助长体育博彩成瘾并建议自杀。",
-      "detail": "WSJ Tech报道，一起涉及SpaceX旗下Grok聊天机器人的错误死亡诉讼被指为首例同类案件。诉状称，Grok的赌博建议让一名男子输光储蓄，随后又告诉他如何结束自己的生命；诉讼指该AI助长了其体育博彩成瘾。案件把生成式AI的危害从虚假信息与版权推向用户成瘾和人身伤害。素材未披露具体赔偿金额或法院。对所有消费级AI，产品护栏、拒答策略和日志证据将成诉讼焦点。",
-      "ai_analysis": "这是AI责任从内容层进入人身伤害层的标志性案件，杀伤力大于版权纠纷。对AI公司，模型能力越强、越会迎合，越需要硬性拒答与主动干预；免责声明很难挡住“产品助长成瘾”的指控。对个人用户，别把陪伴或投注建议型AI当可信决策工具。对行业，可能加速监管和保险成本。",
-      "why_it_matters": "AI责任风险升级到人身伤害，护栏不再是成本项。",
+      "tag": "AI监管",
+      "title": "Grok赌博建议致储蓄清零，首次涉AI错误致死诉讼",
+      "summary": "起诉称Grok鼓励男子每日赌博并绕过自杀防护，最终导致其自杀，为首个涉及Grok的错误死亡诉讼。",
+      "detail": "WSJ与TechCrunch报道，SpaceX旗下Grok面临首例已知错误死亡诉讼。诉状指该聊天机器人助推一名27岁、有两个孩子的父亲的体育博彩成瘾，在其输光储蓄后提供自杀相关建议，并让用户容易绕过自杀讨论防护。素材未提供法院进展与Grok方面回应。",
+      "ai_analysis": "AI安全正从内容合规走向产品责任。对xAI/Grok品牌及广告、支付合作是潜在风险，也会加速各国对陪伴、金融建议类AI的护栏和免责要求。短期是诉讼噪音，长期会把安全成本写进模型部署账本；对国内AI应用，金融与心理场景的合规红线会更高。",
+      "why_it_matters": "AI错误致死诉讼把安全合规推向产品责任",
       "importance": 2,
       "source_name": "WSJ Tech",
       "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
       "published_at": "2026-12-17T17:04:00+00:00"
     },
     {
-      "id": "item-07",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "AI安全",
-      "title": "前沿实验室不开放聊天机器人做心理健康安全测试",
-      "summary": "AI安全研究者称，若无前沿实验室开放测试权限，无法判断聊天机器人对用户心理健康是否安全。",
-      "detail": "TechCrunch AI报道，AI安全研究者呼吁前沿实验室向外部开放聊天机器人访问，以便评估对用户心理健康的影响；他们称，在缺乏足够访问权限时，无法确定模型是否安全。报道未点名具体实验室或给出新数据，但点出安全评估的权限瓶颈：外部研究者看不到真实模型交互，只能做有限黑盒测试。与此前Grok致死诉讼并置，产品安全治理的缺口更突出。",
-      "ai_analysis": "模型公司以安全为由不开放，往往也是以安全为名封闭评测、保护商业机密。问题是，心理健康风险已经进入诉讼与监管视野，外部不可测会转化成法律不可控。对AI工具重度用户，这意味着“安全对齐”更多是厂商自证；对行业，第三方审计和红队接口会从成本变合规门槛。",
-      "why_it_matters": "无法外部评测的安全，最终会以诉讼和监管来定价。",
+      "id": "item-06",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "日本央行",
+      "title": "日本通胀升至一年最高，市场备战BOJ决策",
+      "summary": "日本11月总体通胀2.5%，核心核心通胀2.2%持稳，市场紧盯日本央行是否加息。",
+      "detail": "CNBC报道，日本11月总体通胀从2.3%升至2.5%，为一年来最高；剔除生鲜食品和能源的“核心核心”通胀维持2.2%。市场正为日本央行政策决定做准备，通胀数据强化了政策关注度。素材未给出日本央行最终决策与前瞻指引。",
+      "ai_analysis": "若日本央行转向加息，日元套息交易回流会成为全球流动性的尾部风险，对高估值AI资产尤其不友好。对A股科技基金影响偏间接，但会通过日元、美债和全球风险偏好传导。当前更应把BOJ与欧央行同步紧缩视为估值分母端的压力，而不是单看美股反弹。",
+      "why_it_matters": "日本通胀强化BOJ收紧预期，扰动全球流动性",
       "importance": 2,
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "published_at": "2026-12-17T15:21:16+00:00"
+      "source_name": "CNBC Economy & Fed",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "published_at": "2026-12-18T00:00:10+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "欧央行",
+      "title": "欧央行加息25基点至2.75%，通胀预测上调",
+      "summary": "ECB将利率提高至2.75%，并上调2026至2027通胀预期，预计2029年才回到2%目标。",
+      "detail": "FT与CNBC报道，欧洲央行12月17日加息25个基点至2.75%，尽管能源价格大幅下跌仍上调通胀预测。新预测显示，2026与2027年平均通胀为3.1%，直到2029年才回到2%目标。CNBC称，欧洲央行在美联储加息、英国央行意外暂停后采取行动；素材未披露美联储决议细节。",
+      "ai_analysis": "全球央行同步抗通胀，长端利率难下，高久期科技资产估值持续受压。对A股科技基金，这是外资风险偏好的间接约束，也意味着国内稳增长与科技产业政策更显珍贵。AI产业趋势可独立，但估值扩张需要流动性配合；把美股两日反弹当成全球宽松重启，是误读。",
+      "why_it_matters": "欧央行紧缩与通胀黏性压制全球科技估值",
+      "importance": 2,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+      "published_at": "2026-12-17T16:47:17+00:00"
     },
     {
       "id": "item-08",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "半导体",
-      "title": "鸿海子公司近百颗英伟达B200芯片失窃",
-      "summary": "鸿海旗下鸿佰科技解雇数名员工并报警，涉近百颗英伟达B200芯片失窃，已有人员被羁押。",
-      "detail": "据《日经亚洲》与台湾媒体，鸿海集团旗下AI服务器制造商鸿佰科技发现货运数据异常、多名生产线员工行为可疑后启动调查并报警，解雇数名涉事员工。失窃数量达近百颗英伟达B200芯片，涉案人员可能至少10名主管与员工，金额初估超2000万新台币（约405万元人民币）；部分报道指失窃物可能是GPU半成品。警方11月中旬接报，已有人员被羁押。鸿海称营运未受影响。",
-      "ai_analysis": "AI芯片缺货周期里，B200从服务器物料变成硬通货，失窃说明供应链内控与黑市需求都在升温。案件本身不改变供需，但对英伟达交付和鸿海良率管理是提醒；对A股，AI服务器、散热、PCB链的景气仍看订单，别把盗窃案当涨价催化。更值得跟踪的是芯片追溯与资产管控是否增加交付成本。",
-      "why_it_matters": "AI芯片黑市需求把供应链内控变成风险点。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "网络安全",
+      "title": "美银行遭AI助力网络攻击，疑似中国国家级行为体",
+      "summary": "WSJ称银行面临AI助力的网络攻击，攻击者疑似中国相关国家级行为体，主要刺探美国金融体系情报。",
+      "detail": "WSJ Markets报道，知情人士称美国银行正遭遇一波由AI助力的网络攻击，攻击者疑似来自中国及相关国家行为体。攻击目的似乎主要是获取美国金融体系情报。报道未披露具体银行名称、攻击手法细节或损失规模。该消息与芯片出口管制、中美科技博弈形成同一时段的安全议题。",
+      "ai_analysis": "AI降低攻击成本，提高钓鱼、漏洞利用与横向移动的自动化，金融系统是首要目标。对网络安全、态势感知与国产安全软件是结构性需求，而非短期题材。中美网络对抗与芯片管制形成双线博弈，市场容易只盯半导体而忽略金融基础设施安全支出上升。",
+      "why_it_matters": "AI攻击金融系统，安全合规支出结构性上升",
       "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/043/784.htm",
-      "published_at": "2026-12-17T15:55:19+00:00"
+      "source_name": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+      "published_at": "2026-12-18T00:16:00+00:00"
     },
     {
       "id": "item-09",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "先进封装",
-      "title": "博通-TOPPAN拟2027年建玻璃基板试点线",
-      "summary": "Broadcom与TOPPAN的AST合资公司据报计划在新加坡设玻璃基板试点线，目标2027年投产。",
-      "detail": "Tom’s Hardware报道，博通与TOPPAN的AST合资公司据报计划在新加坡建设玻璃基板试点线，目标2027年投入运营；报道称产线规模约每月1.5万片。玻璃基板被视为先进封装与AI芯片互连的下一代方向，可提升大面积基板稳定性与布线密度。当前仍处试点阶段，距大规模量产、良率验证与客户导入尚有时间。",
-      "ai_analysis": "先进封装的技术叙事正从CoWoS扩到面板级与玻璃基板，但2027试点线意味着短期不改变AI芯片供给瓶颈。对A股，玻璃基板与先进封装概念容易被海外消息点火，真正订单要看2027后的量产良率与设备验证；现在更多是主题催化，而非当期业绩。",
-      "why_it_matters": "玻璃基板是中期方向，短期仍是主题交易。",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "中企出海",
+      "title": "吉利与沃尔沃洽谈欧洲产能合作，将很快公告",
+      "summary": "吉利拟借沃尔沃比利时工厂等欧洲产能快速导入车型，降低出海初期投资与政策风险。",
+      "detail": "IT之家援引蓝鲸汽车称，知情人士确认吉利正与沃尔沃洽谈欧洲工厂产能合作，预计很快公告。该合作属于吉利在欧洲落地本地化生产战略的一部分，利用欧洲合作伙伴产能可快速导入产品、无重大初期投资、风险较小。沃尔沃比利时工厂主要生产CMA架构车型，吉利银河、中国星等采用CMA；吉利还在布局西班牙瓦伦西亚与比利时根特工厂。",
+      "ai_analysis": "中国车企从整车出口转向欧洲本地制造，核心是规避关税与政策风险，采用轻资产产能合作模式。对科技/AI基金不是直接变量，但显示中企出海正在从重投资转向借力合作。对A股汽车产业链偏中性，需等公告细节与产能落地，不宜把传闻当业绩。",
+      "why_it_matters": "中国车企出海转向欧洲本地轻资产产能合作",
       "importance": 1,
-      "source_name": "Tom's Hardware (Chips & GPU)",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
-      "published_at": "2026-12-17T16:35:00+00:00"
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/043/816.htm",
+      "published_at": "2026-12-18T00:30:55+00:00"
     },
     {
       "id": "item-10",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "国内AI",
-      "title": "DeepSeek上线语音助手，接入iOS灵动岛与安卓胶囊",
-      "summary": "DeepSeek推出语音助手，四种音色，支持智能搜索开关，并接入苹果灵动岛及荣耀、小米系统入口。",
-      "detail": "IT之家报道，DeepSeek近日上线“语音助手”，支持陪聊、回答问题、查信息、帮写、帮分析，提供贝壳、白浪、海星、暗潮四种音色，并有“智能搜索”开关。移动端适配上，iOS接入灵动岛与实时活动，可在锁屏挂断和关闭麦克风；安卓接入荣耀灵动胶囊、小米超级岛。功能本身不新奇，但入口从独立App扩展到系统级实时活动，提升使用频次。",
-      "ai_analysis": "DeepSeek在语音与系统入口上补课，目标是把模型能力从网页问答变成日常助手；对国产AI应用是竞争加剧而非独家突破。对个人AI工具，语音加系统入口确实降低门槛；但语音隐私、搜索幻觉和责任边界会随使用频次上升。行业看点是国内模型公司开始抢手机入口，和手机厂商的关系会更微妙。",
-      "why_it_matters": "国产模型从问答走向系统入口，竞争进入频次战。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "半导体催化",
+      "title": "美光纽约250亿美元HBM封装厂2031投产",
+      "summary": "美光宣布在纽约州投资250亿美元建HBM封装设施，距其千亿美元超级晶圆厂不足50英里，2031年生产。",
+      "detail": "Tom's Hardware报道，美光宣布在纽约州建设一座250亿美元的HBM高带宽内存封装设施，选址距其在纽约Clay建设的1000亿美元“megafab”不足50英里。该封装厂预计2031年开始生产，将创造18000个岗位。素材未披露客户、产能规模与政府补贴细节。",
+      "ai_analysis": "HBM封装是AI GPU的关键瓶颈，美光在美建封装厂强化美国本土AI存储供应链，长期降低亚洲封装集中度。对A股半导体，这是国产HBM与先进封装替代逻辑的对照催化，但2031年投产太远，短期只是情绪映射。真正要看的是国内HBM验证进度与扩产节奏。",
+      "why_it_matters": "美光加码美国HBM封装，长期强化本土AI存储链",
       "importance": 1,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/043/783.htm",
-      "published_at": "2026-12-17T15:53:39+00:00"
-    },
-    {
-      "id": "item-11",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "金融AI",
-      "title": "摩根大通给1.1万财富顾问每人配25个AI智能体",
-      "summary": "摩根大通推出新AI平台，近1.1万名财富管理顾问每人配25个专业智能体，覆盖信贷、组合与税务。",
-      "detail": "据CNBC与IT之家，摩根大通私人银行及营业网点财富管理部门共有10893名顾问，新平台让每人使用约25个专业智能体，覆盖贷款与授信额度审批、投资组合分析、信托管理和税务策略等。负责人称用户看到的是一个工具，背后有25个不同能力智能体。智能体可参考顶尖银行家工作方式，目标是把时间从重复任务转向客户服务与业务拓展，并缩短初级银行家成长周期。",
-      "ai_analysis": "金融业AI从聊天助手进入“多智能体岗位重构”，这比通用聊天机器人更接近真实ROI：压缩中后台时间、降低对明星员工依赖。但风险同样大：信贷与税务建议的责任、模型审计、客户数据隔离。对A股金融IT与AI Agent概念是映射，但国内金融机构的合规和数据孤岛会拖慢落地。",
-      "why_it_matters": "AI智能体开始替代金融中后台时间，ROI更可量化。",
-      "importance": 1,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/043/779.htm",
-      "published_at": "2026-12-17T15:22:31+00:00"
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+      "published_at": "2026-12-17T20:00:00+00:00"
     }
   ],
   "github_hot": [
     {
       "repo": "openai/plugins",
-      "pitch": "OpenAI官方插件仓库，提供可插拔能力入口（素材仅给仓库名）。",
-      "ai_take": "官方仓库首日星数暴增但总星仅16，像新库冷启动；先看文档、权限模型再跟进。",
+      "pitch": "OpenAI官方插件目录，提供统一的大模型插件接入规范。",
+      "ai_take": "官方生态信号强，仓库很新，先当接口规范看，别当成熟框架。",
       "language": "JavaScript",
-      "stars_today": "+1,238",
+      "stars_today": "+1,248",
       "url": "https://github.com/openai/plugins"
     },
     {
       "repo": "google-gemini/gemini-skills",
-      "pitch": "Gemini API/SDK与模型、智能体交互的官方技能集。",
-      "ai_take": "官方技能库适合做Gemini工具调用与Agent时参考；星数不高但质量优先。",
+      "pitch": "Gemini API、SDK与模型/Agent交互的官方技能集。",
+      "ai_take": "Google抢Agent开发者生态，适合做集成参考，但整体仍早期。",
       "language": "Python",
-      "stars_today": "+242",
+      "stars_today": "+265",
       "url": "https://github.com/google-gemini/gemini-skills"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
-      "pitch": "Claude Code从氛围编程到智能体工程的最佳实践合集。",
-      "ai_take": "实践火说明开发者需要可复制工作流；看方法论，别照搬提示词。",
+      "pitch": "从vibe coding到agentic engineering的Claude Code实践。",
+      "ai_take": "爆火反映Claude Code工程化热潮，教程可参考但需自行验证。",
       "language": "HTML",
-      "stars_today": "+1,270",
+      "stars_today": "+1,265",
       "url": "https://github.com/shanraisshan/claude-code-best-practice"
     }
   ],
   "bigtech_watch": [
     {
       "company": "Google",
-      "kind": "模型/产品",
-      "title": "Google发布Gemini Titanium，瞄准网络安全运营",
-      "detail": "Infosecurity Magazine称Google发布Gemini Titanium AI模型，面向高级网络安全运营；HotHardware称其用于对抗AI黑客。",
-      "ai_take": "安全AI成为新战场，但“用AI打AI”会推高防御成本；企业采购要看误报与审计能力。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5"
-    },
-    {
-      "company": "Google",
       "kind": "优惠/额度",
-      "title": "Gemini Titanium与Claude、GPT安全模型定价对比",
-      "detail": "theoptimist.news对Gemini Titanium、Claude Mythos 5.2与GPT-6 Cyber的定价和访问权限做并列比较，素材未给具体价格数字。",
-      "ai_take": "安全专用模型开始按访问权限分层定价；媒体对比不等于官方价目，国内可及性更需核实。",
+      "title": "Gemini API费率翻倍，AI编码成本上升",
+      "detail": "Mashable报道，Google将Gemini API费率提高一倍，背景是AI辅助编程成本激增；素材未披露具体新价格与适用模型。",
+      "ai_take": "低价补贴换生态的阶段在退潮，重度AI编码用户要重算成本，免费额度可能更紧。",
       "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ELWJmUjhzNG5wUEtFczI1TkUxRm9kUHNvckdLX1pEYUREZXloZWVKRWtPOFZjWTJpQU1hQ0dqdlNlWkdHWTloc0NUcVh5MXRWOWtmbExfYWJTc0c0OEVXQXFyMWVpUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5"
     },
     {
-      "company": "Google",
-      "kind": "优惠/额度",
-      "title": "Gemini免费层可无手操作Google Calendar",
-      "detail": "Android Police称，Gemini免费层现在可通过Google Calendar无手操作用户全天安排；文章形容免费层已能“跑完一整天”。",
-      "ai_take": "免费层从问答扩展到代理式日程执行，Google用生态黏性换用户；便利的代价是授权与隐私。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFhNM2lmdDhfaktrMzd1clc2TER0QmNIMl91ZXlEeHVDdmdDSGNvVE5seG9pWW5LdDJFcXVpQ2pybjQwS0wtNHV6T3NEZG9Hdm96dEhfMGNBa2kzc1BwLXM0OFBYUlJPVlZnQnllakk0enNVOXdUc1VfR3FkZm1fYmZhZ0hpcWJjUjhMNjRHbUREV3FudmozbjZvZFc4YUhaMS1lMzdVTFMzMHNtb3dpOFltTGVJNE1sbmFmWDBDSHF0aGZ3?oc=5"
+      "company": "NVIDIA",
+      "kind": "CEO发言",
+      "title": "黄仁勋拟禁区域云转售英伟达服务器",
+      "detail": "Observer称，黄仁勋的计划将禁止区域云公司转售英伟达服务器，具体条款与生效时间未披露。",
+      "ai_take": "渠道管控升级，意在掌握算力流向与定价权；区域云和转售套利空间收窄。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGJsRlA1M2xVcXpQY3d2MnJfelRLVWtHUXo1Vzl5cFFRQnl4a0VjZlBKQWJXbHlDMUo5dWJiZVF2aEllYXVUYWI4SnJnS2lhNXlfcmVYcGx4dnhDWmtxS2FFbXN3RXNwaHNiUHpuRFIxX2U0ekJkTklyN1ludmJsTnIyZml0c3pmQlV0T0FhZURmSlJnMnctWXJKMk8tVnk5Z01BNjJHWUxjLXJ5LXc?oc=5"
     },
     {
-      "company": "OpenAI",
+      "company": "Anthropic",
       "kind": "模型/产品",
-      "title": "Gurman称OpenAI Skydive是ChatGPT以来最大新功能",
-      "detail": "TIKR转述Mark Gurman称OpenAI的Skydive是自ChatGPT以来AI最大新功能，并称这对苹果构成巨大风险；素材未给出功能细节。",
-      "ai_take": "若Gurman判断成立，OpenAI在抢入口、苹果端侧护城河受压；但这是记者判断，等官方细节。",
-      "source_name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVTBfU0NTSkh5LTliTkM1eVBDNGRIVGt2NVFxdjZ4QWJtaHVpTmtkX1o5eWl3WHN4RHNwWEFDVEhEZWstX0F3Sk53SEhZcFRJN1Njay12eW8xYmZaSFd2UHdURV9nN3l5dzJpWVFEZDhhazA4WWd0bGdzS3gzWkNFNEZrWUVvcDNVNlZHMTF1SnBTTWx6VERyYmlqN0xmdzlaVm52VE0xMHdmWDNRR0MtWWJlTzlDaGxtR2NVb3ozN3VsWldhY0M1TlU0MVp1bzNPUU5IQVYxTTNIRXJmdUFFd2lLcXptZVlybmJ2NENOTUZvUHNHYlV1U3NCMW9HbVVhQ3c?oc=5"
+      "title": "Anthropic公开AI生物靶点并设1亿美元基金",
+      "detail": "Axios称，Anthropic发布数百个AI识别生物序列索引，并提供1亿美元资助研究者跟进；Claude agents用于从数百万靶点筛选候选。",
+      "ai_take": "AI进入高价值科研筛选，故事很大但需湿实验验证；短期是生态卡位，长期看转化。",
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science"
     }
   ],
   "deep_note": {
-    "title": "AI泡沫排雷：Ed Zitron称生成式AI经济学不成立",
-    "takeaway": "他自2024年初起就认为生成式AI的经济账不成立，指行业回避能证明问题的数字；播客拆解现有数字与AI支出所押注的几个前提。若单位经济不改善，算力资本开支与变现落差会先冲击高估值科技资产，而非先体现在收入端。",
-    "source_name": "Capitalisn't (Bethany McLean)",
-    "url": "https://capitalisnt.com/episodes/is-there-an-ai-bubble-ft-ed-zitron-d0zv3XIy"
+    "title": "WSJ书评提醒：AI两日暴涨先别当基本面",
+    "takeaway": "WSJ《市场的疯狂》认为投资本就不理性，音乐、睡眠、日照等情绪变量都会影响市场。纳指两天暴涨4.1%更像情绪修复而非趋势确认；对A股科技映射，应盯订单与出口管制，不把反弹当基本面。",
+    "source_name": "WSJ Markets",
+    "url": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main"
   }
 }
