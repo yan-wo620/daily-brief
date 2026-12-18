@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-18 08:58",
-  "count": 23,
+  "updated_at_bj": "2026-12-18 18:46",
+  "count": 24,
   "editions": [
+    {
+      "edition_id": "2026-12-18-evening",
+      "date": "2026-12-18",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "美光指引打断AI反弹，国会跨党派推翻否决削弱特朗普掌控",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-18 18:45",
+      "file": "data/2026-12-18-evening.json"
+    },
     {
       "edition_id": "2026-12-18-morning",
       "date": "2026-12-18",
