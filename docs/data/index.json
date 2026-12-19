@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 00:01",
+  "updated_at_bj": "2026-12-20 07:59",
   "count": 27,
   "editions": [
     {
@@ -8,9 +8,9 @@
       "slot": "morning",
       "slot_label": "晨报",
       "display_time": "06:00",
-      "headline": "美商务部新增47家实体清单，英伟达把GPU租户追踪压给云厂商",
+      "headline": "美方把芯片管制做成可审计账本：黑名单+GPU租户追踪，存储缺货同步坐实",
       "item_count": 11,
-      "generated_at_bj": "2026-12-20 00:00",
+      "generated_at_bj": "2026-12-20 07:58",
       "file": "data/2026-12-20-morning.json"
     },
     {
