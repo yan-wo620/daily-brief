@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-20 07:59",
-  "count": 27,
+  "updated_at_bj": "2026-12-20 18:22",
+  "count": 28,
   "editions": [
+    {
+      "edition_id": "2026-12-20-evening",
+      "date": "2026-12-20",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "美扩出口管制触及台湾实体，日本防卫加码，AI监管与价格战同步升温",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-20 18:21",
+      "file": "data/2026-12-20-evening.json"
+    },
     {
       "edition_id": "2026-12-20-morning",
       "date": "2026-12-20",
