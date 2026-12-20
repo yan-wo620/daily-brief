@@ -1,34 +1,34 @@
 {
-  "edition_id": "2026-12-20-evening",
-  "date": "2026-12-20",
-  "slot": "evening",
-  "slot_label": "晚报",
-  "display_time": "20:00",
-  "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
+  "edition_id": "2026-12-21-morning",
+  "date": "2026-12-21",
+  "slot": "morning",
+  "slot_label": "晨报",
+  "display_time": "06:00",
+  "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-20 18:21",
-  "generated_at_utc": "2026-12-20T10:22:40.135976+00:00",
+  "generated_at_bj": "2026-12-21 00:16",
+  "generated_at_utc": "2026-12-20T16:17:50.999370+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 15495,
-      "completion_tokens": 16560,
-      "total_tokens": 32055,
+      "prompt_tokens": 15108,
+      "completion_tokens": 14472,
+      "total_tokens": 29580,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 12383
+        "reasoning_tokens": 10301
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 15239
+      "prompt_cache_miss_tokens": 14852
     }
   },
   "source_stats": {
     "total_sources": 37,
-    "ok_sources": 37,
-    "total_items": 245
+    "ok_sources": 36,
+    "total_items": 239
   },
   "source_status": [
     {
@@ -37,7 +37,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 10,
-      "kept": 10,
+      "kept": 6,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 6,
-      "kept": 1,
+      "kept": 6,
       "error": null
     },
     {
@@ -127,7 +127,7 @@
       "group": "bigtech_deals",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -197,10 +197,10 @@
       "id": "ft-chinese",
       "name": "FT中文网",
       "group": "china_macro_fund",
-      "ok": true,
-      "fetched": 6,
-      "kept": 6,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
       "id": "gnews-china-policy",
@@ -365,256 +365,257 @@
       "error": null
     }
   ],
-  "headline": "美扩出口管制触及台湾实体，日本防卫加码，AI监管与价格战同步升温",
+  "headline": "谷歌掀AI降价战，OpenAI被贷款方加码，闭源与研究之争激化",
   "tldr": [
-    "美国商务部新增47个出口管制实体，多个台湾实体罕见入列，芯片供应链管制半径继续外溢。",
-    "日本批准大幅增加防卫开支，直言中国是最大战略挑战；北京指东京威胁区域和平。",
-    "Google发布Gemini Helium把编码成本压降最多30%，AI竞争从模型能力转向单位成本。"
+    "谷歌发布 Gemini Helium，主打高并发与低成本，称编码成本最多降低30%，AI竞争焦点正从模型能力转向单位成本。",
+    "FT：OpenAI 因亏损与开支膨胀被贷款方提出更苛刻条款，AI资本循环的信用定价风险首次被明确摆上台面。",
+    "Anthropic 收紧下一代 Claude Opus 的研究用途，黄仁勋与马斯克公开质疑，开源与闭源阵营对立升级。"
   ],
-  "ai_overview": "本期主线不是单一新闻，而是“管制外溢+盟友安全焦虑+AI成本战”三线并行：美国出口管制从大陆企业延伸到台湾实体，意在堵转口与供应链节点；日本防卫加码、特朗普团队绕开欧洲向克宫递安全方案，说明美国盟友体系在重新定价安全成本。AI侧，Gemini Helium把竞争拉向单位成本，OpenAI Skydive则把风险从内容安全推向代理权限与身份冒用。市场容易忽略的是：AI降价利好应用渗透，但会压缩模型溢价；Agent安全事件若频发，监管会比模型能力更快成为行业变量。",
+  "ai_overview": "本时段的三件事其实是一条链：谷歌用 Gemini Helium 压缩编码与 subagent 的单位成本，等于抽走对手的毛利与算力预算；OpenAI 同时被贷款方用更严格条款定价，说明资本端已算过这笔账、开始把AI投入的现金流时间差计入风险定价；Anthropic 则选择相反路径，靠限制研究用途守住稀缺性。市场容易忽略的是：降价对上游算力的“量补价”未必成立，而美国民主党14天后掌控国会、Slotkin 推动单一委员会主导AI立法，监管会从舆论变成条款。国内变量则是人形机器人中试线这类“产业进度确认”，与海外叙事降温无关。",
   "fund_radar": {
     "stance": "中性观望",
-    "summary": "美国出口管制新增台湾实体，半导体供应链合规外溢继续；Gemini Helium降价说明AI成本下行，但模型溢价受压。A股科技/AI/半导体基金短期受情绪与美光下跌扰动，国产替代逻辑仍在，但不宜把单一管制新闻当追涨依据。",
+    "summary": "海外AI叙事本时段偏冷：谷歌降价、OpenAI 融资条件收紧，说明资本开支定价开始从讲愿景转向看现金流，对算力链估值构成边际压制。国内有实打实的产业进展：北京人形中试线实现机器人造机器人，属国产替代节奏确认而非业绩确认。本时段素材未出现新的美联储、美债硬数据，今日A股科技更多受海外AI情绪影响，而非新增国内利空。",
     "watch_points": [
-      "美国出口管制名单是否继续纳入台系供应链与云服务实体",
-      "Gemini Helium降价后，国内AI应用成本与调用量是否同步改善"
+      "海外AI降价与云厂商资本开支口径，是否延续降价扩量逻辑",
+      "今日A股对国内人形机器人、精密装配与国产算力产线消息的反应",
+      "美国民主党接掌国会后的AI立法、模型访问权限与出口管制连带变化"
     ]
   },
   "items": [
     {
       "id": "item-01",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "出口管制",
-      "title": "美出口管制新增47实体，台湾实体罕见入列",
-      "summary": "美国商务部新增47个企业及个人至出口管制清单，多个台湾实体罕见入列，芯片与云企业受波及。",
-      "detail": "BBC中文12月18日报道，美国商务部周五宣布在出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。WSJ Tech同日称，该行动将数十家芯片与云企业列入黑名单，禁止其与美国公司做生意，背景是商务部长卢特尼克在国会作证后因芯片走私问题受压。素材未列出完整名单与具体受限技术。",
-      "ai_analysis": "出口管制从大陆企业延伸到台湾实体，是堵转口与供应链节点，不是简单清单扩容。对A股半导体，短期强化国产设备/材料替代逻辑，但也会增加台系供应链合规成本和外溢风险；情绪上别把“台湾入列”当一次性事件。",
-      "why_it_matters": "管制半径从大陆外溢至台湾供应链节点。",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "AI资本",
+      "title": "FT：贷款方对OpenAI提出更苛刻条款",
+      "summary": "因亏损与支出规模膨胀，OpenAI 被贷款方以更严格条件定价，市场对其未来的疑虑在上升。",
+      "detail": "英国《金融时报》报道，由于亏损与支出规模持续膨胀，OpenAI 的贷款方正提出更严格的条件；外界对这家 ChatGPT 开发商未来的疑虑也在增加。报道指，贷款人以更苛刻的融资条款换取风险补偿，说明债权人对“投入—回报”时间差的容忍度正在收窄。这是AI算力扩张周期中首次明确出现信用端定价收紧的信号，与此前靠估值与算力订单支撑的叙事形成对照。",
+      "ai_analysis": "关键不在条款细节，而在定价权的转移：当亏损与开支累积到一定量级，资金方开始用限制性条款而非估值叙事定价，卖芯片—投资—再买算力的循环融资便出现第一道裂缝。这是中长期趋势信号，不是短期噪音，对算力链估值构成边际压制；相对溢价则会转向真有现金流的环节：推理服务、应用与电力。",
+      "why_it_matters": "AI资本循环开始被信用端重新定价",
       "importance": 3,
-      "source_name": "BBC中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T08:14:52+00:00"
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+      "published_at": "2026-12-20T11:00:01+00:00"
     },
     {
       "id": "item-02",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "日本防卫开支大增，直指中国为最大挑战",
-      "summary": "日本批准大幅增加防卫开支，称面临强烈危机感，并把中国列为最大战略挑战；北京指其威胁区域和平。",
-      "detail": "BBC中文12月20日报道，日本批准大幅增加防卫开支，该计划称日本面临“强烈危机感”，并把中国定位为“最大的战略挑战”。北京随即指责东京威胁区域和平。素材未披露具体预算增幅与装备采购清单。这是日本安全政策进一步硬化的信号，也使中日安全博弈升温。",
-      "ai_analysis": "日本把中国列为最大战略挑战并加防卫开支，是安全政策硬化，不是单纯预算新闻；对A股军工/安全主题有情绪催化，但中日经贸与半导体供应链仍交织，需防地缘溢价回吐。",
-      "why_it_matters": "日本安全政策硬化，中日博弈升温。",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "定价战",
+      "title": "谷歌发布 Gemini Helium，编码成本最多降30%",
+      "summary": "谷歌推出更快更便宜的 Gemini Helium，面向高并发与 subagent，直接压向 OpenAI 与 Anthropic。",
+      "detail": "多家外媒报道，谷歌发布 Gemini Helium，定位“更快、更便宜”，面向高并发工作负载与 subagent 场景。Quartz 称其可把编码成本最多降低 30%；此前该模型已在 Google Cloud 计费数据中现身，公开定价尚未公布。IBTimes、Stocktwits 与 Yahoo Finance 均将其定性为对 OpenAI 与 Anthropic 价格战的升级，指出AI竞争焦点正从模型能力转向单位成本。",
+      "ai_analysis": "降价既是让利也是卡位：编码与 subagent 是当前耗 token 最多的场景，压低这部分单价等于同时压薄对手毛利与自研算力预算。对上游芯片而言，单价下降要靠量补，能否补上取决于应用爆发速度，这是2027年最大的不确定性。对国内基金，这条线传导的是海外算力叙事降温与国产替代节奏的组合，而非直接利空。",
+      "why_it_matters": "AI竞争从能力比拼切换到单位成本",
       "importance": 3,
-      "source_name": "BBC中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T08:30:36+00:00"
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITDFQeDMzY3JwM2hOa2Iwa0RSRkdWbXdiaHFlYnFjMjZnVE9FZkxYLTVjaDladFVUbkVPN29wenVpZTI0OVkyR09ESHdBZS1qMXNwNHJlT1NlbUg4OVA5SGswMmlhZkMtTGhfSWYzbkFwUQ?oc=5",
+      "published_at": "2026-12-18T16:20:16+00:00"
     },
     {
       "id": "item-03",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "普京欢迎特朗普和平方案，欧洲盟友不安",
-      "summary": "美方和平特使向克里姆林宫提出重设欧洲安全方案，普京欢迎，欧洲盟友不安并质疑美国是否仍站在己方。",
-      "detail": "WSJ World 12月19日报道，美国和平特使向克里姆林宫提出一份重新思考欧洲大陆安全的计划，普京喜欢这一最新和平尝试；欧洲盟友则感到不安，并追问美国是否还站在他们一边。报道未披露计划具体条款与美国特使姓名。标题用“Putin Loves”和“Europe Is Spooked”概括双方反应。",
-      "ai_analysis": "特朗普团队绕过欧洲直接向克宫递安全方案，普京欢迎而欧洲不安，说明跨大西洋协调出现裂缝。对市场是地缘风险溢价，不是立即冲击；若欧洲防务自主加速，军工与能源安全叙事增强。",
-      "why_it_matters": "美欧俄安全协调裂缝扩大。",
-      "importance": 2,
-      "source_name": "WSJ World",
-      "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
-      "published_at": "2026-12-20T02:00:00+00:00"
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "开源之争",
+      "title": "Anthropic 收紧研究用途，英伟达公开质疑",
+      "summary": "Anthropic 扩大AI研究安全限制，英伟达官号发文称“试图限制研究让我们感到困惑”，马斯克附和。",
+      "detail": "英伟达官方 X 账号“NVIDIA AI”发文称“试图限制研究让我们感到困惑”，并配上黄仁勋今年3月接受《Lex Fridman》访谈的视频切片。黄仁勋表示，希望AI传播到每个行业、每个国家，惠及每位研究人员与学生；若所有技术都闭源，开展研究与在此基础上创新都会非常困难，对许多行业而言开源是参与AI革命的必要条件。马斯克在帖下留言“说得有道理”。据 IT之家援引报道，当地时间周五 Anthropic 宣布扩大针对AI研究的安全限制，相关措施自下一代 Claude Opus 模型起生效；Axios 称其联合创始人的一则帖子进一步激怒AI圈，批评者认为行业主导者正在把梯子抽走。",
+      "ai_analysis": "表面是研究伦理，实质是护城河之争：限制外部用顶级模型做研究，既降低被复刻、蒸馏的风险，也把最强研究能力留给自家与付费企业客户。黄仁勋代表“开源做大总需求、卖算力”的逻辑，Anthropic 代表“稀缺性维持定价、卖模型”的逻辑。这是中长期阵营划分，会在模型许可、研究数据集与监管豁免上反复拉扯；对个人用户，顶尖模型的免费与研究用途空间会继续收窄。",
+      "why_it_matters": "模型许可与研究用途正被划成新的护城河",
+      "importance": 3,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/044/836.htm",
+      "published_at": "2026-12-20T14:45:04+00:00"
     },
     {
       "id": "item-04",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "美国监管",
-      "title": "WSJ：美国国家AI监管意愿抬头",
-      "summary": "WSJ称本周预览了民主党控制国会下的国家AI监管图景，美国AI立法意愿正在抬头。",
-      "detail": "WSJ Tech 12月19日刊文称，美国终于出现国家层面AI监管的意愿，本周的立法动向预览了民主党控制国会后可能出现的监管框架。文章未在摘要中列出具体法案条款或时间表。此前AI监管多由州级立法和行业自律推进，联邦层面的统一规则仍缺位。",
-      "ai_analysis": "美国从州级AI立法转向国家层面意愿，意味着合规成本会集中化；对A股AI应用影响是监管映射，不直接管到国内，但会强化“安全/可审计”卖点。短期是政策噪音，中期是行业门槛。",
-      "why_it_matters": "美国AI监管从州级走向国家层面。",
+      "tag": "美国政治",
+      "title": "Slotkin警告“AI版9/11”，推单一委员会立法",
+      "summary": "前CIA分析师、民主党参议员 Slotkin 警告未来12至18个月或出现“网络或AI版9/11”，并推动集中AI立法权。",
+      "detail": "Axios 专访密歇根州民主党参议员 Elissa Slotkin。她曾任CIA分析师，随着民主党14天后掌控国会，将站在华盛顿AI辩论的中心。她警告美国在未来12至18个月可能遭遇“网络或AI版9/11”。参议院民主党人已支持她的提案：由单一国会委员会掌握制定AI立法的广泛权力，以加快立法进程。Axios 指，这一安排可能显著提速美国的AI规则起草。",
+      "ai_analysis": "值得注意的不是“9/11”这个措辞，而是立法机制：把AI立法权集中在一个委员会，等于给AI议题装上快车道，同时削弱分散委员会的拖延能力。民主党接掌国会后，2027年AI监管从“听证”进入“起草”的概率上升，最先被推上台面的通常是模型安全评估、未成年人保护与研究者访问权。对依赖海外模型额度与API的国内团队，这是合规成本前置信号。",
+      "why_it_matters": "美国AI监管将从舆论转向机制化立法",
       "importance": 2,
-      "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
-      "published_at": "2026-12-19T15:00:00+00:00"
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+      "published_at": "2026-12-20T16:02:21+00:00"
     },
     {
       "id": "item-05",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "AI安全",
-      "title": "OpenAI Skydive以“你”身份操作电脑，安全团队警惕",
-      "summary": "OpenAI的Skydive能接管电脑，并以用户本人身份操作网银、购物与读报，安全团队视为新噩梦。",
-      "detail": "Axios 12月19日报道，OpenAI的Skydive让早期用户惊叹其能毫不费力接管电脑和工作，但也给安全团队带来全新AI噩梦。与以“AI员工”身份申请访问不同，Skydive以“你”的身份出现。Axios测试中，它导航在线银行门户、在亚马逊购买商品、访问《纽约时报》文章等。摘要未展开完整测试范围。",
-      "ai_analysis": "Agent以“你”的身份操作网银和购物，说明风险从内容安全转向代理权限与身份盗用；这会迫使平台加二次验证和审计日志。对AI工具用户，别把高权限Agent当玩具；对AI应用公司，安全能力可能从成本项变卖点。",
-      "why_it_matters": "Agent身份冒用风险进入实操阶段。",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "算力能耗",
+      "title": "研究者去掉矩阵乘，LLM能耗降96%达2.5瓦",
+      "summary": "研究团队将矩阵乘法替换为更基础算术，能耗降96%，2.5瓦即可每秒产出100词。",
+      "detail": "Tom's Hardware 报道，研究团队提出一种高能效大模型推理路线：把矩阵乘法从大模型处理中移除，改用更基础的算术运算，以降低功耗与内存需求。按报道数据，该方案可把能耗压缩 96%，仅用 2.5 瓦即可每秒产出 100 词，并称该路线不依赖AI GPU加速器。这属于早期研究，离可规模化商用仍有明显距离。",
+      "ai_analysis": "不宜把它当成算力需求证伪：这类工作压缩的是特定推理负载的能效曲线，短期难撼动训练与高端推理的GPU地位。但它指出一个真实变量：若推理能效持续成倍改善，单靠推理放量消化GPU的逻辑就要打折。对半导体主题基金，这是应放进中期风险清单的技术变量，而不是本季度的交易理由。",
+      "why_it_matters": "推理能效是算力需求逻辑的长期变量",
       "importance": 2,
-      "source_name": "Axios",
-      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
-      "published_at": "2026-12-19T15:07:24+00:00"
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "published_at": "2026-12-20T15:10:00+00:00"
     },
     {
       "id": "item-06",
       "category": "china_macro_fund",
       "category_label": "中国与基金",
-      "tag": "基金风向",
-      "title": "32万亿元资管巨头看多A股，低估值有望重定价",
-      "summary": "一家管理规模约32万亿元的资管巨头看多A股，认为低估值板块有望重新定价；具体机构未披露。",
-      "detail": "据新浪网12月20日转载的标题，一家管理规模约32万亿元的资管巨头公开看多A股，核心论点是低估板块有望重新定价。素材未给出机构名称、报告全文、具体配置比例和时间窗口。该信息目前只能作为资金面情绪信号，需观察后续是否有可验证的持仓或研究披露。",
-      "ai_analysis": "32万亿资管看多A股低估值，是长线资金叙事，但单条标题缺少机构名和配置数据；对科技/AI/半导体基金，低估值重定价更利好大盘价值与顺周期，成长风格未必同步。可作情绪参考，不可当买入信号。",
-      "why_it_matters": "长线资金看多A股低估值，但需验证。",
+      "tag": "国内产业",
+      "title": "北京人形中试线实现“机器人造机器人”",
+      "summary": "北京人形中试验证平台完成7项核心工艺自主作业，年产能5000台套，平均1小时组装一台整机。",
+      "detail": "据新华社报道，12月19日在2026北京人形全球生态伙伴大会上，北京人形机器人创新中心 CTO 唐剑介绍，该中心中试验证平台已实现“机器人造机器人”，在国内率先落地产线，完成头部轴承压装、芯片安装、航插头装配等7项核心工艺的自主精密作业。与传统工业机器人依赖固定工装的单一工序不同，该方案具备跨任务泛化与自进化能力。平台今年1月29日在北京亦庄启动，占地9700平方米，配500台套试制生产与测试设备，年产能5000台套，平均1小时完成一台整机组装。",
+      "ai_analysis": "分量在节拍而非炫技：中试线跑通7项精密工艺、1小时一台整机，意味着量产一致性开始从手工调试走向工程化，本体成本曲线下行有了现实依据。但不要高估短期利润：人形机器人仍缺能持续赚钱的场景。更现实的受益方是精密装配、轴承与丝杠、连接器与检测设备的国产链。对主题基金，这属于产业进度确认，而非业绩确认。",
+      "why_it_matters": "人形机器人量产一致性开始被工程化解决",
       "importance": 2,
-      "source_name": "全国局势与宏观政策",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xWGxDWEZ0ZF91Rnl2M3BKWW9kYlBySjBGU0tBTmM0N1VDdkdlS1RQWWQ1eVpUNEJQSC1US1RpN2ZwdlZvbUdSMHQzUlVZM0ZNVGpBbnpJTzc4WWtqcV9XVnhVUWZLZ0JXSm5CZWNuQ3pZUQ?oc=5",
-      "published_at": "2026-12-20T08:55:00+00:00"
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/044/835.htm",
+      "published_at": "2026-12-20T14:24:29+00:00"
     },
     {
       "id": "item-07",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "国内AI",
-      "title": "优必选发布Thinker-RSI，抓放成功率6%→44%",
-      "summary": "优必选推出Thinker-RSI人形机器人自进化框架，抓放成功率从6%提升至44%。",
-      "detail": "IT之家12月20日报道，优必选推出Thinker-RSI框架，将递归自我改进引入人形机器人全身控制。机器人行动前预测世界变化，执行中根据实测结果纠错；智能体Astra可借多模态记忆调取过去成功操作的关键画面与检查方法。架构分S2智能体层、S1技能层（VLA、世界模型、Text2Motion等）和S0控制器。核心是双环递归：Harness RSI完善校验标准与恢复策略，Policy RSI用校验过的子任务片段训练S1。官方称抓放成功率从6%升至44%。",
-      "ai_analysis": "抓放成功率从6%到44%仍是低水平，但RSI双环让机器人从“演示”走向“可复用经验”，这是具身智能的工程拐点信号。对A股机器人产业链是中期催化，短期要防概念炒作和真实量产差距。",
-      "why_it_matters": "具身智能从演示走向经验复用。",
-      "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/044/790.htm",
-      "published_at": "2026-12-20T10:02:48+00:00"
-    },
-    {
-      "id": "item-08",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "大厂安全",
-      "title": "微软提前至2027年底迁移混合密码",
-      "summary": "微软把关键产品与服务迁移至混合密码的目标从2029年提前到2027年底，以应对AI加速的密码分析。",
-      "detail": "IT之家12月20日报道，微软安全博客12月18日称，将面向全球关键产品和服务迁移至混合密码体系的目标从2029年提前至2027年底，以应对AI加速的密码分析风险。混合密码指经典算法与后量子密码（PQC）同时并用。Azure首席技术官Mark Russinovich称，前沿AI实验室发现AI能针对密码数学找到新攻击方式，经典算法关键弱点风险上升；行动还包括加入后量子密码联盟PQCA。",
-      "ai_analysis": "微软把后量子混合密码迁移提前两年，触发点是AI对密码数学的攻击加速，不是量子计算已落地。对安全行业是明确增量：PQC迁移咨询、密钥管理、合规审计；对普通用户短期无感，但企业IT预算会提前。",
-      "why_it_matters": "PQC迁移提前，AI安全风险显性化。",
-      "importance": 1,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/044/787.htm",
-      "published_at": "2026-12-20T09:52:14+00:00"
-    },
-    {
-      "id": "item-09",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "开源模型",
-      "title": "DeepSeek v4.1 Flash标称812 token/s引热议",
-      "summary": "HN热帖讨论DeepSeek v4.1 Flash推理端点，标称812 token/秒、最便宜/最快且无审查，引发406分热度。",
-      "detail": "Hacker News热帖标题为“Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s”，获得406分、171条评论，指向compute.cheap上的模型端点。素材称其标榜最便宜/最快、无审查，并给出812 token/秒的生成速度。未披露具体价格、托管方、硬件与合规条款。帖子热度反映开发者对低价高速推理的强烈兴趣。",
-      "ai_analysis": "低价高速推理是开源模型竞争焦点，DeepSeek端点标称812 token/s会吸引开发者，但“无审查”与第三方托管合规需核实。对国内AI应用是成本利好，对模型厂商是价格压力；别把HN热度当生产可用性。",
-      "why_it_matters": "低价高速推理继续压模型价格。",
-      "importance": 1,
-      "source_name": "Hacker News",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "published_at": "2026-12-20T02:44:21+00:00"
-    },
-    {
-      "id": "item-10",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "华尔街",
-      "title": "美股周线收涨，美光下跌、消费者信心改善",
-      "summary": "美股本周收官上涨，美光股价下跌，消费者信心改善；素材未给指数具体涨幅。",
-      "detail": "WSJ Markets 12月19日称，美股本周收官上涨；同时美光（Micron）股价下跌，消费者信心有所改善。素材未给出三大指数具体涨跌幅、美光跌幅及消费者信心指数读数。该报道是WSJ Markets的周末收盘快讯，重点在指数周线表现与个股分化，而非政策或产业事件。",
-      "ai_analysis": "美股周线收涨但美光下跌，显示AI/半导体内部在分化：指数情绪不差，存储龙头承压。对A股半导体映射，美光下跌可能压制存储链情绪，但需看后续财报与DRAM价格，不是趋势定论。",
-      "why_it_matters": "美股半导体内部出现分化。",
-      "importance": 1,
-      "source_name": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
-      "published_at": "2026-12-18T21:31:00+00:00"
-    },
-    {
-      "id": "item-11",
       "category": "world",
       "category_label": "世界大事",
       "tag": "国际局势",
-      "title": "以色列反政府示威转暴力，数十人受伤",
-      "summary": "以色列特拉维夫反政府示威演变为暴力，数十人受伤；这是Eisenkot上任以来最大规模抗议。",
-      "detail": "BBC 12月20日报道，以色列总理Eisenkot称政府“不会投降”，特拉维夫数千人上街，抗议由前总理内塔尼亚胡呼吁；示威演变为暴力，数十人受伤。NPR同日称，这是Eisenkot本月上任以来最大规模抗议，示威者封锁主要公路并点燃篝火，当局警告针对阿拉伯公民的暴力。",
-      "ai_analysis": "以色列抗议暴力是内政与安全风险，Eisenkot政府刚上任就遇大规模示威，政策稳定性下降。对全球市场影响有限，但会抬高中东地缘溢价；对A股军工/能源仅是情绪映射。",
-      "why_it_matters": "以色列政局稳定性下降。",
-      "importance": 1,
+      "title": "塞尔维亚爆炸16死，美情报指向俄罗斯",
+      "summary": "贝尔格莱德选举前发生致命爆炸，美国情报指向莫斯科，塞方不愿指责传统盟友。",
+      "detail": "英国《金融时报》报道，美国情报指向俄罗斯与塞尔维亚发生的一起致命爆炸有关联。该爆炸造成 16 人死亡，发生在塞尔维亚总统选举之前。报道称，贝尔格莱德在是否归因于其传统盟友莫斯科一事上态度迟疑。这一迟疑本身正在被外界解读为塞尔维亚在俄欧之间的取舍难题。",
+      "ai_analysis": "真实价值不在爆炸本身，而在“谁被允许归因”：俄乌与巴尔干同时进入和平方案谈判期，情报归因就是谈判筹码。若美方持续释放归因信号，塞尔维亚两头下注的空间收窄，欧洲东翼的安全安排会随美俄交易被重新划界。这类事件不发散，却随时可能以能源与运价溢价的形式回到价格里。",
+      "why_it_matters": "情报归因正成为谈判筹码",
+      "importance": 2,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+      "published_at": "2026-12-20T12:38:04+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "中东",
+      "title": "真主党支持者贝鲁特大规模抗议",
+      "summary": "真主党支持者周日涌入贝鲁特，举行数周来最大规模反政府示威，与黎巴嫩国家对抗达近二十年最严重。",
+      "detail": "BBC 与 NPR 报道，黎巴嫩真主党支持者周日大规模进入贝鲁特，举行数周来最大规模的反政府示威。BBC 称，这次抗议发生在该武装组织与黎巴嫩国家之间近二十年来最严重的对抗之际；NPR 指，随着双方权力斗争加剧，周日集会是真主党支持者数周来规模最大的一次。",
+      "ai_analysis": "黎巴嫩是“武装组织强于国家”的典型：一旦政府试图约束其武装或政治角色，街头动员就成为谈判工具。风险在于与以黎边境及美伊谈判的联动，油价与全球运价的通胀溢价可能随时回来。这是应写入组合的尾部风险参数，不是当期主线。",
+      "why_it_matters": "武装组织与国家博弈升级，推高中东风险参数",
+      "importance": 2,
       "source_name": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T09:24:29+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T15:59:49+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "AI宏观",
+      "title": "欧洲被警告：AI 将侵蚀劳动所得税基",
+      "summary": "专家称欧洲政府必须“紧急”规划，若更多岗位被自动化，如何替代来自劳动的所得税收入。",
+      "detail": "英国《金融时报》报道，专家警告欧洲各国政府必须“紧急”提前规划：如果更多岗位被自动化，来自劳动的所得税收入将受到冲击，需要设计替代性的收入来源。AI 革命对税基的威胁由此正式进入财政议程。",
+      "ai_analysis": "这是被低估的第二阶效应：AI 的宏观影响先打到财政，而非就业数字。欧洲若被迫转向资本税、数据税或算力税，会直接改变本地云与AI厂商的成本结构，也给国内“AI+税制”讨论提供样本。短期没有价格影响，但这是2027年政策风险清单上应新增的一项。",
+      "why_it_matters": "AI的财政冲击早于就业冲击到来",
+      "importance": 1,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+      "published_at": "2026-12-20T05:00:02+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI搜索",
+      "title": "EFF开源扩展屏蔽谷歌与必应AI概览",
+      "summary": "EFF 推出开源扩展 Just the Links，可在主流浏览器清除搜索页AI概览，且不影响结果质量。",
+      "detail": "Tom's Hardware 报道，电子前哨基金会（EFF）推出开源浏览器扩展“Just the Links”，可在所有主流浏览器中清除 Google Search 与 Bing 搜索页面的AI概览，同时不破坏有用的搜索功能、也不影响结果质量。EFF 希望此举推动谷歌把原生的AI概览退出选项开放给所有用户，而该退出选项源于 FTC 和解协议，目前仅学校可访问。",
+      "ai_analysis": "这是对“AI概览压缩点击率”的正面反制：在内容方收入被侵蚀前，用户与内容平台会先用工具退出。真正看点是退出权能否从学校扩展到公众，以及广告点击率受多大长期影响。对国内AI应用层是提醒：嵌入别人的入口，不如掌握用户自己的入口。",
+      "why_it_matters": "搜索AI概览的退出权之争已从政策走向工具",
+      "importance": 1,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+      "published_at": "2026-12-20T15:45:00+00:00"
+    },
+    {
+      "id": "item-11",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "中国外交",
+      "title": "王毅泉州会见中亚三国外长",
+      "summary": "王毅在福建泉州分别会见吉尔吉斯斯坦、乌兹别克斯坦、哈萨克斯坦外长，来华出席中国—中亚外长第七次会晤。",
+      "detail": "中新社报道，12月20日，中共中央政治局委员、外交部长王毅在福建泉州分别会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫、乌兹别克斯坦外长赛义多夫与哈萨克斯坦外长特列乌别尔季。三场会见同日在泉州举行。",
+      "ai_analysis": "中亚是大国博弈里少见的可预期收益区：管道、铁路、矿产与结算通道都不依赖海运，受马六甲与出口管制波动影响较小。高频会见的信号是机制化推进，而非突发热点。对A股而言，产业映射更可能落在陆路通道相关的物流、能源与工程设备，而非短线主题。",
+      "why_it_matters": "陆路通道是对冲海运风险的长期选项",
+      "importance": 1,
+      "source_name": "中新网时政滚动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "published_at": "2026-12-20T14:59:15+00:00"
     }
   ],
   "github_hot": [
     {
-      "repo": "NVIDIA/physicsnemo",
-      "pitch": "NVIDIA开源物理AI框架，覆盖研究、训练与部署",
-      "ai_take": "适合科学计算/机器人/仿真团队跟进；大厂开源意在绑定生态，非消费级工具。",
+      "repo": "sickn33/agentic-awesome-skills",
+      "pitch": "为 Claude Code、Codex、Cursor、Gemini CLI 提供 3800+ 可复用 Agent 技能",
+      "ai_take": "火在技能包需求真实，但技能质量参差，先看目录再装，别把权限全交出去。",
       "language": "Python",
-      "stars_today": "+304",
+      "stars_today": "+613",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "pitch": "完全本地运行的开源 ElevenLabs 替代：语音克隆、配音、转录，覆盖 646 种语言",
+      "ai_take": "卖点是本地化与隐私，适合音视频创作者自测；多语言质量仍需自己验证。",
+      "language": "Python",
+      "stars_today": "+656",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "pitch": "NVIDIA 的 Physics-AI 框架，覆盖物理AI模型的研究、训练到部署",
+      "ai_take": "工业与科学计算开发者值得看，与消费级AI热度无关，属长期布局。",
+      "language": "Python",
+      "stars_today": "+326",
       "url": "https://github.com/NVIDIA/physicsnemo"
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "pitch": "用代码生成电影级发布短片与动态设计，由编码Agent导演",
-      "ai_take": "火在“Agent导演视频”新叙事，实用性与成品质量需验证；设计/营销可观望。",
-      "language": "TypeScript",
-      "stars_today": "+1,319",
-      "url": "https://github.com/Leonxlnx/cinetic"
-    },
-    {
-      "repo": "mattpocock/skills",
-      "pitch": "从.agents目录整理真实工程师可用的编码Agent技能",
-      "ai_take": "Agent技能库进入“工程化”阶段，值得开发者抄作业；注意碎片化与安全审查。",
-      "language": "Shell",
-      "stars_today": "+1,170",
-      "url": "https://github.com/mattpocock/skills"
     }
   ],
   "bigtech_watch": [
     {
-      "company": "Google",
+      "company": "OpenAI",
       "kind": "模型/产品",
-      "title": "Gemini Helium发布，编码成本最多降30%",
-      "detail": "Google推出更快、更便宜的Gemini Helium，主打高并发工作流与子代理；多家报道称可将编码成本降低最多30%。",
-      "ai_take": "AI价格战转向单位成本，调用成本下降，但模型溢价被压缩，利好应用层、压制纯模型估值。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITDFQeDMzY3JwM2hOa2Iwa0RSRkdWbXdiaHFlYnFjMjZnVE9FZkxYLTVjaDladFVUbkVPN29wenVpZTI0OVkyR09ESHdBZS1qMXNwNHJlT1NlbUg4OVA5SGswMmlhZkMtTGhfSWYzbkFwUQ?oc=5"
+      "title": "OpenAI 称再解出一道千禧年难题",
+      "detail": "The Verge 报道，OpenAI 宣称解决数学界数十年未解的千禧年奖问题之一；若获验证，将是其AI数学成果序列的新一例，报道称数学家正努力跟上进展。",
+      "ai_take": "能力信号而非商业信号，关键看是否给出可复核证明。",
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
     {
       "company": "NVIDIA",
-      "kind": "财报/监管",
-      "title": "英伟达将黄仁勋薪酬降至1美元",
-      "detail": "据Mashable报道，英伟达将CEO黄仁勋的薪酬削减至1美元；素材未说明是基本工资还是总薪酬。",
-      "ai_take": "象征性薪酬绑定长期激励，短期不是基本面信号；CEO政治与治理风险仍是半导体情绪变量。",
+      "kind": "监管",
+      "title": "众院共和党考虑传唤黄仁勋",
+      "detail": "ABC News 报道，众议院共和党人正考虑向英伟达 CEO 黄仁勋发出传票；另有报道称黄仁勋将赴国会作证，涉及三大疑问待解。",
+      "ai_take": "芯片合规政治化，短期是噪音，长期会成为管制条款的素材。",
       "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STk5LV0V0RW4tZ0FDRDZ2dDRkRjVfbV9hbGpfNGF4RzdwZzRxZEFWeEo5aC1wVFpPbUlMSzh3S1o1VTlFY0tLZ3dHN0VIdzdTdXkyQVk3S0I5TjdLZ1U2SFN3Vjh1bHF0MUJpeGxDZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3pZd2VEY016a3NySzVPaWgzeTc4SWJNTXJLLV93SFlZT0I0a0g2dEQ2SkpKUmhqQ1NpUkplNXN2YVFOYVNUZk9QTVhRWjI2TWVTVXFYeVhEdlZOdnBsbWxqZHJSYldVOVZCMG1SdmlmRnhBQnpaOFowRHU5R1drNzJxUWlsT1lXV2c2dG9CZWEwcTJfRWE1Nm8tS29GRjRHMWc4enpQY1NUQdIBrwFBVV95cUxQdWxUWkMzS3RpQ0UzTXRZdEtONHprbng0TnBTRVJLY3pTN09lSWxBc2JYYVQ1Y19xYzhFbndEdDZCM1hkU3Q4bDRQR0NRLTZEMU1IcTE2Rzd2dWwzT3owTDdyQ3ZnbmpFUzRfUDFSZ05IWjRhV1lWTjloV1RoV2JkU2dzakxhT19UVUtJRWtteTBnMlVyYURvMnJEbXJ6UVYxc3dyM05sV1VCd0s2cHhF?oc=5"
     },
     {
       "company": "OpenAI",
       "kind": "模型/产品",
-      "title": "OpenAI逆转夏季安全重组",
-      "detail": "WSJ称，OpenAI撤销夏季安全团队重组，起因是前安全负责人与部分研究员在模型保护和第三方评估上发生冲突。",
-      "ai_take": "安全治理反复说明能力竞赛仍压过流程；对外部评估与合作方，合规不确定性上升。",
-      "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology"
+      "title": "OpenAI 公布Agent科研的人类监督度量",
+      "detail": "OpenAI 发文，测量人类对 Agent 介入的AI研究的监督，追踪 Codex 设计实验时所作的决定，以及研究者识别这些决定的比例。",
+      "ai_take": "把自动化科研的可审计性摆上台面，用Agent做研发前值得先看。",
+      "source_name": "OpenAI News",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "company": "Meta",
-      "kind": "模型/产品",
-      "title": "Meta Muse向FB/IG共享聊天兴趣",
-      "detail": "Meta为Muse智能体推出“兴趣”连接器，可把用户兴趣和购物偏好摘要分享给Facebook和Instagram用于精准广告；新注册用户默认开启，关闭后历史信息仍可用。",
-      "ai_take": "AI助手变广告数据入口，默认开启是监管敏感点；关闭不等于数据删除，用户议价权有限。",
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/044/796.htm"
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Gemini Helium 已在云计费数据现身，定价未公布",
+      "detail": "RuntimeWire 报道，Gemini Helium 在公开定价之前已出现在 Google Cloud 计费数据中，其公开定价尚未宣布。",
+      "ai_take": "低价模型的真实成本结构仍待揭晓，值得对照自家API账单。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVJqV3lnZ3BXTXZoT21QTXEzdWR3MjhidUhBdUpDeXVTSzVTT3RmME1pZ0F1Y0ZNcHdIaEdVVG01dGt4Y3FTZ2NmY2tVZEtTZ2lVbm9oLXFDMEE3Skk5bm4xUkNfTk5MWUJQbXRJdEpfOF83WTdGMjlqeDFkaVZhZHgwQUx0Uk1WVDFnR3RoZUtkZDZxSHc2THd2OFI0OWh4UDZjV0dZd3BRNEE?oc=5"
     }
   ],
   "deep_note": {
-    "title": "GPT-6.3 Astra能读碎纸与密码：物理隐私的边界在消失",
-    "takeaway": "WSJ测试显示其视觉能力可读取碎纸文件、解码手机密码，但尚未到人人可成间谍的程度。别把“物理销毁”当数据安全终点，企业需重估多模态视觉的权限与留存；当前是趋势预警，不是即刻恐慌。",
-    "source_name": "WSJ Tech",
-    "url": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology"
+    "title": "AI 编程助手正在制造两套事实：用过的与只看过的",
+    "takeaway": "Maciej Cegłowski 观察到，用 AI 写代码、处理数据的人几乎一致认为AI是变革性技术，而只在文字层面接触过的人（尤其人文社科）更倾向判定其为炒作包装。这意味着监管者与投资人若只依赖其中一类经验，会系统性高估回报或低估风险；当前定价与政策讨论中的分歧，根源在此。",
+    "source_name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
   }
 }

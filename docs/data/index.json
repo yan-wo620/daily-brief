@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-20 18:22",
-  "count": 28,
+  "updated_at_bj": "2026-12-21 00:17",
+  "count": 29,
   "editions": [
+    {
+      "edition_id": "2026-12-21-morning",
+      "date": "2026-12-21",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "谷歌掀AI降价战，OpenAI被贷款方加码，闭源与研究之争激化",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-21 00:16",
+      "file": "data/2026-12-21-morning.json"
+    },
     {
       "edition_id": "2026-12-20-evening",
       "date": "2026-12-20",
