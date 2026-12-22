@@ -1,0 +1,621 @@
+{
+  "edition_id": "2026-12-23-morning",
+  "date": "2026-12-23",
+  "slot": "morning",
+  "slot_label": "晨报",
+  "display_time": "06:00",
+  "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-23 02:08",
+  "generated_at_utc": "2026-12-22T18:09:25.319636+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 15958,
+      "completion_tokens": 15392,
+      "total_tokens": 31350,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10808,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 15702
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 241
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 17,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    }
+  ],
+  "headline": "中方警告反制芯片管制、纳指回落；国产算力与平价模型战同步加码",
+  "tldr": [
+    "中国商务部警告反制美芯片管制，欧盟同批，纳指跌超1.5%，英伟达遭降级。",
+    "国产算力进入交付期：月之暗面新模型称适配国产芯片，无锡昇腾950DT集群已适配主流模型。",
+    "Anthropic同价升级Opus/Sonnet 5.6并加码节日额度，但默认数据保留引发争议。"
+  ],
+  "ai_overview": "串起来看，主线是管制落地后的双向脱钩定价：美方限制倒逼中国算力国产化，同时逼英伟达用“追踪芯片流向、制度化继任”来换市场准入；大模型侧从砍价转为同价更强，说明头部厂商握住了成本下降的分配权。市场容易忽略另一侧：AI基建的付款方风险正在显性化——Oracle称资金充足，但回款取决于OpenAI能否付钱，而融资环境被普遍视为“不确定之年”。管制是政治变量，回款是财务变量，后者更容易撼动叙事。",
+  "fund_radar": {
+    "stance": "中性观望",
+    "summary": "外部面：管制法案带来情绪压制，纳指跌超1.5%、英伟达遭下调，A股算力链开盘或有映射压力；内部面：昇腾950DT集群上线与模型侧适配国产芯片，是政策与订单方向少有的正向信号。模型层“同价更强”短期利好应用成本，但二线模型厂盈利被挤压。",
+    "watch_points": [
+      "商务部反制表态的具体清单，以及欧盟、荷兰、日韩的后续协调",
+      "国产算力集群订单与模型适配验证进度；内存短缺信号（LPDIMM等）是否传导为涨价"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "半导体管制",
+      "title": "中方警告反制美芯片管制，纳指跌超1.5%",
+      "summary": "管制法案通过后，中国商务部警告将反制，欧盟也批评，英伟达遭下调、科技股领跌。",
+      "detail": "美国国会通过《出口管制现代化法案》（Export Controls Modernization Act of 2026）后，中国商务部警告若美方继续推进将采取反制措施，欧盟亦批评美方限制AI芯片出口。NPR引述分析称，更严管制可能令中国AI开发者的新模型发布延迟。市场端，WSJ报道受英伟达遭下调与芯片限制影响，纳指跌超1.5%；FT此前已报道芯片股因美国出口管制下滑，并指立法可能重新点燃中美贸易摩擦。（关联：C092、C014、C032）",
+      "ai_analysis": "管制正从“立法”进入“市场定价”阶段：英伟达遭下调、纳指跌1.5%说明资金在重估中国收入的可见度，而中方与欧盟同时发声，意味着反制与盟友协调两个变量会同时上升。对A股是双向的：外部受限强化国产替代逻辑，外部情绪压估值。这是中期趋势确认，不是一次性新闻。",
+      "why_it_matters": "管制进入定价阶段，国产替代与情绪压制同时上升。",
+      "importance": 3,
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "published_at": "2026-12-22T13:19:50+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "出口管制",
+      "title": "FT：管制法案会先震到荷兰、日本、韩国盟友",
+      "summary": "FT指这套立法可能让美国盟友不安，荷兰日韩的设备与供应链安排被迫选边。",
+      "detail": "FT分析文章指出，这套强力的管制立法可能让美国盟友感到不安，重点涉及荷兰、日本与韩国——三国在全球设备、材料、存储与代工体系中占据关键位置，行政性限制将迫使其在两套体系间做成本选择。WSJ以“你需要知道什么”形式梳理该法案对华芯片出口与走私防范要点；同批报道还涉及飞利浦与司法部就医疗设备风险和解、美国最大电网警告停电风险等合规与基础设施议题。（关联：C021、C022）",
+      "ai_analysis": "真正更深远的影响在盟友：荷兰设备、日本材料、韩国存储与代工一旦被夹在美中之间，全球资本开支节奏会被行政切割，成本曲线整体上移。对A股而言，机会并非来自某一家公司，而是全球设备与材料本地化带来的长期溢价。",
+      "why_it_matters": "盟友被迫选边，全球设备材料成本曲线整体上移。",
+      "importance": 1,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+      "published_at": "2026-12-22T08:14:55+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国产算力",
+      "title": "国产算力双落地：昇腾集群上线、新模型称适配国产芯",
+      "summary": "无锡昇腾950DT集群上线并完成DeepSeek、Kimi适配；月之暗面称新模型可适配国产芯片。",
+      "detail": "12月21日，无锡梁溪科技城公共算力服务平台上线搭载华为昇腾950DT的智能算力集群，为无锡首个该类集群，部署Atlas 650E服务器、单机8颗芯片；官方称配自研高速内存与高带宽互联，可承接大模型微调、长上下文智能体与多模态任务，并已完成DeepSeek、Kimi等主流模型适配验证，企业入驻后可直接调用。同期有报道称，AI公司月之暗面推出新模型，并称可适配国产芯片。（关联：C084）",
+      "ai_analysis": "国产算力的关键瓶颈不在芯片，在适配与运维成本。“新模型可适配国产芯片”与“集群已完成主流模型适配验证”同时出现，说明链条正从交付芯片走到模型可用。对算力基金是订单与验证节奏的正向信号；风险在软件栈成熟度、集群规模与实际利用率，别把适配验证当成产能落地。",
+      "why_it_matters": "国产替代从芯片交付走向模型可用，但利用率待验。",
+      "importance": 3,
+      "source_name": "A股科技AI半导体主线",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRGxsSkEzNUl6MmdORGZ6cVc4MWlKVkZVbUxaMVUzTExhZHdQNm1sWDdUd3NGenM3blFQck1FSE5BY09QbUNTRjJSYXU4blpyZ3RpZlNOS29tZS01YVJlb2pyaGhqRGEtWnhiOW8zazNwdnByQXJfNWRJNnBrT21wYV9wTjdRU3V3X0lNUlFxMVhwUXB3TkI1azhLOWJQYktUbGl4SVJpYnVqWWIzUTNqWFpMY0lCTHVyY1A3anpKMXhpVkxQbDFfZGVaVzNVSTdKVDRIalc1NmhPZklnLWtyal93M2pHcmJhSW9EeFN4T3NGSlpmcFJaRUZBYk9uazRwME9ZQ18zYm5STnZGTTJXcjBMUGNGb3lWM0huQ3dXeDlJU0Vub3RjalBTTFBLMXNTUjY4cHVjcEtpbkd5ZUZWU3hrcFBwd19wbGs2VXVMRTNCbXZUSXBRa1dmVDVMSy1Od3c?oc=5",
+      "published_at": "2026-12-22T17:03:19+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "模型定价",
+      "title": "Opus 5.6、Sonnet 5.6 同价升级，价格战改为同价更强",
+      "summary": "Anthropic平价发布双模型并推3D Builds与新多智能体准则；谷歌Gemini Helium同价减输出token。",
+      "detail": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，性能升级但API价格保持平价（flat pricing），同时推出Claude 3D Builds与面向多智能体的新版Constitution（行为准则）。第三方已开始对比Opus 5.6与谷歌Gemini 4 Neon的基准与成本；另有报道称谷歌Gemini Helium在同一价格下减少了输出token。整体表现为“同价更强”而非直接降价。（关联：C039、C044、C054）",
+      "ai_analysis": "两家都在同价更强：价格战从砍价转为加量，说明推理成本下降的收益被厂商留下转为能力升级。对使用者是实惠窗口；对二线模型厂商是更紧的挤压——成本下降的红利被头部锁住，中小厂商既不敢涨价也难以加量。",
+      "why_it_matters": "价格战转为加量，成本红利被头部截留。",
+      "importance": 2,
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
+      "published_at": "2026-12-21T19:55:50+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "隐私合规",
+      "title": "Claude Opus 5.6 默认开启数据保留，开发者炸锅",
+      "summary": "Opus 5.6更新日志显示默认要求数据保留，HN讨论达219分、121条评论。",
+      "detail": "Claude更新日志显示，Opus 5.6版本默认要求数据保留（data retention by default），即用户使用该模型时需接受数据留存安排。该条目在Hacker News上高热度讨论（219分、121条评论），开发者关注隐私边界、企业合规与是否可选择退出；从可见素材中没有更细的保留期限或例外条款说明。",
+      "ai_analysis": "默认值就是实质边界：对企业用户意味着数据治理成本上升，对个人用户意味着隐私红线变化。HN的反应说明开发者对此很敏感。它不一定错，但把这个“API默认值”纳入企业选型与合规清单，比单纯比较模型跑分更重要。",
+      "why_it_matters": "API默认值即边界，企业选型需单列一条。",
+      "importance": 2,
+      "source_name": "Hacker News",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "published_at": "2026-12-22T17:21:32+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "AI生态",
+      "title": "谷歌承认：AI搜索让网站访问量大幅减少",
+      "summary": "谷歌Cloud博客承认“远更少的人”点击源站，该文发布后被删除。",
+      "detail": "The Verge报道，谷歌在一篇12月15日发布、后被删除的Google Cloud博客中承认，AI搜索功能正在减少导流至源站的流量。文中谷歌代表Vinod Muralidhar与Mike Hansen称，点击前往信息源的人“远更少”（far fewer people）；该文由Search Engine Roundtable发现。谷歌在删除前未给出替代说明。",
+      "ai_analysis": "内容产业的分水岭：AI搜索把“点击”变成“答案”，源头被摘掉却不再获流量。谷歌删稿说明它清楚此事的政治与商业敏感度。真正的二阶风险是：模型依赖的公开内容供给会自我萎缩——这是整个AI检索模式的成本项，而非谷歌一家的问题。",
+      "why_it_matters": "AI搜索切断导流，内容供给长期受损。",
+      "importance": 2,
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published_at": "2026-12-22T17:33:24+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "CEO发言",
+      "title": "黄仁勋首谈继任：规划已成文件，承诺管好芯片去向",
+      "summary": "复任后首次专访谈接班制度化与“临时首席运营团队”，并承诺改进芯片流向追踪、防走私。",
+      "detail": "黄仁勋接受《No Priors》播客专访（复任后首次）谈接班人计划：核心是让董事会在时机成熟时选出能领导英伟达10至20年的人，理想人选来自内部，也应考虑外部候选人；已把继任规划写成书面文件并与管理层、董事会分享，还成立“临时首席运营团队”以应对突发。他称自己“100%回归”，承诺改进芯片流向追踪、防止走私；福布斯称其个人财富因新芯片规则再缩水50亿美元。（关联：C043、C035、C038、C040、C036）",
+      "ai_analysis": "把“CEO意外怎么办”公开成文件，是英伟达从创始人依赖走向制度化的一步；防走私承诺则是用内控换市场准入的现实交易。对持有人是治理尾部风险下降；但真正的变量仍是管制范围，而不是继任安排。",
+      "why_it_matters": "治理制度化与内控换准入，变量仍在中国管制。",
+      "importance": 2,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/045/993.htm",
+      "published_at": "2026-12-22T15:40:56+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "AI监管",
+      "title": "特朗普AI工作组定调：用现有法律管AI，不靠新立法",
+      "summary": "工作组呼吁联邦机构动用已有法律应对AI诈骗、侵害儿童与基础设施攻击风险。",
+      "detail": "Axios报道，特朗普政府的AI工作组呼吁联邦机构动用已有法律应对AI风险，而不是等待新立法。报道列举的现实威胁包括：AI让骗取美国人钱财、侵害儿童以及攻击关键基础设施更容易；核心难题在于AI造成损害时如何在现有法律下追究个人与公司责任。此动向与华盛顿面临“应否通过新AI法律”的压力形成对照。",
+      "ai_analysis": "“能执法就不立法”意味着监管在解释层展开：对头部公司温和，对中小与应用层反而更不确定。短期对AI板块偏暖，但长期规则模糊；一旦出现恶性事件，执法层面可能突然收紧，风险从“有边界”变成“随时变”。",
+      "why_it_matters": "执法替代立法：头部受益，应用层风险上升。",
+      "importance": 1,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+      "published_at": "2026-12-22T17:12:23+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "袭击扩至伊拉克与科威特，波斯湾风险再升一级",
+      "summary": "伊拉克称无人机袭击杀死伊朗支持民兵指挥官，伊朗向科威特发射导弹。",
+      "detail": "WSJ报道，袭击已扩散到更广的波斯湾区域：伊拉克称一次无人机袭击杀死一名伊朗支持的民兵指挥官，伊朗方面则向科威特发射导弹。此前BBC数据分析显示，12月14日至20日霍尔木兹海峡与波斯湾北部有13艘船遇袭，多数为运油轮，密度再创新高。外溢意味着能源运输与保险成本的风险溢价继续抬升。",
+      "ai_analysis": "这是通胀侧风险，而非科技侧：若波斯湾风险持续扩散，油价与航运保费会重新进入宏观定价，进而影响美联储路径与风险偏好。对A股科技持有者，这是估值端的间接变量——盯油价与保费，不必追每一条袭击标题。",
+      "why_it_matters": "油价与保费进入宏观定价，间接压科技估值。",
+      "importance": 2,
+      "source_name": "WSJ World",
+      "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+      "published_at": "2026-12-22T14:11:00+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "顶级记者",
+      "title": "Gurman：Vision Pro没人买，苹果AI已追不上",
+      "summary": "Gurman称头显“在苹果没有位置”，下一条可穿戴曲线只能是眼镜，AI追赶“将不可能”。",
+      "detail": "TIKR引述彭博Mark Gurman的系列观点：Vision Pro头显“真的没什么人买”，并称头显“在苹果没有位置”，可穿戴业务的下一次爆发必须靠眼镜；他同时判断苹果在AI上要追上对手“将是不可能的”。上述判断指向同一件事：苹果在AI与下一代可穿戴两条线上都处于被动，压力最终落在其高端品牌溢价能否维持。（关联：C017、C018）",
+      "ai_analysis": "补上硬件体验能守住护城河，但AI这层苹果被拉回后方；Vision Pro被判定“没人买”，意味着剩余的可穿戴曲线只有智能眼镜，而眼镜正好是Meta的主场。产业映射上，端侧AI与眼镜供应链比头显更值得跟踪；苹果此处是追赶方而非定价方。",
+      "why_it_matters": "苹果在AI与眼镜两条线均被动，护城河被侵蚀。",
+      "importance": 1,
+      "source_name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzFGaXFOTEc4YXluS1R6WkFRNC1kSGFRN1JWbHJibmxpY1JLWXdNd2h6aGR1VVl0d1ZjMzl0NmRuREp2dS1jd0J5d2YtY2VPakpTcDVBclN1YThJZVNRUHR1X3lhZ1pTZUh0RnNGcHdUeUkxTDVoZGVmX3R2RzBUaU1uVjd5QkY0SFIzYUl3VnJuWHQxUTB1azVTZ1NEaE00c2dXWmdGbmM5WnliT3hYVF9xNkVESnR1NlR1NE5TYnhsVk0?oc=5",
+      "published_at": "2026-12-22T13:56:08+00:00"
+    },
+    {
+      "id": "item-11",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "存储芯片",
+      "title": "内存荒逼出LPDIMM：LPDDR5塞进可换插槽",
+      "summary": "Longsys推出LPDIMM，把LPDDR5/5x做成可替换SODIMM形态应对内存短缺。",
+      "detail": "Longsys推出名为LPDIMM的新形态内存模组，把LPDDR5/5x低功耗内存做成可替换的SODIMM插槽形态，试图在内存短缺背景下同时取得可更换的便利与低功耗内存的性能。同期Tom's Hardware评测显示，G.Skill Flare X5X DDR5-6000 C36 在Ryzen平台经EXPO ULL调优后性能靠前，侧面反映内存仍是当下PC与AI硬件的焦点。（关联：C059）",
+      "ai_analysis": "LPDIMM是短缺经济下的工程妥协：把LPDDR5X做成可换模组，说明内存缺货真实到需要改形态。这对内存与存储链是需求侧的直接证据，也提示端侧内存的价格弹性正在向上传导，不只是服务器HBM。",
+      "why_it_matters": "为避短缺而改形态，说明内存需求确实紧张。",
+      "importance": 1,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
+      "published_at": "2026-12-22T17:20:00+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "NVIDIA/NOCA",
+      "pitch": "英伟达官方计算机操作Agent与CLI，覆盖桌面、浏览器、终端任务。",
+      "ai_take": "英伟达亲自下场做computer-use基座，用Agent绑定GPU推理场景；刚开源，生态未验。",
+      "language": "Python",
+      "stars_today": "+2,494",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "repo": "google/GNM",
+      "pitch": "开源参数化人体模型与感知栈，从GNM头部模型起步。",
+      "ai_take": "谷歌把人体建模开源，指向XR与机器人数据采集，国内3D与数据团队可直接对标。",
+      "language": "Python",
+      "stars_today": "+2,300",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "pitch": "面向AI训练与推理的高性能分布式文件系统。",
+      "ai_take": "DeepSeek把训练侧存储基建开源，是国产算力栈少见的系统级贡献，值得拆解设计。",
+      "language": "C++",
+      "stars_today": "+568",
+      "url": "https://github.com/deepseek-ai/3FS"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "Anthropic",
+      "kind": "优惠/额度",
+      "title": "Claude节日用量翻倍，重置额度12月24日到期",
+      "detail": "Anthropic推出节日优惠：Claude使用额度翻倍至1月3日，并给出一次额度重置，但该重置需在12月24日前使用；外媒提示优惠附带条件。（关联：C048）",
+      "ai_take": "典型获客战术，会让重度开发者在假期形成使用习惯；别把临时配额当长期额度。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2xFa19GXzFIODIyQXRNTEJTZU56SHBMUldLRTJKZ1F2WEl4bzFfa2VjMFpDY0FIMGEzLVRlRmpjWFg1X19jRnRXaUpCaGQ5ZGhiMjlsenpuc1VqVGROWTdvSmQ3b2pmSEZsLUdUQmFQYVpTU0hXeFVlbEEwUWx4Zk5aVkVBV09FSWlNbU9lTVVTdDM3RExMV3IycHFQQ183LWpPSmRycFMtbUx4c0JTc05tOVZnQQ?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "谷歌集中清退跨区违规的AI Pro订阅",
+      "detail": "12月22日起大量用户收到自动取消与退款邮件；客服称实际使用地与付款资料地区不一致会触发风控，黑五99美元优惠订阅也在被清退之列，涉及美国、日本、土耳其等账号，个人与家庭组均有。",
+      "ai_take": "低价跨区订阅窗口在收窄，国内用户别把便宜年费当稳定成本。",
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/045/997.htm"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "模型/产品",
+      "title": "OpenAI推出Voyager，向企业与研究者开放前沿能力",
+      "detail": "OpenAI Voyager被描述为一个新计划，让公司和研究者获得下一代AI能力，以解决长期难题、达成此前无法实现的结果。",
+      "ai_take": "本质是前沿能力发放与客户锁定，真开放与否看名额和门槛。",
+      "source_name": "OpenAI News",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "company": "Microsoft",
+      "kind": "CEO发言",
+      "title": "评论：纳德拉说AI网络危机，但漏了微软自己的角色",
+      "detail": "Fortune评论指出，纳德拉警告AI正在引发网络安全危机有其道理，但评论认为他避谈了微软自身在这一局面中的角色。",
+      "ai_take": "安全叙事既是预警也是生意，关注它如何转化为企业采购预算。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXk2THZoSVRBSlJrdzA3VXplQzBTd1kwSWN0RDdMRHQzUXotcHZmU3NpaDB6R3VHLUJCMVQ3aUxMVE9JQlpSSmRHSmxvNUZjWUdRNnl3Nkh3YkdZb3RmTEVsN2hEWVRPRkhqbExQd1N1aVB1dHZrQWc5dVlzV3U3QU00ZHczYTk5dHdYM2FuT3Fhc3JNTzZ6Sg?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "Oracle说自己钱够了，但回款要看OpenAI",
+    "takeaway": "数据库巨头宣称数据中心建得起，但能否收回取决于最大AI客户能否持续付钱。AI基建的真实风险不是融资端（谁借到钱），而是应收款与客户集中度：当算力扩张的现金流单向绑在一两家模型公司上，任何需求或融资波动都会被杠杆放大。叠加业界所说的“AI融资不确定之年”，这一层比新闻标题中的资本开支数字更值得盯。",
+    "source_name": "WSJ Tech",
+    "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_Technology"
+  }
+}
