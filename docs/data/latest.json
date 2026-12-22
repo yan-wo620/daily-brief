@@ -1,34 +1,34 @@
 {
-  "edition_id": "2026-12-22-morning",
+  "edition_id": "2026-12-22-noon",
   "date": "2026-12-22",
-  "slot": "morning",
-  "slot_label": "晨报",
-  "display_time": "06:00",
-  "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
+  "slot": "noon",
+  "slot_label": "午报",
+  "display_time": "13:00",
+  "slot_role": "中国全国局势与上午政策原文定调 + A股科技/AI/半导体主线催化 + 亚欧突发国际大事",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-22 04:23",
-  "generated_at_utc": "2026-12-21T20:24:47.610945+00:00",
+  "generated_at_bj": "2026-12-22 10:50",
+  "generated_at_utc": "2026-12-22T02:51:35.726541+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 16371,
-      "completion_tokens": 15004,
-      "total_tokens": 31375,
+      "prompt_tokens": 15566,
+      "completion_tokens": 14575,
+      "total_tokens": 30141,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 11366
+        "reasoning_tokens": 10749
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 16115
+      "prompt_cache_miss_tokens": 15310
     }
   },
   "source_stats": {
     "total_sources": 37,
     "ok_sources": 37,
-    "total_items": 243
+    "total_items": 241
   },
   "source_status": [
     {
@@ -37,7 +37,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 10,
-      "kept": 5,
+      "kept": 10,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 6,
-      "kept": 6,
+      "kept": 0,
       "error": null
     },
     {
@@ -55,7 +55,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 18,
-      "kept": 17,
+      "kept": 16,
       "error": null
     },
     {
@@ -181,7 +181,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 6,
       "error": null
     },
     {
@@ -190,7 +190,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 6,
+      "kept": 8,
       "error": null
     },
     {
@@ -365,197 +365,182 @@
       "error": null
     }
   ],
-  "headline": "美国推进对华芯片限制立法，OpenAI把未发布模型用于芯片设计",
+  "headline": "美众院331-0通过对华AI芯片管制，国产模型加速适配国产芯",
   "tldr": [
-    "美参议院已无异议通过强化限制对华先进芯片法案，众议院正加紧审议，管制立法化",
-    "OpenAI推Voyager计划，未发布模型GPT-Ada定向开放给AMD、Epic，首批落芯片设计与游戏",
-    "黄仁勋为“个人失误”向员工道歉并承诺重建信任，英伟达董事会向国会解释其回归"
+    "美众院以331-0通过对华AI芯片管制法案并送交特朗普，两党在对华科技限制上形成罕见一致。",
+    "Kimi K3.2 Flash发布并在昇腾950DT、平头哥真武890上适配，国产模型—国产算力闭环再进一步。",
+    "Anthropic将Claude使用额度翻倍至1月3日并一次性重置，海外大模型假日价格战继续加码。"
   ],
-  "ai_overview": "本期主线是“准入权”：美国把对华芯片管制推向立法化，OpenAI、Anthropic把未发布的前沿模型定向卖给少数伙伴并收紧研究用途，英伟达合规问题已从法务升级到董事会与国会。竞争正从模型性能转向谁能决定谁可用、用在哪。市场容易忽略：AI资本开支的信用风险仍在（AI债券利差已亮红灯），客户被“能力许可”锁定后议价权流失。中国路径是开源+低成本，A股映射应看国产替代与智驾等应用落地，而非英伟达股价。",
+  "ai_overview": "美众院331-0通过对华AI芯片管制送交特朗普，显示对华科技限制已成两党共识，国会也在Nvidia丑闻后夺回出口管制主导权。与此同时，Kimi K3.2 Flash明确适配昇腾950DT与平头哥真武890，国产模型厂正把推理栈迁向国产算力，形成“管制升级—国产替代加速”的正反馈。市场容易忽略：法案要求盟友配合，设备与零部件外溢风险大于单一芯片；国产适配仍缺良率与软件栈验证，短期是情绪催化。大厂端Anthropic额度翻倍是假日抢用户，Google AI搜索侵蚀广告现金牛才是估值层面的真风险。",
   "fund_radar": {
     "stance": "中性观望",
-    "summary": "外部有压制：美众议院推进对华先进芯片限制立法、英伟达连跌5日、强势美元侵蚀企业利润；内部有催化：外资投行转向唱多中国AI股、国内首个智驾险落地覆盖8家车企。A股科技更可能走“国产替代+应用落地”而非跟随美股算力股，需看资金是否真流入。",
+    "summary": "美众院331-0通过芯片管制并送交特朗普，设备与盟友协同条款是新增风险，短期压制算力链风险偏好；但Kimi K3.2 Flash明确适配昇腾950DT/平头哥真武890，叠加中央经济工作会议“积极有为”定调，国产替代方向仍有情绪与政策支撑。Anthropic额度翻倍、Google同价降token，海外模型价格战延续，利好应用侧成本，却不利于高估值算力叙事。",
     "watch_points": [
-      "众议院对强化限制对华先进芯片法案的审议进度与中方反制口径",
-      "英伟达后续国会/司法进展与AI相关债券利差变化",
-      "国内算力/AI招标与智驾险试点扩面节奏"
+      "特朗普对芯片法案的签署与豁免细节",
+      "昇腾链对Kimi适配的实测与订单反馈",
+      "美股AI广告与算力股对Google广告压力的反应"
     ]
   },
   "items": [
     {
       "id": "item-01",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "出口管制",
-      "title": "美众议院抓紧审议强化对华先进芯片限制法案",
-      "summary": "参议院已以无异议方式通过该法案，众议院正加紧审议；中方此前已表态将采取反制措施。",
-      "detail": "美国之音报道，继参议院以无异议方式通过强化限制向中国出售先进芯片的法案后，众议院正抓紧审议该法案。此前中国官方已表态，将对美国限制AI芯片出口的法律采取反制措施；英伟达CEO黄仁勋在国会接受质询，被追问是否知晓芯片被走私进入中国。素材未披露法案具体条款、生效时间与投票日程。",
-      "ai_analysis": "出口管制从行政令走向立法，意味着政策可逆性大幅下降，且与国会调查、海关执法形成闭环。对A股半导体，这是国产替代与自主可控的持续催化，但兑现要看设备/制程扩产与订单，而非标题；反向风险是中方反制波及在华美企供应链，造成双向扰动。",
-      "why_it_matters": "管制立法化，政策不可逆性上升，国产替代逻辑被强化",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "国会管制",
+      "title": "美众院331-0通过对华AI芯片管制，送交特朗普",
+      "summary": "众议院以331-0通过一揽子对华AI芯片出口管制法案，参议院已一致通过，现已送交总统特朗普。",
+      "detail": "美国国会众议院周一以331-0通过一揽子对华AI芯片出口管制法案，参议院此前已一致通过，法案已送交总统特朗普。The Verge称，包裹包括AI OVERWATCH Act、MATCH Act及芯片安全相关法案；背景是Nvidia安全丑闻后，两党对特朗普政府处理出口管制不满。BBC称新法案进一步限制中国获取美国先进AI芯片及相关制造设备，并要求美国盟友配合收紧出口限制；北京扬言采取“坚决措施”反制。",
+      "ai_analysis": "331-0的票数说明对华科技限制已成两党共识，国会正从行政手中收回出口管制主导权。影响不只在芯片，设备、零部件与盟友协同才是更大变量。对A股半导体是短空长多的国产替代逻辑，但情绪冲击会先到，需看特朗普签署时的豁免与执行细则。",
+      "why_it_matters": "国会夺回芯片管制主导权，盟友协同是新增变量。",
       "importance": 3,
-      "source_name": "A股科技AI半导体主线",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnkwbHhqci1XWThZbjFvRElxTU5NQVhNS0VXNFlfWXA0Rkh3X0RybnpxMUM3RXE2alpyd3RxcFVPbzA3em54M2JfQ3dwclFEb0Z6Q3hiRHJyVnhEMnA1UjFiVFI1NE54MS0yUXM1N1RoTUFJNDl1VF9weWR1VG44UEFfalROQmIybGxMNk5oc21DYVB5RXdJVnhtaFpBdmN6Z0oxN2hSdU1zdWZ10gGvAUFVX3lxTE1wZkF1WUFFN3JRRjNMeVdJLTFhTlEwaHM3ZlcxWW1QNnhZNDR5RC05bnVkckZDZ1dZaFNlcnJEbDEySk05YjhnNkNhVUNWVm1oNXkwNmxnRU52RHI4Z1FJR0d0dmd1d2dUMXlEU0w5c1hRSkIyaVFackE3bjdrUmhVUGhMMWRXMUNNblQyUE5iUGREQVFzZ2h4NXBHTG5LNHE3MkhrYmlPZ3VZVXMxSk0?oc=5",
-      "published_at": "2026-12-21T18:16:41+00:00"
+      "source_name": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published_at": "2026-12-21T23:05:26+00:00"
     },
     {
       "id": "item-02",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "AI动向",
-      "title": "OpenAI Voyager：GPT-Ada定向进入芯片设计与游戏",
-      "summary": "未发布模型GPT-Ada经Voyager计划定向开放，AMD与Epic Games为首批客户，用于芯片设计与游戏开发。",
-      "detail": "OpenAI推出Voyager计划，向企业和研究者开放未公开发布的下一代模型GPT-Ada；Tom's Hardware称其面向AI辅助芯片设计与“下一代游戏开发”，AMD与Epic Games为首批客户，应用延伸到机器人等领域，OpenAI官网称用于解决长期难题。Axios另曝OpenAI与Anthropic都在向潜在伙伴兜售未发布前沿模型访问权，部分交易涉九位数美元，一些企业认为条款具胁迫性。",
-      "ai_analysis": "前沿模型不再公开上线，而是定向卖给少数大客户——这是“能力许可”生意：既能控风险，也能锁客户、拿数据。芯片设计是最硬的场景，若真缩短流片与验证周期，EDA及设计服务的估值逻辑会被改写；但短期更像A股半导体设计/EDA的情绪映射，合同不透明与被审查是隐忧。",
-      "why_it_matters": "前沿模型开始按客户定向售卖，切入芯片设计核心环节",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "台湾芯片",
+      "title": "特朗普称台湾芯片“made in China”引政策疑问",
+      "summary": "特朗普把台湾芯片称为“made in China”，台外事部门反驳，中国官媒视为与北京立场一致。",
+      "detail": "NPR 12月21日报道，特朗普将台湾生产的芯片称为“made in China”，这句话在美国政策圈引发疑问：若白宫在表述上把台湾芯片视为中国制造，是否会影响关税、出口管制或供应链原产地规则。台湾外事部门坚持“Made in Taiwan is Made in Taiwan”，中国官媒则将其解读为与北京一个中国立场一致。素材未给出特朗普发言的具体场合与政策文件。",
+      "ai_analysis": "这未必是已落地政策，但会扰动台积电等台湾芯片的产地认定与关税风险。若美国对“中国制造”芯片加码限制，台湾产能也可能被卷入。对A股半导体，短期是情绪噪音，中长期强化供应链“去风险”叙事，国产设备与材料替代逻辑更顺。",
+      "why_it_matters": "台湾芯片产地认定成中美新变量。",
       "importance": 3,
-      "source_name": "Tom's Hardware (Chips & GPU)",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-      "published_at": "2026-12-21T20:00:00+00:00"
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "published_at": "2026-12-21T12:00:25+00:00"
     },
     {
       "id": "item-03",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "CEO发言",
-      "title": "黄仁勋致员工信道歉：“我让你们失望”",
-      "summary": "黄仁勋为“个人失误”道歉，承诺不知疲倦重建信任并称“All in”；董事会向国会解释其回归。",
-      "detail": "多家媒体报道黄仁勋节前致员工备忘录：他为“个人失误”道歉，称“I let you down”，承诺“不知疲倦”重建信任，并称自己“All in”。纽约时报报道，英伟达董事会向国会作证称，公司不得不请黄仁勋回归。此前WSJ报道其东南亚销售经由与中国有关联的公司，中国业务依赖合规捷径与宽松监管；黄仁勋在国会就芯片走私被追问，公司股价已连跌5日。",
-      "ai_analysis": "关键不是道歉，而是董事会要向国会解释CEO为何回归——合规问题已从法务层面升到治理层面，CEO个人品牌从资产变成负债。对A股：外部渠道受限反而强化国产替代叙事；但英伟达若收缩中国渠道，全球AI资本开支的订单与定价权进一步集中。后续看司法与国会，而非公关稿。",
-      "why_it_matters": "英伟达合规问题升级为治理问题，CEO信誉承压",
-      "importance": 3,
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
-      "published_at": "2026-12-21T19:19:00+00:00"
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内政策",
+      "title": "中央经济工作会议定调：积极有为、重效能",
+      "summary": "会议提出实施积极有为的宏观政策，财政、货币、就业具体安排，加力稳就业、稳企业、稳市场、稳预期。",
+      "detail": "中央经济工作会议在部署明年经济工作时提出“实施积极有为的宏观政策”，并就财政、货币、就业等政策作出具体安排。中新网财经称，总体要求是提高宏观经济治理效能，加力稳就业、稳企业、稳市场、稳预期。素材未披露赤字率、专项债规模等具体数字，政策基调强调力度与效能并重。",
+      "ai_analysis": "定调延续“积极有为”，但更强调效能与“四稳”，说明政策不会大水漫灌，更偏向结构性工具与预期管理。对A股科技，财政与产业政策仍会向新动能倾斜，但短期难靠总量宽松拔估值，重点看结构性订单、国产替代与政策落地节奏。",
+      "why_it_matters": "政策定调“积极有为+重效能”，总量克制、结构发力。",
+      "importance": 2,
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml",
+      "published_at": "2026-12-22T02:37:42+00:00"
     },
     {
       "id": "item-04",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "模型发布",
-      "title": "Anthropic发Opus/Sonnet 5.6：价格不变但限制研究",
-      "summary": "两款新模型定位日常编程与专业工作，API价格持平、新增3D能力，但禁止模型协助更多AI研究用途。",
-      "detail": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，定位“更聪明的日常编程与专业工作”，API价格与上一代持平，新增Claude 3D Builds与新的多智能体Constitution；官方System Card同步公开，HN讨论热度330分。真正引发争议的是此前宣布的限制：Anthropic禁止模型协助更多类型的AI研究。VentureBeat称其为“平价升级”。",
-      "ai_analysis": "能力和价格都没拉开差距，差异在“用途限制”：既防模型被用来训练对手，也是安全叙事下的商业防御。对普通编程用户几乎无感，对自训模型和研究团队是真约束。对国内开源模型是相对窗口：当美国头部模型自我设限，替代空间来自“可用性”而非性能。",
-      "why_it_matters": "模型平价升级，但研究用途被收紧，开源路线获相对空间",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国产算力",
+      "title": "Kimi K3.2 Flash发布，适配昇腾与平头哥芯片",
+      "summary": "月之暗面首个Flash模型，百万tokens上下文，原生图视频输入，针对国产芯片优化适配。",
+      "detail": "月之暗面12月22日上午发布首个Flash模型Kimi K3.2 Flash，拥有100万tokens上下文，原生支持图片和视频输入。基准测试显示其在代码、推理和Agent任务上表现不错，但K3.1 Pro在更难任务上仍更强，与前沿模型相比有明显差距。今日起陆续上线Kimi Work、Kimi Code、Kimi.com和App，预计24小时覆盖全量用户；未来几周上线API并开放模型权重。模型在华为昇腾950DT、平头哥真武890等国产芯片上优化适配。",
+      "ai_analysis": "这不是追平前沿的模型，而是“低价+长上下文+国产芯片适配”的工程化产品。对月之暗面是抢开发者与B端入口，对国产算力是宝贵的模型侧验证。短期催化国产芯片情绪，但需看真实吞吐、价格与工具链；若API定价够低，会加速国内Agent应用放量。",
+      "why_it_matters": "国产模型主动绑国产芯片，闭环再进一步。",
       "importance": 2,
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
-      "published_at": "2026-12-21T19:55:50+00:00"
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/045/486.htm",
+      "published_at": "2026-12-22T02:28:54+00:00"
     },
     {
       "id": "item-05",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "A股主线",
-      "title": "财联社早报：外资唱多中国AI股，智驾险落地",
-      "summary": "华尔街投行公开唱多中国AI股，英伟达连跌5日，国内首个智驾险落地覆盖8家车企。",
-      "detail": "财联社12月22日早报三条主线：多家华尔街投行公开唱多中国AI股；英伟达股价已连续5个交易日下跌；国内首个智能驾驶保险产品落地，首批覆盖8家车企。素材未给出投行名称、目标价与智驾险保障范围。另据WSJ，强势美元被视为将侵蚀企业利润的宏观逆风。",
-      "ai_analysis": "外资口径从“卖中国”转向“挑中国AI”，但英伟达在跌——说明A股AI更可能走国产链与应用端，而非跟随美股算力股。智驾险是智驾商业化的关键一环（责任可定价），中期利好智能汽车与车载算力，短期仍是主题催化。前提是外资唱多要变成实际流入，否则只是情绪。",
-      "why_it_matters": "外资唱多中国AI与智驾险落地，A股走自身主线",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "AI广告",
+      "title": "Google AI搜索开始挤压广告现金牛",
+      "summary": "WSJ称Google的AI驱动答案正在挤压核心广告业务，公司正测试新广告产品寻找变现方式。",
+      "detail": "WSJ Tech报道，Google的AI驱动答案正在挤压其现金牛广告业务，公司正在测试新的广告产品，试图为AI改造后的核心搜索寻找变现方式。广告是Google最核心利润来源，搜索入口一旦被AI答案重构，传统按点击计价的广告模式面临分流；素材未披露具体收入或广告加载数据。",
+      "ai_analysis": "这是典型的创新者窘境：AI答案提升体验却减少广告点击，短期靠新广告产品补，长期可能压低搜索广告单价。对A股AI应用，意味着流量入口重构，广告与营销SaaS会受冲击；对算力叙事，Google若广告承压，资本开支纪律会更受关注。",
+      "why_it_matters": "AI搜索开始侵蚀Google广告现金牛。",
       "importance": 2,
-      "source_name": "A股科技AI半导体主线",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZNllXMHlINW1hWGtEQU5FbGMyYjJRN08xNm5icGNXQ2tzY3JuQnp5ak4tbzYtUDdWNi04OFY1TF8zMXhtYXVsdA?oc=5",
-      "published_at": "2026-12-21T18:18:47+00:00"
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
+      "published_at": "2026-12-22T01:00:00+00:00"
     },
     {
       "id": "item-06",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "CEO发言",
-      "title": "纳德拉：防AI黑客成本或成“全球永久税”",
-      "summary": "微软CEO警告防御AI攻击的成本可能成为永久性全球税，并批评AI实验室的网络安全定价。",
-      "detail": "微软CEO纳德拉警告，防御AI黑客的成本可能成为“对全球的永久税”；另一场发言中他批评AI实验室在网络安全领域的定价方式。此前WSJ报道，企业正抢在“可破解加密的AI”成熟前升级防御，并出现新的AI驱动黑客工具。素材未披露其具体报价或产品名称。",
-      "ai_analysis": "纳德拉同时做两件事：把AI安全成本定义为全行业外部性（利好微软安全业务），并压低上游AI实验室的安全定价，防止模型厂按token收“安全税”。对企业客户，安全将从IT预算变成刚性的AI附加成本；对模型厂，算力溢价会被安全账单抵消，护城河回到分发与信任。",
-      "why_it_matters": "AI安全成本被定义为“全球永久税”，安全预算将刚性化",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "学术网络",
+      "title": "中国部分高校开放“国际学术资源访问通道”",
+      "summary": "东南大学、南京航空航天大学等本月通知，允许师生合规访问白名单网站，包括谷歌等。",
+      "detail": "BBC中文报道，包括东南大学、南京航空航天大学在内的高校本月发布通知，正式向全校师生开放“国际学术资源访问通道”，允许合规访问白名单上的网站，谷歌等在其列。该通道被外界称为“官方翻墙”，但限定在学术资源与白名单范围，并非开放公网；素材未说明覆盖高校总数与具体审批流程。",
+      "ai_analysis": "这是学术科研对国际文献与工具刚需的务实妥协，不等于监管转向。对AI研究，能降低高校访问国际论文与开源工具的成本，但白名单意味着可控。信号意义大于实际：中美科技竞争下，基础研究不能完全断网，政策在“安全”与“科研效率”之间找平衡。",
+      "why_it_matters": "高校科研网络出现白名单式开放。",
       "importance": 2,
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVdrbFFQZlkwRktjOVp2ejlwMUFNMGlncm5DOWRUam9fQ3dLa3lCWUdYS3pSOW5zMkpEU2RxZEJ0OUlQSDU0dHUtYU9GRGdfZFU2eW9DVDdFY1dZWG85bHFlXzBsNk1VdEhVcURhYUxTQzJ1c2dRUDJFRkgtcEdVcTFNVjFEd1d2YV9kQm1qWm5yWjNiLWVUVnhxTUh3MjZ6OEZQYlYzZG5uYTQ1TmN4VG9TRnZJRl9GeFp5bEM1M1JRREEzbUo5dkZBdXNoNDVFS3VOaUtwaEVpaktpZ2pOU1dBeXY?oc=5",
-      "published_at": "2026-12-21T18:38:00+00:00"
+      "source_name": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:53:16+00:00"
     },
     {
       "id": "item-07",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "AI治理",
-      "title": "DeepMind可解释性研究员离职，呼吁政府放缓前沿AI",
-      "summary": "Neel Nanda因担忧AI推进过快辞职，称现有安全机制可能过时，呼吁政府介入。",
-      "detail": "TechCrunch报道，Google DeepMind可解释性研究员Neel Nanda辞职，理由是担忧AI推进过快，呼吁政府介入放缓前沿AI发展，认为现有安全机制可能很快过时。报道称这是又一位因“前沿节奏”问题离开Google的AI员工。素材未给出其离职时间与继任安排。",
-      "ai_analysis": "安全研究者出走，短期不改估值，但会影响监管叙事与人才流向：当内部刹车失灵，外部立法（国会质询、出口管制、安全审计）更可能成为变量。对A股AI，这类治理摩擦意味着美国前沿模型的使用门槛与合规成本继续上升，国产模型的“可用窗口”仍在。",
-      "why_it_matters": "安全研究者出走在提醒：前沿AI治理成本将上升",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "制裁失效",
+      "title": "WSJ：美国2万次制裁不再有效，四国联手削弱权威",
+      "summary": "WSJ称美国对对手实施约2万次制裁，但经济惩罚效力下降，中俄朝伊正合作削弱美国权威。",
+      "detail": "WSJ World文章指出，美国已对对手实施约2万次制裁，但这些经济惩罚不再像过去有效；中国、俄罗斯、朝鲜和伊朗正在合作，削弱美国权威。文章的核心论点是制裁工具被过度使用后，被制裁国通过替代贸易、本币结算与相互协作降低冲击。素材未给出具体案例与数据。",
+      "ai_analysis": "制裁边际效用递减，意味着美国更依赖出口管制、金融长臂管辖和盟友协同。对中美科技战，芯片管制会继续加码，但“全球南方”绕道与转口贸易更难堵。对A股，国产替代与自主供应链是长期逻辑，但要警惕美国从广泛制裁转向更精准的科技封锁。",
+      "why_it_matters": "制裁工具钝化，科技管制更精准。",
       "importance": 2,
-      "source_name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "published_at": "2026-12-21T18:13:37+00:00"
+      "source_name": "WSJ World",
+      "url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7?mod=rss_worldnews",
+      "published_at": "2026-12-22T02:00:00+00:00"
     },
     {
       "id": "item-08",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "华盛顿动向",
-      "title": "万斯在青年大会遭嘘，2028接班战提前浮现",
-      "summary": "FT称特朗普对共和党控制正在松动；Axios报道万斯在AmericaFest遭嘘，McEntee点燃2028热度。",
-      "detail": "FT专栏称特朗普对共和党的控制正在松动，其任期可能“内爆”。Axios同日报道，保守派青年大会AmericaFest原本被期待为副总统万斯的主场，结果他遭到嘘声；前助理Johnny McEntee的演讲点燃2028竞选网络热度，特朗普周日与其通了“友好”电话。两则并读显示，接班人之争已提前浮现。",
-      "ai_analysis": "这不是八卦，而是政策连续性的定价因子：2028接班战提前，意味着关税、对华芯片管制、财政补贴的执行力度都可能随人事摇摆。对市场，短期是噪音，中长期是波动率来源；对A股，美国政策口径的不确定比单一法案更值得盯。",
-      "why_it_matters": "2028接班战提前，美国政策连续性成为波动源",
-      "importance": 2,
-      "source_name": "Axios",
-      "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
-      "published_at": "2026-12-21T19:24:46+00:00"
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "网络安全",
+      "title": "加拿大建议公民备现金，防AI网络攻击",
+      "summary": "加拿大新网络攻击防范指南建议保留现金，引发如何应对AI赋能攻击的讨论。",
+      "detail": "BBC World报道，加拿大发布新的网络攻击防范指南，建议公民保留现金，以应对可能由AI增强的网络攻击；该建议引发公众讨论：在支付系统、通信或电力受攻击时，现金是最后的离线支付手段。指南将AI攻击列为需准备的场景之一，素材未给出具体金额或攻击预警级别。",
+      "ai_analysis": "政府开始把AI攻击当作基础设施级风险，而不是企业IT问题，这会推动各国加大网络安全、离线备份与关键基础设施投入。对A股，网络安全与信创是长期受益方向，但短期订单落地慢；对个人，现金与离线备份是低成本保险，不必恐慌。",
+      "why_it_matters": "AI攻击风险进入国家级防备清单。",
+      "importance": 1,
+      "source_name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T23:02:47+00:00"
     },
     {
       "id": "item-09",
       "category": "world",
       "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "极地成新棋盘：中国扩建南极站，俄北极气田转向内供",
-      "summary": "WSJ称中国扩建南极科考站引发西方警觉；普京为原拟对华出口的北极气田投产背书。",
-      "detail": "WSJ报道，中国正在扩建南极科考站，引发西方国家警觉，大国竞争已延伸到南极。同期普京为北极巨型气田投产背书，该气田原计划向中国出口，现将满足俄国内需求；中俄就2600公里“西伯利亚力量2号”谈判多年，价格等条款仍未敲定。素材未披露站点规模与气田产量。",
-      "ai_analysis": "南极与北极是规则空白、资源和航道叠加区：科考站是存在感，管道是议价权。对中国，能源议价与极地存在感都是长线议题；对A股无直接映射，提示大国博弈外溢面在变宽，资源与航运的尾部风险不宜忽视。",
-      "why_it_matters": "极地与能源成大国博弈新前沿，风险面在变宽",
+      "tag": "公共卫生",
+      "title": "新疆报告三例MERS一人死亡，WHO确认",
+      "summary": "世卫组织确认中国报告三例乌鲁木齐MERS确诊病例，其中一人死亡。",
+      "detail": "BBC中文报道，世界卫生组织确认中国报告三例发生在新疆乌鲁木齐的中东呼吸综合征（MERS）确诊病例，其中一人死亡。MERS由中东呼吸综合征冠状病毒引起，病死率较高，但人传人能力有限；世卫确认意味着事件已进入国际监测视野。素材未披露病例来源、接触者追踪与后续新增情况。",
+      "ai_analysis": "三例规模有限，但MERS病死率高，传播链与来源需公开透明。对市场，短期可能扰动消费与出行情绪，但不应放大；更值得关注的是公共卫生信息发布节奏与WHO协作。若后续无新增，属于噪音级事件，不改变科技与政策主线。",
+      "why_it_matters": "三例MERS进入WHO监测视野。",
       "importance": 1,
-      "source_name": "WSJ World",
-      "url": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9?mod=rss_worldnews",
-      "published_at": "2026-12-21T14:24:00+00:00"
-    },
-    {
-      "id": "item-10",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "中美博弈",
-      "title": "美撤销9名拉美人士签证，指其协助北京利益",
-      "summary": "美国国务院称9名拉美前官员与在职高管与中国合作，破坏美国西半球安全利益，被撤销签证。",
-      "detail": "美国国务院宣布，国务卿鲁比奥撤销9名来自四个拉美国家（包括伯利兹、牙买加等）的前官员与在职企业高管的签证，指其与中国及中共合作，破坏美国在西半球的国家安全利益。素材未给出被制裁者姓名与所涉具体项目。",
-      "ai_analysis": "拉美是中国基础设施、通信与能源投资的重点区域，签证制裁是低成本施压工具，信号是美国把对华竞争战场扩展到西半球。影响有限，但中小国家被迫选边，未来中企海外合同的政治与合规风险上升。",
-      "why_it_matters": "美国用签证工具施压拉美，对华竞争扩展到西半球",
-      "importance": 1,
-      "source_name": "SCMP China",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests",
-      "published_at": "2026-12-21T19:56:23+00:00"
+      "source_name": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:45:13+00:00"
     }
   ],
   "github_hot": [
     {
       "repo": "debpalash/VoiceStudio",
-      "pitch": "完全本地运行的ElevenLabs替代，语音克隆、配音、转写覆盖646种语言。",
-      "ai_take": "本地多语言切中隐私与成本，但语音克隆合规与中文效果需实测，别直接商用。",
+      "pitch": "本地开源ElevenLabs替代，语音克隆、配音、转录，支持646种语言。",
+      "ai_take": "隐私与成本痛点真，但本地部署门槛和音质需实测；适合开发者试点，不适合小白直接生产。",
       "language": "Python",
-      "stars_today": "+1,738",
+      "stars_today": "+1,640",
       "url": "https://github.com/debpalash/VoiceStudio"
     },
     {
       "repo": "NVIDIA/garak",
-      "pitch": "LLM漏洞扫描器，给模型做对抗性安全测试与红队体检。",
-      "ai_take": "上生产前值得跑一遍的实用工具，热度来自AI安全焦虑，企业合规场景最有价值。",
+      "pitch": "LLM漏洞扫描器，给大模型做红队测试与安全评测。",
+      "ai_take": "大厂背书、安全合规刚需，企业AI落地会用到；热度低于娱乐项目但实用价值更高。",
       "language": "Python",
-      "stars_today": "+647",
+      "stars_today": "+678",
       "url": "https://github.com/NVIDIA/garak"
     },
     {
       "repo": "google/GNM",
-      "pitch": "Google开放参数化人体模型与感知栈生态，首期发布GNM Head。",
-      "ai_take": "谷歌在人体/头显数据上开源卡位，3D与XR开发者可观望，生态文档仍待验证。",
+      "pitch": "谷歌开源参数化人体模型与感知栈，先发布GNM Head。",
+      "ai_take": "3D与具身智能基础设施，研究价值大于短期产品；关注开源生态能否持续。",
       "language": "Python",
-      "stars_today": "+1,826",
+      "stars_today": "+1,839",
       "url": "https://github.com/google/GNM"
     }
   ],
@@ -563,44 +548,44 @@
     {
       "company": "Anthropic",
       "kind": "优惠/额度",
-      "title": "Claude Opus 5.6/Sonnet 5.6 API价格不变",
-      "detail": "发布Opus 5.6与Sonnet 5.6，API定价与上代持平，新增Claude 3D Builds与多智能体Constitution；同时限制模型协助部分AI研究。",
-      "ai_take": "价格不涨是抢开发者，但研究用途设限对自训模型团队是真约束，利好国产开源替代窗口。",
+      "title": "Claude使用额度翻倍至1月3日并一次性重置",
+      "detail": "Anthropic在假日期间将Claude订阅用户使用额度翻倍至1月3日，并新增一次性额度重置；该优惠与Claude Opus 5.6、Sonnet 5.6发布同步。",
+      "ai_take": "明显假日留存与抢用户，个人用户应优先用掉；但额度翻倍不等于模型无限制，企业仍需看API价格。",
       "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5"
-    },
-    {
-      "company": "Google",
-      "kind": "优惠/额度",
-      "title": "Gemini Helium同价削减输出token消耗",
-      "detail": "报道称Gemini Helium在API价格不变的情况下降低输出token消耗，实际降低单任务成本；第三方给出按任务的成本测算，未披露新价目表。",
-      "ai_take": "模型厂从按token定价转向按任务成本竞争，对开发者是真实让利，但要核对质量与工具调用计费。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41a3BKRmNJOG15SDU5VVhxbGc1ZnJ1Vmd3OFZYOUhRTjRyZTBFend5M0djRnM4SFU1d1JtdGZKQVlQcE5STlNRUlJNTDJhT2YxQXJRQ1hpQjRFUFdkMmNSdW9ma3hpUFEwUmlyX0plX0YwUnNFamtTYVhDNA?oc=5"
-    },
-    {
-      "company": "NVIDIA",
-      "kind": "CEO发言",
-      "title": "黄仁勋致员工信道歉：我让你们失望",
-      "detail": "黄仁勋在节前备忘录中为“个人失误”道歉，誓言不知疲倦重建信任并称“All in”；纽约时报称董事会向国会作证需其回归。",
-      "ai_take": "CEO个人信誉与合规风险绑定，治理问题比公关难修复，后续看国会与司法。",
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJjVm5GcTlEbmxfZ3NLU3Y1LTdhX2xUZFJXZk85SGFaUWlibFdGWl9CcGxqYWMzX3FHX19McjZfNUpPallmb2tNUHotQlBtb0x5VUFRRGozN3Nvc0FxbDByVWxILVA5Q09HR3dBMERfeXNFamlRTDhaRDh1VWd3Um5LRHA5RTY0VWdpQlpURlfSAZYBQVVfeXFMT0xXYkstTWJTdlZ5U3A5MTU0MXVrYkZJYnVyNWdrSjRFQmE0eEVVZUVPdDJMd3R3SDAyQVBaUEZwREQ0WFFIUGhvSEc1eW05aE51N05QQjlwQTNXeTNkOWNPeFNHZjhaclM4QkVtbVZpTWVPYm82eFVWbnhCS2pZODhVbXVUVWJjLXAtWFlhSGdmTHpWOThR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM21wRkRQeXpMcHlwNENRaVBmSDhMbjhvT2Z0MHA1cUVEb2pudndvWFdIUjBpOVp2Wmg5VUliY01QbnVhQWE1Q1BhTkpuLTZMbTBMN0twSzEwY1hLQWpZVnJYV1ZzRlEwaGhLQkZjeDJFSks0OVNyQl9CZXE5Rlo3NDZzaEFPZWtvdDJjYmZhaE82QXI4TW9ZQlROZw?oc=5"
     },
     {
       "company": "Microsoft",
       "kind": "CEO发言",
-      "title": "纳德拉：防AI黑客成本或成“全球永久税”",
-      "detail": "微软CEO警告防御AI攻击的成本可能成为对全球的永久性税收，并批评AI实验室在网络安全上的定价方式。",
-      "ai_take": "在为安全预算定调同时压上游模型定价，AI安全正变成企业刚性支出。",
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVdrbFFQZlkwRktjOVp2ejlwMUFNMGlncm5DOWRUam9fQ3dLa3lCWUdYS3pSOW5zMkpEU2RxZEJ0OUlQSDU0dHUtYU9GRGdfZFU2eW9DVDdFY1dZWG85bHFlXzBsNk1VdEhVcURhYUxTQzJ1c2dRUDJFRkgtcEdVcTFNVjFEd1d2YV9kQm1qWm5yWjNiLWVUVnhxTUh3MjZ6OEZQYlYzZG5uYTQ1TmN4VG9TRnZJRl9GeFp5bEM1M1JRREEzbUo5dkZBdXNoNDVFS3VOaUtwaEVpaktpZ2pOU1dBeXY?oc=5"
+      "title": "纳德拉批AI实验室自造网安危机再牟利",
+      "detail": "微软CEO纳德拉在个人博客周日文章中点名AI实验室，批评其不仅制造网络安全危机，还从自己造成的危机中获利。",
+      "ai_take": "把安全成本外部化问题公开化，利好安全采购；但微软本身也是安全厂商，有立场。",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "模型/产品",
+      "title": "OpenAI为网络安全者放宽模型限制",
+      "detail": "面对企业抱怨，OpenAI发布新的网络安全模型，帮助防御者更快修补系统，并放宽相关模型限制。",
+      "ai_take": "安全成企业AI新切口，但双用途能力松绑会带来滥用与监管风险。",
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "报道称Gemini Helium同价减少输出token",
+      "detail": "TechBullion称，Google的Gemini Helium在相同价格下减少输出token消耗；素材未给出具体数字与官方口径。",
+      "ai_take": "同价降token等于变相降价，利好高频输出场景；但来源为二手，需等官方确认。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41a3BKRmNJOG15SDU5VVhxbGc1ZnJ1Vmd3OFZYOUhRTjRyZTBFend5M0djRnM4SFU1d1JtdGZKQVlQcE5STlNRUlJNTDJhT2YxQXJRQ1hpQjRFUFdkMmNSdW9ma3hpUFEwUmlyX0plX0YwUnNFamtTYVhDNA?oc=5"
     }
   ],
   "deep_note": {
-    "title": "SCMP：中美AI路线不是“封闭昂贵 vs 开放便宜”那么简单",
-    "takeaway": "美国以闭源API换定价权，中国以开源换生态，但专家指出差异没这么干净：算力约束、数据与合规成本决定谁能持续。别把“开源=低成本”当结论，推理成本曲线与生态锁定才是胜负手；这是判断国产AI估值能否兑现的核心变量。",
-    "source_name": "SCMP China",
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3378903/how-do-us-china-ai-tech-paths-differ-and-what-does-future-hold-humanity"
+    "title": "VC押注下一批万亿美元初创，AI估值泡沫警报",
+    "takeaway": "投资者正抬高中可能成为下一个Anthropic的初创估值，但对其能否产生超额回报的担忧上升；一级市场把AI叙事定价到极致，一旦利率或IPO窗口变化，回撤会向二级科技股传导。",
+    "source_name": "WSJ Tech",
+    "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_Technology"
   }
 }
