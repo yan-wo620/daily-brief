@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-23 19:46",
-  "count": 35,
+  "updated_at_bj": "2026-12-24 02:05",
+  "count": 36,
   "editions": [
+    {
+      "edition_id": "2026-12-24-morning",
+      "date": "2026-12-24",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "核心PCE三年新高，芯片管制法案能否通过未定，市场两头受压",
+      "item_count": 11,
+      "generated_at_bj": "2026-12-24 02:04",
+      "file": "data/2026-12-24-morning.json"
+    },
     {
       "edition_id": "2026-12-23-evening",
       "date": "2026-12-23",
