@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-24 19:52",
-  "count": 37,
+  "updated_at_bj": "2026-12-25 01:53",
+  "count": 38,
   "editions": [
+    {
+      "edition_id": "2026-12-25-morning",
+      "date": "2026-12-25",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "中美贸易暂停续期六个月，但芯片管制侧中方转向强硬回应",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-25 01:52",
+      "file": "data/2026-12-25-morning.json"
+    },
     {
       "edition_id": "2026-12-24-evening",
       "date": "2026-12-24",
