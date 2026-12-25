@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-25 09:42",
-  "count": 38,
+  "updated_at_bj": "2026-12-25 19:45",
+  "count": 39,
   "editions": [
+    {
+      "edition_id": "2026-12-25-evening",
+      "date": "2026-12-25",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "特朗普将签芯片管制法案留裁量权，中国央行定调宽松与稳市",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-25 19:44",
+      "file": "data/2026-12-25-evening.json"
+    },
     {
       "edition_id": "2026-12-25-morning",
       "date": "2026-12-25",
