@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-26 09:36",
-  "count": 40,
+  "updated_at_bj": "2026-12-26 19:15",
+  "count": 41,
   "editions": [
+    {
+      "edition_id": "2026-12-26-evening",
+      "date": "2026-12-26",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "AI进入定规矩时刻：Altman求联邦监管，黄仁勋重掌英伟达",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-26 19:13",
+      "file": "data/2026-12-26-evening.json"
+    },
     {
       "edition_id": "2026-12-26-morning",
       "date": "2026-12-26",
