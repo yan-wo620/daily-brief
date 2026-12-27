@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-27 19:24",
-  "count": 43,
+  "updated_at_bj": "2026-12-28 01:29",
+  "count": 44,
   "editions": [
+    {
+      "edition_id": "2026-12-28-morning",
+      "date": "2026-12-28",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "AI信用成本创纪录、EUV产能被吃紧，美联储盯上产品通胀",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-28 01:28",
+      "file": "data/2026-12-28-morning.json"
+    },
     {
       "edition_id": "2026-12-27-evening",
       "date": "2026-12-27",
