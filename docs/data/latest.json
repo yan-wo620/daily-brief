@@ -1,35 +1,35 @@
 {
-  "edition_id": "2026-12-28-evening",
-  "date": "2026-12-28",
-  "slot": "evening",
-  "slot_label": "晚报",
-  "display_time": "20:00",
-  "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
+  "edition_id": "2026-12-29-morning",
+  "date": "2026-12-29",
+  "slot": "morning",
+  "slot_label": "晨报",
+  "display_time": "06:00",
+  "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-28 21:37",
-  "generated_at_utc": "2026-12-28T13:39:14.552995+00:00",
+  "generated_at_bj": "2026-12-29 05:39",
+  "generated_at_utc": "2026-12-28T21:40:13.009264+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 15425,
-      "completion_tokens": 14478,
-      "total_tokens": 29903,
+      "prompt_tokens": 14150,
+      "completion_tokens": 15507,
+      "total_tokens": 29657,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 9252,
-        "safety_tokens": 61
+        "reasoning_tokens": 10947,
+        "safety_tokens": 68
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 15169
+      "prompt_cache_miss_tokens": 13894
     }
   },
   "source_stats": {
     "total_sources": 37,
-    "ok_sources": 36,
-    "total_items": 230
+    "ok_sources": 37,
+    "total_items": 242
   },
   "source_status": [
     {
@@ -182,7 +182,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 6,
+      "kept": 8,
       "error": null
     },
     {
@@ -216,10 +216,10 @@
       "id": "gnews-china-semicon",
       "name": "A股科技AI半导体主线",
       "group": "china_macro_fund",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
     },
     {
       "id": "ithome-tech",
@@ -236,7 +236,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 6,
-      "kept": 5,
+      "kept": 6,
       "error": null
     },
     {
@@ -362,246 +362,237 @@
       "group": "world",
       "ok": true,
       "fetched": 6,
-      "kept": 3,
+      "kept": 5,
       "error": null
     }
   ],
-  "headline": "美军空袭哈瓦那；英伟达芯片走私被诉，管制与AI定价同步收紧",
+  "headline": "三法案将绕过总统成法，特朗普喊台海必有一战；长鑫移出五角大楼清单",
   "tldr": [
-    "特朗普下令对哈瓦那发动「精准打击」，中俄斥违反国际法，共和党内亦有反对声，地缘风险溢价重新定价。",
-    "新加坡起诉 Megaspeed 涉走私约 1.62 亿美元英伟达 AI 服务器，芯片管制从「卖不卖」进入「执法追责」。",
-    "纳德拉警告 AI 支出狂热并要求给 agent 装「紧急刹车」，同时 Gemini Flash 与 Copilot 点数将于 1 月 1 日提价。"
+    "特朗普称芯片法案或致台海动武“不可避免”，三法案2027年以可推翻否决的多数成法，出口管制只会更紧。",
+    "五角大楼把长鑫存储移出“中国军事企业”清单，依据8月上诉法院裁决，国产存储链获情绪修复窗口。",
+    "中国81条AI法草案将审议，设统一监管与分级安全标准，明年有望通过，AI合规从文件升级为法律。"
   ],
-  "ai_overview": "本时段的主线是「成本与合规两端同时收紧」，并非叙事升温。管制端，新机禁售已是旧闻，SCMP 点出的存量设备维护禁令才是即时杀伤；执法端，新加坡对 Megaspeed 下手，把芯片走私从美国国内调查推到第三国司法追责，英伟达的中国渠道合规成本上升。大厂端，纳德拉公开质疑 AI 支出狂热并要求给 agent 设「紧急刹车」，与 Gemini Flash 翻倍、Copilot 点数+25% 出现在同一时点，意味着补贴换用户的阶段正在收尾。市场容易忽略的是：HBM4E 提前量产说明供给竞赛仍在加码，而需求侧已开始算回报账，2027 年算力链的分化会从「谁有卡」转向「谁能收得到钱」。",
+  "ai_overview": "主线是“规则成本上移”：美国把AI Overwatch、芯片安全、MATCH三法案推向2027年成法，特朗普顺势打台海牌；长鑫被移出五角大楼军事清单属司法纠偏而非政策转向，存储链拿到情绪窗口，但设备与EDA管制未动。中国以81条AI法把监管升级为法律，安全与评测是明确受益方。大厂侧更值得警惕：纳德拉公开质疑AI是否让人更好，Google一边假期加额度、一边给Gemini破解加密上锁——额度与护栏同时收紧，2027年的竞争是合规与成本之争；市场仍只按算力需求定价，低估了合规成本与就业反噬这两个慢变量。",
   "fund_radar": {
-    "stance": "偏谨慎",
-    "summary": "古巴空袭叠加特朗普不否决芯片法案，美股期指走弱、半导体股承压，外部风险溢价抬升。管制重心从新机出口转向存量设备维护，国产替代逻辑继续强化，但国内晶圆厂的合规与稼动率成本同时上升。大厂侧出现「支出审慎+提价」组合，提示算力需求端开始算回报账，估值对免费额度与补贴的敏感度要提高。",
+    "stance": "中性观望",
+    "summary": "外部偏紧：三法案绕过总统成法，意味着管制清单与合规成本只升不降，出口占比高的半导体公司与英伟达链同时承受折现率与订单扰动；内部偏松：长鑫被移出军事清单、81条AI法把监管确定化，设备材料、存储、安全评测等国产替代环节获得事件与政策双重催化。年末成交薄，事件驱动的波动会被放大——方向看政策，节奏看流动性。",
     "watch_points": [
-      "1月1日 Gemini Flash 涨价与 Copilot 点数上调是否扩散为行业性提价",
-      "芯片法案维护禁令（Match Act）执行细则与国内晶圆厂设备稼动率",
-      "SK海力士 HBM4E 提前量产对存储价格与国产存储链的映射"
+      "三法案文本细节与生效时间表，商务部/工信部是否正面回应",
+      "长鑫存储链（设备、材料、封测）在年末低成交下的资金反应",
+      "美债收益率，以及黄金与美股相关性是否修复"
     ]
   },
   "items": [
     {
       "id": "item-01",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "特朗普下令对古巴发动「精准打击」，哈瓦那港口设施被毁",
-      "summary": "美军战机摧毁古巴四处涉攻击无人机设施，包括哈瓦那港军事设施与海军船厂；古巴称「完全无理」，中俄谴责。",
-      "detail": "特朗普在 Truth Social 发帖称，美军战机摧毁了古巴境内四处疑似存放攻击型无人机的设施，其中包括哈瓦那港的军事设施与海军船厂，目标是「消除其进攻性无人机与导弹项目」。古巴总统迪亚斯-卡内尔将其定性为「有限但完全无理的攻击」，称古巴防御已就绪、将采取一切合法措施自卫，但强调希望「避免军事升级」。中国与俄罗斯均谴责此举违反国际法并承诺支持哈瓦那。美国国内反应分裂：多位古巴裔政客称其为国家安全成功，部分共和党人则批评行动不必要且未经授权。FT 将其形容为一场赌博——哈瓦那究竟是报复还是硬扛。",
-      "ai_analysis": "这是一次「有限但跨线」的升级：打的是无人机与船厂，撬动的是美国后院的地缘筹码，且把中俄正式拉进表态序列。对市场而言，短期影响主要是风险溢价与能源预期，而非直接冲击 A股科技链；中期看，若美国同时在西半球动武、在台海放话芯片法案，全球资金的「地缘折价」会系统性抬升。这是中长期趋势的开端，并非纯噪音。",
-      "why_it_matters": "美国在西半球动武，全球风险溢价与中俄站位同时上台阶。",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "半导体催化",
+      "title": "五角大楼将长鑫存储移出“中国军事企业”清单",
+      "summary": "美防部依据8月上诉法院裁决移除长鑫存储，恰逢美方收紧对华技术限制之际。",
+      "detail": "美国国防部周一通过《联邦公报》通知，将中国内存芯片厂商长鑫存储（CXMT）从“中国军事企业”清单中移除，通知援引美国上诉法院8月18日的一项裁决为依据。该清单列出被指“协助中国军队”的企业。此举发生在华盛顿试图进一步收紧中国获取先进技术之际：同一天，捆绑了《AI Overwatch Act》《芯片安全法案》与《MATCH 法案》的芯片立法正朝成法推进，特朗普也就台海发表强硬表态。移除与收紧在同一天发生，是此次事件最值得注意的并列关系。",
+      "ai_analysis": "别把它读成“松绑”：这是司法程序纠偏，同一天美方在推三法案、也在打台湾牌。对国产存储链是情绪与预期的边际利好，设备、材料、封测最敏感；但“军事企业清单”与商务部实体清单是两套体系，移出一项不等于设备与EDA限制解除。短期是事件交易，中长期国产替代的驱动（管制加码）反而更强，不宜追事件高点。",
+      "why_it_matters": "长鑫被移出军事清单，国产存储链迎来情绪修复窗口。",
       "importance": 3,
-      "source_name": "Axios",
-      "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
-      "published_at": "2026-12-28T09:03:20+00:00"
+      "source_name": "SCMP China",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+      "published_at": "2026-12-28T21:09:39+00:00"
     },
     {
       "id": "item-02",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "芯片走私",
-      "title": "新加坡起诉 Megaspeed，涉走私 1.62 亿美元英伟达 AI 服务器",
-      "summary": "新加坡周一起诉前英伟达客户 Megaspeed，涉共谋欺诈采购并转移 576 台含英伟达芯片的 AI 服务器。",
-      "detail": "Megaspeed International 周一在新加坡被起诉，指控其共谋以欺诈方式采购并转移 576 台含英伟达芯片的 AI 服务器，价值约 1.6184 亿美元。该公司是英伟达前客户，处于美国相关调查中心；BBC 指出，除涉嫌芯片走私外，一名前高层与黄仁勋的私人关系也让公司受到额外审视。据 Tom's Hardware 报道，若罪名成立，罚款最高可达涉嫌欺诈所得的两倍。媒体同时提到，这起案件发生在美方持续收紧对华 AI 芯片流向审查的背景下。",
-      "ai_analysis": "关键变化在于执法方式：美国调查延伸到第三国司法追责，这意味着灰色转运通道的合规成本正在大幅上升，受影响的是英伟达在各区域的实际出货与渠道库存。对公司是声誉与订单双重压力，对行业是管制从「清单」变成「刑责」。对A股而言，海外先进算力获取难度再次上升，国产替代的紧迫性提高，但国内算力租赁与二手机价格可能被再度推高。",
-      "why_it_matters": "芯片管制从出口清单升级为第三国刑事追责，灰色通道被封堵。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "芯片法案",
+      "title": "特朗普：芯片法案或致台海“必有一战”，仍让其成法",
+      "summary": "特朗普称芯片法案可能引发“三战”、令台海动武“不可避免”，但不否决，法案将于2027年成法。",
+      "detail": "WSJ 报道，特朗普就国会通过的芯片出口管制立法表示，该法案可能导致“第三次世界大战”，但他不会否决，将让其成为法律；他还警告，因这项芯片法案，中国对台动武可能“不可避免”。据 Tom's Hardware，打包的《AI Overwatch Act》《芯片安全法案》《MATCH 法案》即便总统不签不否，也将以可推翻否决的多数在2027年成为法律。WSJ 另称，特朗普对该法案的批评令北京与台北都感到不安，市场担忧美国与中台关系受压；周一美股半导体股随之走弱。",
+      "ai_analysis": "“不签不否”意味着白宫把政治压力转交给立法程序，而条款一旦入法，2027年的管制清单与合规成本上升是不可逆的。特朗普把台海与芯片法案绑在一起，实质是把半导体当谈判筹码，这对整个科技/AI板块的风险溢价是负面变量。持仓含义：管制收紧利好国产替代（设备、零部件、EDA、存储），同时压制出口导向与海外客户占比高的公司。",
+      "why_it_matters": "芯片三法案将成法，管制更紧，扰动风险偏好。",
       "importance": 3,
-      "source_name": "Tom's Hardware (Chips & GPU)",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
-      "published_at": "2026-12-28T13:28:14+00:00"
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_Technology",
+      "published_at": "2026-12-28T05:43:00+00:00"
     },
     {
       "id": "item-03",
       "category": "china_macro_fund",
       "category_label": "中国与基金",
       "tag": "国内政策",
-      "title": "FT：中国给基建投资加力进程「踩刹车」，增长更倚重出口",
-      "summary": "FT 报道中国基建投资明显放缓，而全球第二大经济体增长愈发依赖出口拉动。",
-      "detail": "FT 报道称，中国正在为基础设施投资的扩张脚步「踩刹车」，投资放缓的同时，这个全球第二大经济体在增长动力上愈发依赖出口。该素材仅提供标题与副标题层面的信息，未披露具体投资增速、分项数据或政策文件细节，因此不能据此推断降幅或财政额度变化。可确认的信号是方向性的：过去几年由地方专项债与基建项目形成的投资拉动正在减弱，增长结构向出口与制造端倾斜。同期国内还有关税税目调整、土地出让环节契税明确等年度常规政策发布。",
-      "ai_analysis": "这条对A股的意义不是利空基建，而是结构定调：如果投资端减速而出口承压（美方芯片法案、墨西哥组装替代都在削弱部分出口份额），那么2027年的需求端需要更依赖私人部门，尤其是科技制造与设备更新。对持有科技/AI/半导体基金的人，意味着「政策托底基建」的预期要下调，估值支撑更多来自产业订单与国产替代进度，而非总量刺激。",
-      "why_it_matters": "基建加力减弱+出口依赖加深，政策与需求的组合变了。",
-      "importance": 3,
-      "source_name": "Financial Times",
-      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-      "published_at": "2026-12-28T05:00:02+00:00"
+      "title": "中国81条AI法草案将审议：设统一监管与分级标准",
+      "summary": "81条草案拟统一规则、设监管机构、对国内外AI分级设安全标准，预计明年通过。",
+      "detail": "中国最高立法机构将审议一份共81条的AI法草案，目标是整合现行分散规则、设立统一监管机构，并对国内与国外的AI产品设定分级安全标准。草案同时提出“国际合作”，相关护栏自2017年起就在持续酝酿，被视为中国首部AI领域基础性立法，预计明年通过。若最终通过，中国把监管重心放在模型与应用的合规分级上，与美国以出口管制、算力审查为主的路径形成明显分工。",
+      "ai_analysis": "美国管硬件、中国管应用与模型，这是两条并行的合规化路线。草案核心不是“限制”而是“立机构、定分级、留国际接口”：把监管从部门文件升级为法律，意味着AI合规成本常态化，头部大厂受益、小作坊出清。对A股科技/AI基金，安全、评测、内容审核与国产算力配套是明确的政策受益方向；风险是部分应用层被分级标准卡住商业化节奏。",
+      "why_it_matters": "中国AI立法明年落地，安全与合规成受益方向。",
+      "importance": 2,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+      "published_at": "2026-12-28T18:00:00+00:00"
     },
     {
       "id": "item-04",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "CEO发言",
-      "title": "纳德拉警告 AI 支出狂热，主张给 AI agent 装「紧急刹车」",
-      "summary": "微软CEO直指AI支出狂热风险，并提出应为agent设置紧急制动，同时质疑AI是否真会帮到人。",
-      "detail": "据 Yahoo Finance、24/7 Wall St. 与 Quartz 的标题级报道：微软 CEO 萨提亚·纳德拉就当前 AI 支出狂潮发出警告，并提出应为 AI agent 设置一套「紧急刹车」机制；他同时公开质疑 AI 是否真的会对人类有帮助。素材只给出标题层面信息，未包含讲话的具体场合、原文引语与所指的支出规模，需以原报道或官方纪要复核。不过方向清楚：全球最大的 AI 基础设施买家之一开始强调控制节奏、可控性与收益验证。",
-      "ai_analysis": "AI 资本开支周期的主要买家开始提示「过度」时，这不能当作客套话。纳德拉的「紧急刹车」论，实际是把可解释性与关闭开关写进 agent 治理，对工具生态是负面约束，但对商业化是必要一步——毕竟没人愿意为不可控 agent 付订阅费。对A股算力链，这是中期需求预期的边际降温信号；对AI应用公司，有能力做审计和权限管控的会拿到溢价。",
-      "why_it_matters": "最大算力买家之一开始谈「刹车」，支出预期和治理要求同步变了。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "供应链合规",
+      "title": "报道称基纳汉团伙贿赂英伟达高管，换取AI芯片入中东链",
+      "summary": "报道指受美制裁的爱尔兰基纳汉团伙贿赂英伟达高级员工，换取芯片进入中东供应链。",
+      "detail": "Tom's Hardware 报道，被美国制裁的爱尔兰“基纳汉”（Kinahan）犯罪团伙涉嫌贿赂英伟达一名高级员工，以换取该公司的AI芯片进入中东供应链。报道提及约10万美元现金、额外好处以及“中间人”角色。该报道属于外界指称，英伟达方面未在素材中给出回应。此事与此前新加坡 Megaspeed 被控非法转运约1.62亿美元英伟达服务器案并列，指向同一类问题：管制之下，芯片流向的漏洞集中在渠道与人员环节。",
+      "ai_analysis": "芯片走私已非孤例：从转运服务器到犯罪网络渗透供应链，打击重点正从出口端转向渠道端与人事合规。对英伟达是审计与声誉成本，也意味着更严的销售追踪要求；对市场，它印证先进算力在管制下存在黑市溢价——这是国产替代需求的政策侧注脚，但更可能的结果是美方加严“渠道合规”，而非放松任何清单。",
+      "why_it_matters": "渠道与走私成管制新焦点，先进算力黑市溢价仍在。",
       "importance": 2,
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQU5NZEFPRVgxZGVuLXkzQS1CT0dTWU1KTHAxQWV5OGdPbVlCQUhuSjl3WnBNX0swVkNheXZRQ0gycllaSGJSNTB1WnhSbEVaUHVydG01UUU3Y0k3OFhtTW03N3JVY0VnM3pHa0tDblFwUVlaMS04aEdtYUpwa3VBNi1kVDRraUZpTVhDcmtfcTExWk5rRVZuTHhQc0N3eGdDbFVuRXh2RWxrOEEtWmpkdENXXzdlYmdwUUFYNm8yNXlZajBaQ2IzVEg0QVpMajE1RUhzOQ?oc=5",
-      "published_at": "2026-12-28T13:10:36+00:00"
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "published_at": "2026-12-28T17:35:00+00:00"
     },
     {
       "id": "item-05",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "定价调整",
-      "title": "1月1日起 Gemini Flash 价格翻倍，Copilot 点数上涨 25%",
-      "summary": "据 FourWeekMBA 汇总，1月1日起 Gemini Flash 价格翻倍、Copilot 点数上调25%。",
-      "detail": "据 FourWeekMBA 汇总，自 1 月 1 日起，Gemini Flash 的价格将翻倍，Copilot 的点数（credits）将上涨 25%。该素材仅给出标题级信息，未附带官方定价页原文，因而具体档位、适用版本（输入/输出、缓存、批量折扣）以及是否区分企业与个人订阅，均需以官方公告复核。方向上，这是两大平台在同一时点同步上调使用成本。此前公开信息里，大厂长期以免费额度与低价拉新，本次若被官方确认，则标志「价格战补贴期」进入结束阶段。",
-      "ai_analysis": "这是本期对个人用户最实用的一条：如果你在跑批量任务、写自动化脚本或做小型 agent，1月1日前后成本结构会变，必须提前做一次用量盘点与模型路由（把非关键任务切到更便宜的模型）。对行业而言，涨价意味着推理侧开始收回成本，利好能自建推理栈的公司，利空纯靠外部 API 的薄利应用；但要警惕——单靠一则聚合媒体标题就推断全线提价，仍属过早，需等官方页确认。",
-      "why_it_matters": "补贴换用户阶段或告一段落，个人工具成本要在1月1日前后重新核算。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "金融视角",
+      "title": "WSJ：2026年黄金多数时候与标普500同跌，更像股票",
+      "summary": "WSJ 指出，自9月起黄金多数时候与标普500同向下跌，避险属性明显失灵。",
+      "detail": "WSJ 市场专栏指出，2026年是“怪异”的一年：自今年9月以来，黄金多数时候与标普500指数同向下跌，走势更像股票而非传统避险资产。同期市场同时存在“AI泡沫”与“黄金泡沫”两种讨论，另有年度回顾文章把“识别AI泡沫、识别黄金泡沫、买入美元”列为2026年做对的三个判断。文章的核心观察是资产间相关性变化，而非单一品种的涨跌。",
+      "ai_analysis": "相关性变了，组合就得变。黄金与美股同跌说明在流动性冲击中避险资产会一并被卖出，黄金ETF化、交易化削弱了它的对冲属性。对基金持有者的真实含义：不要把黄金当成股票仓位的无条件保险；年末成交薄，这种同向下跌更容易被放大，别用“避险”合理化追高。",
+      "why_it_matters": "避险资产避险属性失灵，别拿黄金当股票仓位的保险。",
       "importance": 2,
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZnh5WjM0QmJmemlsYW5OenFXT3pwNTRiT3ZYVHp5OGFXemZ4Mmkza0tCRENzemNEVGpMT1QzQlFobi1LdWt1VHdFMTBSbU9iM1VFNWp2UXctVll5WWFxT1BueC0ybUY0LTZKRGw1SGhPZWEyMXExZGlIcDBtSmZfR0hkR1ZyZ0lfRDhLMVFhS0FsNlVz?oc=5",
-      "published_at": "2026-12-28T08:57:11+00:00"
+      "source_name": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
+      "published_at": "2026-12-28T17:23:00+00:00"
     },
     {
       "id": "item-06",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "半导体催化",
-      "title": "SK海力士 HBM4E 提前量产，抢在三星三月目标前",
-      "summary": "SK海力士已启动 8颗DRAM堆叠的 32GB HBM4E 量产，比三星据报的3月目标提前数月。",
-      "detail": "据 Tom's Hardware 报道，SK海力士已开始量产其 8 层堆叠、单堆栈 32GB 的 HBM4E 显存，进度快于三星据报的 3 月目标，提前了数月。报道指出，该 32GB 堆叠采用 8 颗 DRAM die、而非 12 颗的方案，在 AI 芯片厂商争抢高带宽内存供给的背景下，用更少die实现单堆栈容量以提升产出效率。这一进度意味着高带宽内存的供给竞赛仍在加速，HBM4E 的客户验证与议价节奏将成为下一阶段的观察点。",
-      "ai_analysis": "存储是当前 AI 算力链上议价能力最强、也最容易被忽略的环节。海力士提前量产，短期巩固它在新一代 HBM 上的定价权，对三星是进度压力，对下游 GPU/ASIC 客户意味着明年供给边际改善、但成本难降。对A股映射，国产存储与先进封装、设备零部件是结构性受益方向；风险在于 HBM 周期一旦从抢供给切换到去库存，价格弹性会双向放大。",
-      "why_it_matters": "HBM 供给竞赛加速，存储环节议价能力继续上移。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "就业结构",
+      "title": "WSJ：AI就业效应明朗，资深员工赢、入门岗位输",
+      "summary": "WSJ：AI 让资深员工受益、初级岗位受损，2027年这一分化会更明显。",
+      "detail": "WSJ Tech 指出，AI 对就业市场的影响正在变得清晰：资深员工正在受益，初级岗位的年轻员工正在受损。文章梳理了过去一段时间的观察证据，并对2027年作出预判——企业用AI压缩的主要是流程标准化、可拆解的入门工作，而经验、判断与人际协调仍稀缺。报道同时也讨论了这一变化对薪酬结构、招聘与培训体系的连带影响。",
+      "ai_analysis": "这是AI最确定也最难量化的宏观后果：入门岗位消失快于新岗位创造。对企业成本曲线是好事，对总需求是坏事——年轻人薪酬与消费被压缩，最终反噬面向消费者的AI应用市场。对A股而言，受益方是效率工具与软件，受损方是依赖低人力成本红利的行业；2027年“就业优先”会成为新的政策与估值变量。",
+      "why_it_matters": "AI先吃掉入门岗，2027年就业将成为政策变量。",
       "importance": 2,
-      "source_name": "Tom's Hardware (Chips & GPU)",
-      "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
-      "published_at": "2026-12-28T13:10:00+00:00"
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?mod=rss_Technology",
+      "published_at": "2026-12-28T19:05:00+00:00"
     },
     {
       "id": "item-07",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "美股映射",
-      "title": "美股期指因古巴空袭走弱，特朗普不否决芯片法案压半导体股",
-      "summary": "WSJ市场直播：空袭古巴后股指期货下跌，特朗普放任芯片法案成法对半导体股形成压力。",
-      "detail": "WSJ 市场直播（12月28日）显示：在美军对古巴发动空袭后，美股股指期货走低；同时，特朗普决定不否决国会通过的芯片出口管制法案（即出口管制现代化法案）这一做法，对半导体股形成压力。WSJ 另一篇报道补充，特朗普对该法案的公开批评让中美与美台关系的预期同时变得不稳。该素材为直播标题级信息，未给出具体指数跌幅、个股名单与成交量数据，因此不能据此量化市场反应，但方向一致：地缘风险与政策不确定性同日抬高。",
-      "ai_analysis": "这两条线索合起来才是关键：市场在给「地缘风险」与「管制不确定性」同时加折价，半导体是两类风险的交叉点（所以在美股被先卖出）。对持有A股科技/AI/半导体基金的读者，美股半导体走弱通常通过情绪和估值传导，而国产替代逻辑反而被强化——这是分化行情，并非单边利空。但别把这种分化理解成必然追涨的理由，因为它往往伴随风险偏好下降和成交量萎缩。",
-      "why_it_matters": "地缘+管制双重折价打到半导体，A股映射是分化而非单边。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "古巴宣布与美国断交，进入全面战备并称将军事回应",
+      "summary": "美军对哈瓦那设施“精确打击”后，古巴宣布断交、全面战备，多国谴责。",
+      "detail": "据 BBC 中文，特朗普称美军在其指示下对古巴哈瓦那设施发动“精确打击”，摧毁对方“数量相当庞大”的武器；古巴随即宣布与美国断绝外交关系。此前特朗普给古巴一个“短暂的”谈判窗口，并称若不谈将下令进一步军事行动。据中新网，古巴武装力量已进入全面战备并宣布将予军事回应。来自法国、墨西哥、巴西等国的国际谴责迅速出现（空袭本身详见前一期晨报）。",
+      "ai_analysis": "断交意味着冲突从一次性打击转为持续对抗，加勒比海不再是一次性新闻。市场传导路径是能源与航运风险溢价，以及美国同时开辟第二战场的政治成本。周一美股与半导体的走弱已计入这部分情绪，但要注意：这类地缘冲击对A股科技基本面通常只作用于情绪层，除非进一步传导至油价与美债。",
+      "why_it_matters": "古巴断交，冲突从一次性打击变为持续对抗。",
       "importance": 2,
-      "source_name": "WSJ Markets",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
-      "published_at": "2026-12-28T09:45:58+00:00"
+      "source_name": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T14:43:16+00:00"
     },
     {
       "id": "item-08",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "中美军事",
-      "title": "WSJ：在把机器人送上战场这场竞赛里，中国领先美国",
-      "summary": "WSJ指出中国正把广泛的机器人应用经验转为军事优势，美国在战场机器人竞赛中落后。",
-      "detail": "WSJ 报道称，在「将机器人投入战场」这场竞赛中，中国相对美国已占据优势：中国正把在众多民用与工业场景中积累的机器人应用经验，用于各类军用实验。该素材为标题与摘要层面信息，未提供具体型号、部署数量或对比指标。同期有相关信号：另有报道称台湾因担忧可支援北斗卫星导航系统，拆除了全部 47 座 GEODNET 屋顶卫星天线，这些站点分布于约 70 处军事基地 20 公里范围内。",
-      "ai_analysis": "机器人的军事化是 2027 年最容易被低估的产业变量：它把民用供应链（电机、减速器、视觉、电池、边缘算力）直接搬到军用场景，从而反过来放大民用订单。对中国而言，这是「制造密度」优势的延伸；对美国而言是成本与产能焦虑。对A股，这条不改变短期估值，但强化了机器人零部件与人形机器人链的中期叙事——代价是这类标的会显著受到地缘消息的情绪影响。",
-      "why_it_matters": "机器人军事化把民用供应链变成军工刚性需求，中期叙事被强化。",
-      "importance": 2,
+      "tag": "半导体映射",
+      "title": "WSJ：模拟芯片可分享AI红利，波动更小",
+      "summary": "WSJ：汽车、医疗、手机的模拟芯片需求快增，可作为波动更小的AI敞口。",
+      "detail": "WSJ Tech 文章指出，汽车、医疗器械与智能手机中“传统模拟芯片”的用量正在快速增长，并认为这类标的可以让人分享AI红利，同时承担相对更小的风险。文章的逻辑是：AI叙事高度集中于算力与存储，而模拟、电源与工业芯片的需求来自终端设备的电源管理、传感与信号链，其周期与算力资本开支并不同步。",
+      "ai_analysis": "“避开最拥挤的AI交易”这条思路本身有价值：模拟与电源链条受汽车、医疗、手机驱动，波动更低，但上限也低。映射到A股，模拟/电源管理同属国产替代与周期复苏双逻辑。风险在于：所谓“低风险”是相对估值拥挤度，而非相对业绩——库存与价格周期仍在，别把防御性定位当成长股。",
+      "why_it_matters": "模拟芯片是AI之外的周期线，低波动不等于低风险。",
+      "importance": 1,
       "source_name": "WSJ Tech",
-      "url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?mod=rss_Technology",
-      "published_at": "2026-12-28T03:00:00+00:00"
+      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_Technology",
+      "published_at": "2026-12-28T10:30:00+00:00"
     },
     {
       "id": "item-09",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "国产AI",
-      "title": "图灵量子发布 QuSlim 1.0，称 GLM-5.3 压缩后推理成本降约20%",
-      "summary": "QuSlim 1.0 用量子优化做模型压缩，7530亿参数 GLM-5.3 压缩24.38%，百万 Token GPU 成本降约20%。",
-      "detail": "图灵量子正式发布量子增强大模型压缩软件 QuSlim 1.0，将量子优化与量子机器学习方法引入模型压缩，通过模型结构优化、能力恢复与多卡推理优化，降低部署资源需求、提升现有 GPU 利用率。测试结果显示，约 7530 亿参数的开源模型 GLM-5.3 经压缩后参数量减少约 1836 亿、降幅 24.38%；在 8 并发长输入测试中，按相同 GPU 资源、小时单价与实测吞吐量估算，每生成 100 万 Token 的 GPU 成本降低约 20%。QuSlim 1.0 现已面向企业开放模型测试预约。",
-      "ai_analysis": "先降预期：这是厂商自测数据，尚缺第三方复现与「能力恢复」后的精度细节，「量子」在其中的实际增益也可能被营销放大。但方向有意义——推理成本是国产大模型商业化的真正瓶颈，单位算力更省对应用侧是直接利好，对算力租赁与「堆卡需求」叙事则偏中性甚至略负。对A股映射：利好有真实调用量的应用与模型公司，不利于纯算力概念的稀缺性溢价。",
-      "why_it_matters": "推理成本再降两成，应用侧受益、堆卡叙事被稀释。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "中东局势",
+      "title": "伊朗拒绝万斯与贝森特来信，回绝直接谈判",
+      "summary": "万斯与贝森特致信寻求谈判以打破数月僵局，被伊朗回绝，美国双线吃紧。",
+      "detail": "WSJ 报道，伊朗拒绝了美方新的直接谈判提议。副总统万斯与财政部长贝森特致信伊方，试图打破围绕战争持续数月的僵局，但信件未换来回应。背景是美国同时在古巴采取军事行动并对伊朗维持压力，两条战线的外交同时吃紧；相关冲突在今年早些时候已经爆发，此后谈判一直没有真正开始。",
+      "ai_analysis": "伊朗拒谈，等于让美国同时压着西半球与中东两条线。这对油价、航运与美元是风险溢价，对成长股是折现率扰动。对A股科技仓位的意义是间接的：杀伤力来自美债利率与风险偏好，而非中东本身；但若油价上行叠加通胀预期，2027年的政策空间会先被压缩。",
+      "why_it_matters": "伊朗拒谈，美国双线吃紧，油价与利率风险抬头。",
       "importance": 1,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/048/766.htm",
-      "published_at": "2026-12-28T12:47:34+00:00"
+      "source_name": "WSJ World",
+      "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db?mod=rss_worldnews",
+      "published_at": "2026-12-28T17:03:00+00:00"
     },
     {
       "id": "item-10",
       "category": "ai_github",
       "category_label": "AI与开源",
-      "tag": "供应链",
-      "title": "墨西哥 AI 服务器出口首次超过汽车，对美出货激增逾30%",
-      "summary": "AI服务器成为墨西哥新出口主力，瓜达拉哈拉成为英特尔、美光等设计验证厂投资热点。",
-      "detail": "据 Tom's Hardware 报道，墨西哥的 AI 服务器出口首次超过汽车，对美出货增幅超过 30%、创历史新高；墨西哥正加倍押注服务器组装。西部的瓜达拉哈拉正成为外国投资热点，英特尔、美光等公司在此建设设计与验证类工厂。这反映出北美 AI 资本开支的地理重构：组装、验证环节向美墨边境带集中，接近美国客户与关税优惠区域。",
-      "ai_analysis": "这条容易被当作普通行业数据，但它实际是关税政策的二阶效应，不能只当普通行业数据看：服务器组装与部分零部件配套正在被北美贸易区虹吸，意味着中国厂商在机箱、电源、散热、PCB 等中低价值环节的出口份额会被逐步替代。对国内链而言，真正的护城河只剩下高功率与高速信号互联等难替代的高价值环节，例如电源、先进的 PCB 与散热模组。这是慢变量，却比每月情绪更值得跟踪。",
-      "why_it_matters": "服务器组装向南美转移，低价值环节的出口替代在进行中。",
+      "tag": "安全前沿",
+      "title": "OpenSSH 10.7：为AI挖洞时代提速发布，默认升至P-384",
+      "summary": "OpenSSH 提高发布频率应对AI发现的bug，因P-256弱点默认改用P-384并加后量子签名。",
+      "detail": "Solidot 消息，OpenSSH 10.7 发布。开发者表示，在 AI 辅助发现 bug 的时代将提高发布频率，让用户更快获得安全更新；并欢迎上报由AI发现的漏洞，前提是经过人工筛选、分析并用测试用例验证，最好附带修复建议。技术变更方面：因椭圆曲线 P-256 近期被报告存在弱点，生成新密钥的默认类型改为 NIST P-384，并新增对后量子复合签名 ML-DSA-87 / ECDSA NIST 等的支持。",
+      "ai_analysis": "AI 加速漏洞发现，直接改变了安全基础设施的节奏：过去几年一次的大版本，如今要为跟上AI挖出的bug提速。P-256 被降级默认、并引入后量子复合签名，是密码迁移的真实脚步。对A股密码与网络安全板块，后量子（PQC）迁移会在中长期形成算法与产品替换需求；短期情绪意义大于订单意义。",
+      "why_it_matters": "AI时代漏洞加速，安全基础设施被迫提速发布。",
       "importance": 1,
-      "source_name": "Tom's Hardware (Chips & GPU)",
-      "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly",
-      "published_at": "2026-12-28T12:30:00+00:00"
+      "source_name": "Solidot 奇客科技",
+      "url": "https://www.solidot.org/story?sid=86280",
+      "published_at": "2026-12-28T15:54:00+00:00"
     }
   ],
   "github_hot": [
     {
       "repo": "Panniantong/Agent-Reach",
-      "pitch": "一个 CLI 让 agent 零 API 费读 Twitter/Reddit/YouTube/GitHub/B站/小红书",
-      "ai_take": "火在「免API费+覆盖中文平台」；但抓取合规与反爬稳定性是长期隐患，适合自建试验别依赖生产。",
+      "pitch": "一个CLI让AI agent免API费读取推特、Reddit、YouTube、GitHub、B站与小红书。",
+      "ai_take": "火在“零API费＋覆盖中文平台”，适合个人做信息抓取；账号风控与合规是代价，商用别裸奔。",
       "language": "Python",
       "stars_today": "+2,228",
       "url": "https://github.com/Panniantong/Agent-Reach"
     },
     {
+      "repo": "Thysrael/Horizon",
+      "pitch": "用AI搭个人新闻雷达，主打降噪提纯，信噪比由自己定义。",
+      "ai_take": "“少噪音多信号”踩中真痛点，且中文语境友好；项目仍早期，先观望加自建。",
+      "language": "Python",
+      "stars_today": "+1,851",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
       "repo": "opendatalab/MinerU",
-      "pitch": "把复杂 PDF/Office 文档转成 LLM 可直接用的 Markdown/JSON",
-      "ai_take": "文档 RAG 的基础工程，国内团队维护活跃；做研报/知识库流水线值得直接上手，好过自写解析器。",
+      "pitch": "把PDF、Office等复杂文档转成LLM可用的markdown/JSON。",
+      "ai_take": "PDF解析是RAG最大坑，该库中文文档积累厚；开发者可直接引，省掉自研弯路。",
       "language": "Python",
       "stars_today": "+1,076",
       "url": "https://github.com/opendatalab/MinerU"
-    },
-    {
-      "repo": "thisnick/agent-wechat",
-      "pitch": "面向桌面、CLI、API 与 AI agent 的开源微信客户端替代",
-      "ai_take": "需求真实但封号与协议风险极高，只能用测试号小规模试验，绝不绑定主账号。",
-      "language": "Rust",
-      "stars_today": "+1,183",
-      "url": "https://github.com/thisnick/agent-wechat"
     }
   ],
   "bigtech_watch": [
     {
       "company": "Google",
       "kind": "优惠/额度",
-      "title": "Antigravity 假日加量：Gemini 额度变多，重置日不变",
-      "detail": "Digg 报道：Google 在 Antigravity 送出假日礼包，Gemini 用量额度提升，但重置日期不变，属临时加量并非永久提额。",
-      "ai_take": "这只是短期临时加量机会，不要因此改变工具选型；也说明大厂开始用额度做用户运营。",
+      "title": "Antigravity假期加送Gemini额度，重置日不变",
+      "detail": "据 Digg 报道，Google 的 Antigravity 在假期期间给出更多 Gemini 额度，但额度重置日期维持原样——加量不加周期，属假期促销式让利。",
+      "ai_take": "是获客与卡位，不是长期降价；重度用户可薅，别据此改长期工作流。",
       "source_name": "AI优惠政策/定价/额度变动",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxdWVZbklSX2R6YnU3YTZubjNQSU0xdjJVNzl1ZWVwZUViYVdNRUdBUkxKVTA1NEpZOE9WdWg1NWJoR0tr?oc=5"
     },
     {
       "company": "Google",
       "kind": "模型/产品",
-      "title": "继 OpenAI、Anthropic 后，Google 开始封禁 Gemini 做破解加密",
-      "detail": "Yahoo Finance 与 The Next Web 报道：Google 开始限制 Gemini 用于加密破解（encryption-breaking）相关工作，与 OpenAI、Anthropic 的收紧同步。",
-      "ai_take": "前沿模型统一收紧攻击性安全能力，红队/安全研究者可用性下降，护栏本身成了竞争维度。",
+      "title": "Gemini禁止协助破解常用加密",
+      "detail": "据 The Next Web，Google 明确限制 Gemini 协助破解广泛使用的加密，在 OpenAI 与 Anthropic 之后成为第三家设限的大厂，护栏向密码学这类高能力场景收紧。",
+      "ai_take": "能力边界被主动上锁，说明强模型正被安全与法规重新定价；敏感研究要靠本地模型。",
       "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzJtQWRMV2ZwTnplQm9FbFFLemVTUEZqOENmU2NDRl93UEh4YmxpMGt1b3U4QTZBanE3Skp3dEl4VHZUWFNHU0xRdGxqNlVFTTdGZGF0SDFiMVFsYXBCd0JIaE05TENHOE5sYVoyTEFWaEFaUE95TlEwNVVCZEpiRkVERjluTFNYWXpDTzNsZUhGYzVLVzlBY2FiWXVmdjdlS1E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGNmei1qdFJtQ05zUk5XRWswYTV1ZlRKX3ppSlE1RklHaVlUV3ZNVmN0SHhLQ3A0NV94U2RGMDd0QTJpNnJRWjE2TDFrbzdsdk9PMzU5LVVPYmprYWNBcXd6R1JUYS10Yi1kdVF0VUh1dXlfRm1CVmpiMlJPSlhscQ?oc=5"
     },
     {
-      "company": "Google",
-      "kind": "优惠/额度",
-      "title": "Pixel 10 不再走高端定价，Gemini 手机更便宜",
-      "detail": "Gizmodo 称 Pixel 10 价格下调，不再是高端定价机型，被视为搭载 Gemini 的高性价比选择。",
-      "ai_take": "硬件降价换 AI 入口，本质是补贴换装机量，终端侧 AI 进入抢用户阶段。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPREdyRF9PTThHbWdXcFUtTTlDeHN3MUtZZEpqbk1rYWhZTHBfY1hLVk9OX2hJS0tTeWF1cTk4MG5hM3hPUTB3WGlmOVlDb2tWakF4Y3RSbGo3Z0kxN0d2Q3BqbndRdmRudzJiQjM1TVhQS3ByVHpHNlU4QkRPLXdjRGtFUGpCeW1OSGw5WnhKNDV0cHBicl9MeGhiRHJmUDA0VkE2aWtfS0lHTWE1OFR0SGZnektoMzBXQVZQZGJnWFlkVm1Ka21RdUJfMUtCdE1XS1RBdkNTZlJ6Si14?oc=5"
-    },
-    {
-      "company": "OpenAI",
-      "kind": "模型/产品",
-      "title": "OpenAI 放出「Animating worlds」动画创作预览",
-      "detail": "OpenAI 官方发布更深入的预览，展示艺术家如何用 AI 创作并迭代「完全可编辑」的动画。",
-      "ai_take": "重点在「可编辑」而非画质：可编辑才进得了生产流程，动画/视频岗位要开始算替代成本。",
-      "source_name": "OpenAI News",
-      "url": "https://openai.com/index/animating-worlds"
+      "company": "Microsoft",
+      "kind": "CEO发言",
+      "title": "纳德拉：AI时代或像文艺复兴，天才与瘟疫并存",
+      "detail": "据 Fortune 报道，纳德拉称AI时代可能更像文艺复兴：创造力爆发的同时也伴随瘟疫与血腥战争，延续他近期对AI回报是否普惠与支出狂热的公开质疑。",
+      "ai_take": "大厂CEO亲自下调预期，泡沫论从分析师升到公司口径；对AI叙事是中期降温信号。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDkzOF9QenV2N1lTY1hzS3ZqOEFBLTRVVndMWTViRzIyeldQMVlIVXdvUkJXRVphMVY5T29Ja3A2TXlFbWM1QU5RRDZVTDZrUEdKZDJiU3lXNjZaUHlpRnpaTzBlRzktaFlhYmtEamxYUEltLW1xM2c1Y3NLdW9fbTdId0VrNmlwb0l3UzhSUXRvRGpLWnJmNVpRSnF1VHpJVVhtODlmSEpLcllkelpVLW45TXhzVW1SZ3lheXlGYlA1MXc?oc=5"
     }
   ],
   "deep_note": {
-    "title": "美国芯片法案真正的卡口：存量设备的维护禁令（Match Act）",
-    "takeaway": "外界盯着「禁售新光刻机」，但 SCMP 指出更少被注意的维护条款直接针对现有设备，威胁更为即时：零部件、工程师与软件支持一旦断供，稼动率立刻受损。维护规则是《出口管制现代化法案2026》支柱之一 Match Act 的核心，这也是中国晶圆厂与全球设备商同时紧张的原因，也解释了为何特朗普虽称该法案可能带来「第三次世界大战」，仍让其生效——真正的反制点在服务，而非出口清单。",
-    "source_name": "SCMP Tech & Chips",
-    "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+    "title": "WSJ复盘：2026年做对的三个判断是“识别AI泡沫、识别黄金泡沫、买美元”",
+    "takeaway": "这篇年度复盘的反共识点在于：泡沫不只在AI，黄金也在被炒作，真正强势的是美元。对2027年的隐含提示是——当避险资产与风险资产同向波动，组合的真正风险来自相关性，而非某类资产的绝对估值。",
+    "source_name": "WSJ Markets",
+    "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main"
   }
 }
