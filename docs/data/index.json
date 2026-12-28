@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-28 09:35",
-  "count": 44,
+  "updated_at_bj": "2026-12-28 21:39",
+  "count": 45,
   "editions": [
+    {
+      "edition_id": "2026-12-28-evening",
+      "date": "2026-12-28",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "美军空袭哈瓦那；英伟达芯片走私被诉，管制与AI定价同步收紧",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-28 21:37",
+      "file": "data/2026-12-28-evening.json"
+    },
     {
       "edition_id": "2026-12-28-morning",
       "date": "2026-12-28",

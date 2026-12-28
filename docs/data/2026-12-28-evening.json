@@ -1,0 +1,607 @@
+{
+  "edition_id": "2026-12-28-evening",
+  "date": "2026-12-28",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "display_time": "20:00",
+  "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-28 21:37",
+  "generated_at_utc": "2026-12-28T13:39:14.552995+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 15425,
+      "completion_tokens": 14478,
+      "total_tokens": 29903,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9252,
+        "safety_tokens": 61
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 15169
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 36,
+    "total_items": 230
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 0,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 18,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 3,
+      "error": null
+    }
+  ],
+  "headline": "美军空袭哈瓦那；英伟达芯片走私被诉，管制与AI定价同步收紧",
+  "tldr": [
+    "特朗普下令对哈瓦那发动「精准打击」，中俄斥违反国际法，共和党内亦有反对声，地缘风险溢价重新定价。",
+    "新加坡起诉 Megaspeed 涉走私约 1.62 亿美元英伟达 AI 服务器，芯片管制从「卖不卖」进入「执法追责」。",
+    "纳德拉警告 AI 支出狂热并要求给 agent 装「紧急刹车」，同时 Gemini Flash 与 Copilot 点数将于 1 月 1 日提价。"
+  ],
+  "ai_overview": "本时段的主线是「成本与合规两端同时收紧」，并非叙事升温。管制端，新机禁售已是旧闻，SCMP 点出的存量设备维护禁令才是即时杀伤；执法端，新加坡对 Megaspeed 下手，把芯片走私从美国国内调查推到第三国司法追责，英伟达的中国渠道合规成本上升。大厂端，纳德拉公开质疑 AI 支出狂热并要求给 agent 设「紧急刹车」，与 Gemini Flash 翻倍、Copilot 点数+25% 出现在同一时点，意味着补贴换用户的阶段正在收尾。市场容易忽略的是：HBM4E 提前量产说明供给竞赛仍在加码，而需求侧已开始算回报账，2027 年算力链的分化会从「谁有卡」转向「谁能收得到钱」。",
+  "fund_radar": {
+    "stance": "偏谨慎",
+    "summary": "古巴空袭叠加特朗普不否决芯片法案，美股期指走弱、半导体股承压，外部风险溢价抬升。管制重心从新机出口转向存量设备维护，国产替代逻辑继续强化，但国内晶圆厂的合规与稼动率成本同时上升。大厂侧出现「支出审慎+提价」组合，提示算力需求端开始算回报账，估值对免费额度与补贴的敏感度要提高。",
+    "watch_points": [
+      "1月1日 Gemini Flash 涨价与 Copilot 点数上调是否扩散为行业性提价",
+      "芯片法案维护禁令（Match Act）执行细则与国内晶圆厂设备稼动率",
+      "SK海力士 HBM4E 提前量产对存储价格与国产存储链的映射"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "特朗普下令对古巴发动「精准打击」，哈瓦那港口设施被毁",
+      "summary": "美军战机摧毁古巴四处涉攻击无人机设施，包括哈瓦那港军事设施与海军船厂；古巴称「完全无理」，中俄谴责。",
+      "detail": "特朗普在 Truth Social 发帖称，美军战机摧毁了古巴境内四处疑似存放攻击型无人机的设施，其中包括哈瓦那港的军事设施与海军船厂，目标是「消除其进攻性无人机与导弹项目」。古巴总统迪亚斯-卡内尔将其定性为「有限但完全无理的攻击」，称古巴防御已就绪、将采取一切合法措施自卫，但强调希望「避免军事升级」。中国与俄罗斯均谴责此举违反国际法并承诺支持哈瓦那。美国国内反应分裂：多位古巴裔政客称其为国家安全成功，部分共和党人则批评行动不必要且未经授权。FT 将其形容为一场赌博——哈瓦那究竟是报复还是硬扛。",
+      "ai_analysis": "这是一次「有限但跨线」的升级：打的是无人机与船厂，撬动的是美国后院的地缘筹码，且把中俄正式拉进表态序列。对市场而言，短期影响主要是风险溢价与能源预期，而非直接冲击 A股科技链；中期看，若美国同时在西半球动武、在台海放话芯片法案，全球资金的「地缘折价」会系统性抬升。这是中长期趋势的开端，并非纯噪音。",
+      "why_it_matters": "美国在西半球动武，全球风险溢价与中俄站位同时上台阶。",
+      "importance": 3,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+      "published_at": "2026-12-28T09:03:20+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "芯片走私",
+      "title": "新加坡起诉 Megaspeed，涉走私 1.62 亿美元英伟达 AI 服务器",
+      "summary": "新加坡周一起诉前英伟达客户 Megaspeed，涉共谋欺诈采购并转移 576 台含英伟达芯片的 AI 服务器。",
+      "detail": "Megaspeed International 周一在新加坡被起诉，指控其共谋以欺诈方式采购并转移 576 台含英伟达芯片的 AI 服务器，价值约 1.6184 亿美元。该公司是英伟达前客户，处于美国相关调查中心；BBC 指出，除涉嫌芯片走私外，一名前高层与黄仁勋的私人关系也让公司受到额外审视。据 Tom's Hardware 报道，若罪名成立，罚款最高可达涉嫌欺诈所得的两倍。媒体同时提到，这起案件发生在美方持续收紧对华 AI 芯片流向审查的背景下。",
+      "ai_analysis": "关键变化在于执法方式：美国调查延伸到第三国司法追责，这意味着灰色转运通道的合规成本正在大幅上升，受影响的是英伟达在各区域的实际出货与渠道库存。对公司是声誉与订单双重压力，对行业是管制从「清单」变成「刑责」。对A股而言，海外先进算力获取难度再次上升，国产替代的紧迫性提高，但国内算力租赁与二手机价格可能被再度推高。",
+      "why_it_matters": "芯片管制从出口清单升级为第三国刑事追责，灰色通道被封堵。",
+      "importance": 3,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "published_at": "2026-12-28T13:28:14+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内政策",
+      "title": "FT：中国给基建投资加力进程「踩刹车」，增长更倚重出口",
+      "summary": "FT 报道中国基建投资明显放缓，而全球第二大经济体增长愈发依赖出口拉动。",
+      "detail": "FT 报道称，中国正在为基础设施投资的扩张脚步「踩刹车」，投资放缓的同时，这个全球第二大经济体在增长动力上愈发依赖出口。该素材仅提供标题与副标题层面的信息，未披露具体投资增速、分项数据或政策文件细节，因此不能据此推断降幅或财政额度变化。可确认的信号是方向性的：过去几年由地方专项债与基建项目形成的投资拉动正在减弱，增长结构向出口与制造端倾斜。同期国内还有关税税目调整、土地出让环节契税明确等年度常规政策发布。",
+      "ai_analysis": "这条对A股的意义不是利空基建，而是结构定调：如果投资端减速而出口承压（美方芯片法案、墨西哥组装替代都在削弱部分出口份额），那么2027年的需求端需要更依赖私人部门，尤其是科技制造与设备更新。对持有科技/AI/半导体基金的人，意味着「政策托底基建」的预期要下调，估值支撑更多来自产业订单与国产替代进度，而非总量刺激。",
+      "why_it_matters": "基建加力减弱+出口依赖加深，政策与需求的组合变了。",
+      "importance": 3,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "published_at": "2026-12-28T05:00:02+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "CEO发言",
+      "title": "纳德拉警告 AI 支出狂热，主张给 AI agent 装「紧急刹车」",
+      "summary": "微软CEO直指AI支出狂热风险，并提出应为agent设置紧急制动，同时质疑AI是否真会帮到人。",
+      "detail": "据 Yahoo Finance、24/7 Wall St. 与 Quartz 的标题级报道：微软 CEO 萨提亚·纳德拉就当前 AI 支出狂潮发出警告，并提出应为 AI agent 设置一套「紧急刹车」机制；他同时公开质疑 AI 是否真的会对人类有帮助。素材只给出标题层面信息，未包含讲话的具体场合、原文引语与所指的支出规模，需以原报道或官方纪要复核。不过方向清楚：全球最大的 AI 基础设施买家之一开始强调控制节奏、可控性与收益验证。",
+      "ai_analysis": "AI 资本开支周期的主要买家开始提示「过度」时，这不能当作客套话。纳德拉的「紧急刹车」论，实际是把可解释性与关闭开关写进 agent 治理，对工具生态是负面约束，但对商业化是必要一步——毕竟没人愿意为不可控 agent 付订阅费。对A股算力链，这是中期需求预期的边际降温信号；对AI应用公司，有能力做审计和权限管控的会拿到溢价。",
+      "why_it_matters": "最大算力买家之一开始谈「刹车」，支出预期和治理要求同步变了。",
+      "importance": 2,
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQU5NZEFPRVgxZGVuLXkzQS1CT0dTWU1KTHAxQWV5OGdPbVlCQUhuSjl3WnBNX0swVkNheXZRQ0gycllaSGJSNTB1WnhSbEVaUHVydG01UUU3Y0k3OFhtTW03N3JVY0VnM3pHa0tDblFwUVlaMS04aEdtYUpwa3VBNi1kVDRraUZpTVhDcmtfcTExWk5rRVZuTHhQc0N3eGdDbFVuRXh2RWxrOEEtWmpkdENXXzdlYmdwUUFYNm8yNXlZajBaQ2IzVEg0QVpMajE1RUhzOQ?oc=5",
+      "published_at": "2026-12-28T13:10:36+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "定价调整",
+      "title": "1月1日起 Gemini Flash 价格翻倍，Copilot 点数上涨 25%",
+      "summary": "据 FourWeekMBA 汇总，1月1日起 Gemini Flash 价格翻倍、Copilot 点数上调25%。",
+      "detail": "据 FourWeekMBA 汇总，自 1 月 1 日起，Gemini Flash 的价格将翻倍，Copilot 的点数（credits）将上涨 25%。该素材仅给出标题级信息，未附带官方定价页原文，因而具体档位、适用版本（输入/输出、缓存、批量折扣）以及是否区分企业与个人订阅，均需以官方公告复核。方向上，这是两大平台在同一时点同步上调使用成本。此前公开信息里，大厂长期以免费额度与低价拉新，本次若被官方确认，则标志「价格战补贴期」进入结束阶段。",
+      "ai_analysis": "这是本期对个人用户最实用的一条：如果你在跑批量任务、写自动化脚本或做小型 agent，1月1日前后成本结构会变，必须提前做一次用量盘点与模型路由（把非关键任务切到更便宜的模型）。对行业而言，涨价意味着推理侧开始收回成本，利好能自建推理栈的公司，利空纯靠外部 API 的薄利应用；但要警惕——单靠一则聚合媒体标题就推断全线提价，仍属过早，需等官方页确认。",
+      "why_it_matters": "补贴换用户阶段或告一段落，个人工具成本要在1月1日前后重新核算。",
+      "importance": 2,
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZnh5WjM0QmJmemlsYW5OenFXT3pwNTRiT3ZYVHp5OGFXemZ4Mmkza0tCRENzemNEVGpMT1QzQlFobi1LdWt1VHdFMTBSbU9iM1VFNWp2UXctVll5WWFxT1BueC0ybUY0LTZKRGw1SGhPZWEyMXExZGlIcDBtSmZfR0hkR1ZyZ0lfRDhLMVFhS0FsNlVz?oc=5",
+      "published_at": "2026-12-28T08:57:11+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "半导体催化",
+      "title": "SK海力士 HBM4E 提前量产，抢在三星三月目标前",
+      "summary": "SK海力士已启动 8颗DRAM堆叠的 32GB HBM4E 量产，比三星据报的3月目标提前数月。",
+      "detail": "据 Tom's Hardware 报道，SK海力士已开始量产其 8 层堆叠、单堆栈 32GB 的 HBM4E 显存，进度快于三星据报的 3 月目标，提前了数月。报道指出，该 32GB 堆叠采用 8 颗 DRAM die、而非 12 颗的方案，在 AI 芯片厂商争抢高带宽内存供给的背景下，用更少die实现单堆栈容量以提升产出效率。这一进度意味着高带宽内存的供给竞赛仍在加速，HBM4E 的客户验证与议价节奏将成为下一阶段的观察点。",
+      "ai_analysis": "存储是当前 AI 算力链上议价能力最强、也最容易被忽略的环节。海力士提前量产，短期巩固它在新一代 HBM 上的定价权，对三星是进度压力，对下游 GPU/ASIC 客户意味着明年供给边际改善、但成本难降。对A股映射，国产存储与先进封装、设备零部件是结构性受益方向；风险在于 HBM 周期一旦从抢供给切换到去库存，价格弹性会双向放大。",
+      "why_it_matters": "HBM 供给竞赛加速，存储环节议价能力继续上移。",
+      "importance": 2,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "published_at": "2026-12-28T13:10:00+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美股映射",
+      "title": "美股期指因古巴空袭走弱，特朗普不否决芯片法案压半导体股",
+      "summary": "WSJ市场直播：空袭古巴后股指期货下跌，特朗普放任芯片法案成法对半导体股形成压力。",
+      "detail": "WSJ 市场直播（12月28日）显示：在美军对古巴发动空袭后，美股股指期货走低；同时，特朗普决定不否决国会通过的芯片出口管制法案（即出口管制现代化法案）这一做法，对半导体股形成压力。WSJ 另一篇报道补充，特朗普对该法案的公开批评让中美与美台关系的预期同时变得不稳。该素材为直播标题级信息，未给出具体指数跌幅、个股名单与成交量数据，因此不能据此量化市场反应，但方向一致：地缘风险与政策不确定性同日抬高。",
+      "ai_analysis": "这两条线索合起来才是关键：市场在给「地缘风险」与「管制不确定性」同时加折价，半导体是两类风险的交叉点（所以在美股被先卖出）。对持有A股科技/AI/半导体基金的读者，美股半导体走弱通常通过情绪和估值传导，而国产替代逻辑反而被强化——这是分化行情，并非单边利空。但别把这种分化理解成必然追涨的理由，因为它往往伴随风险偏好下降和成交量萎缩。",
+      "why_it_matters": "地缘+管制双重折价打到半导体，A股映射是分化而非单边。",
+      "importance": 2,
+      "source_name": "WSJ Markets",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+      "published_at": "2026-12-28T09:45:58+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "中美军事",
+      "title": "WSJ：在把机器人送上战场这场竞赛里，中国领先美国",
+      "summary": "WSJ指出中国正把广泛的机器人应用经验转为军事优势，美国在战场机器人竞赛中落后。",
+      "detail": "WSJ 报道称，在「将机器人投入战场」这场竞赛中，中国相对美国已占据优势：中国正把在众多民用与工业场景中积累的机器人应用经验，用于各类军用实验。该素材为标题与摘要层面信息，未提供具体型号、部署数量或对比指标。同期有相关信号：另有报道称台湾因担忧可支援北斗卫星导航系统，拆除了全部 47 座 GEODNET 屋顶卫星天线，这些站点分布于约 70 处军事基地 20 公里范围内。",
+      "ai_analysis": "机器人的军事化是 2027 年最容易被低估的产业变量：它把民用供应链（电机、减速器、视觉、电池、边缘算力）直接搬到军用场景，从而反过来放大民用订单。对中国而言，这是「制造密度」优势的延伸；对美国而言是成本与产能焦虑。对A股，这条不改变短期估值，但强化了机器人零部件与人形机器人链的中期叙事——代价是这类标的会显著受到地缘消息的情绪影响。",
+      "why_it_matters": "机器人军事化把民用供应链变成军工刚性需求，中期叙事被强化。",
+      "importance": 2,
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?mod=rss_Technology",
+      "published_at": "2026-12-28T03:00:00+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国产AI",
+      "title": "图灵量子发布 QuSlim 1.0，称 GLM-5.3 压缩后推理成本降约20%",
+      "summary": "QuSlim 1.0 用量子优化做模型压缩，7530亿参数 GLM-5.3 压缩24.38%，百万 Token GPU 成本降约20%。",
+      "detail": "图灵量子正式发布量子增强大模型压缩软件 QuSlim 1.0，将量子优化与量子机器学习方法引入模型压缩，通过模型结构优化、能力恢复与多卡推理优化，降低部署资源需求、提升现有 GPU 利用率。测试结果显示，约 7530 亿参数的开源模型 GLM-5.3 经压缩后参数量减少约 1836 亿、降幅 24.38%；在 8 并发长输入测试中，按相同 GPU 资源、小时单价与实测吞吐量估算，每生成 100 万 Token 的 GPU 成本降低约 20%。QuSlim 1.0 现已面向企业开放模型测试预约。",
+      "ai_analysis": "先降预期：这是厂商自测数据，尚缺第三方复现与「能力恢复」后的精度细节，「量子」在其中的实际增益也可能被营销放大。但方向有意义——推理成本是国产大模型商业化的真正瓶颈，单位算力更省对应用侧是直接利好，对算力租赁与「堆卡需求」叙事则偏中性甚至略负。对A股映射：利好有真实调用量的应用与模型公司，不利于纯算力概念的稀缺性溢价。",
+      "why_it_matters": "推理成本再降两成，应用侧受益、堆卡叙事被稀释。",
+      "importance": 1,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/048/766.htm",
+      "published_at": "2026-12-28T12:47:34+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "供应链",
+      "title": "墨西哥 AI 服务器出口首次超过汽车，对美出货激增逾30%",
+      "summary": "AI服务器成为墨西哥新出口主力，瓜达拉哈拉成为英特尔、美光等设计验证厂投资热点。",
+      "detail": "据 Tom's Hardware 报道，墨西哥的 AI 服务器出口首次超过汽车，对美出货增幅超过 30%、创历史新高；墨西哥正加倍押注服务器组装。西部的瓜达拉哈拉正成为外国投资热点，英特尔、美光等公司在此建设设计与验证类工厂。这反映出北美 AI 资本开支的地理重构：组装、验证环节向美墨边境带集中，接近美国客户与关税优惠区域。",
+      "ai_analysis": "这条容易被当作普通行业数据，但它实际是关税政策的二阶效应，不能只当普通行业数据看：服务器组装与部分零部件配套正在被北美贸易区虹吸，意味着中国厂商在机箱、电源、散热、PCB 等中低价值环节的出口份额会被逐步替代。对国内链而言，真正的护城河只剩下高功率与高速信号互联等难替代的高价值环节，例如电源、先进的 PCB 与散热模组。这是慢变量，却比每月情绪更值得跟踪。",
+      "why_it_matters": "服务器组装向南美转移，低价值环节的出口替代在进行中。",
+      "importance": 1,
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly",
+      "published_at": "2026-12-28T12:30:00+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "pitch": "一个 CLI 让 agent 零 API 费读 Twitter/Reddit/YouTube/GitHub/B站/小红书",
+      "ai_take": "火在「免API费+覆盖中文平台」；但抓取合规与反爬稳定性是长期隐患，适合自建试验别依赖生产。",
+      "language": "Python",
+      "stars_today": "+2,228",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "pitch": "把复杂 PDF/Office 文档转成 LLM 可直接用的 Markdown/JSON",
+      "ai_take": "文档 RAG 的基础工程，国内团队维护活跃；做研报/知识库流水线值得直接上手，好过自写解析器。",
+      "language": "Python",
+      "stars_today": "+1,076",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "pitch": "面向桌面、CLI、API 与 AI agent 的开源微信客户端替代",
+      "ai_take": "需求真实但封号与协议风险极高，只能用测试号小规模试验，绝不绑定主账号。",
+      "language": "Rust",
+      "stars_today": "+1,183",
+      "url": "https://github.com/thisnick/agent-wechat"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Antigravity 假日加量：Gemini 额度变多，重置日不变",
+      "detail": "Digg 报道：Google 在 Antigravity 送出假日礼包，Gemini 用量额度提升，但重置日期不变，属临时加量并非永久提额。",
+      "ai_take": "这只是短期临时加量机会，不要因此改变工具选型；也说明大厂开始用额度做用户运营。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxdWVZbklSX2R6YnU3YTZubjNQSU0xdjJVNzl1ZWVwZUViYVdNRUdBUkxKVTA1NEpZOE9WdWg1NWJoR0tr?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "继 OpenAI、Anthropic 后，Google 开始封禁 Gemini 做破解加密",
+      "detail": "Yahoo Finance 与 The Next Web 报道：Google 开始限制 Gemini 用于加密破解（encryption-breaking）相关工作，与 OpenAI、Anthropic 的收紧同步。",
+      "ai_take": "前沿模型统一收紧攻击性安全能力，红队/安全研究者可用性下降，护栏本身成了竞争维度。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzJtQWRMV2ZwTnplQm9FbFFLemVTUEZqOENmU2NDRl93UEh4YmxpMGt1b3U4QTZBanE3Skp3dEl4VHZUWFNHU0xRdGxqNlVFTTdGZGF0SDFiMVFsYXBCd0JIaE05TENHOE5sYVoyTEFWaEFaUE95TlEwNVVCZEpiRkVERjluTFNYWXpDTzNsZUhGYzVLVzlBY2FiWXVmdjdlS1E?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Pixel 10 不再走高端定价，Gemini 手机更便宜",
+      "detail": "Gizmodo 称 Pixel 10 价格下调，不再是高端定价机型，被视为搭载 Gemini 的高性价比选择。",
+      "ai_take": "硬件降价换 AI 入口，本质是补贴换装机量，终端侧 AI 进入抢用户阶段。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPREdyRF9PTThHbWdXcFUtTTlDeHN3MUtZZEpqbk1rYWhZTHBfY1hLVk9OX2hJS0tTeWF1cTk4MG5hM3hPUTB3WGlmOVlDb2tWakF4Y3RSbGo3Z0kxN0d2Q3BqbndRdmRudzJiQjM1TVhQS3ByVHpHNlU4QkRPLXdjRGtFUGpCeW1OSGw5WnhKNDV0cHBicl9MeGhiRHJmUDA0VkE2aWtfS0lHTWE1OFR0SGZnektoMzBXQVZQZGJnWFlkVm1Ka21RdUJfMUtCdE1XS1RBdkNTZlJ6Si14?oc=5"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "模型/产品",
+      "title": "OpenAI 放出「Animating worlds」动画创作预览",
+      "detail": "OpenAI 官方发布更深入的预览，展示艺术家如何用 AI 创作并迭代「完全可编辑」的动画。",
+      "ai_take": "重点在「可编辑」而非画质：可编辑才进得了生产流程，动画/视频岗位要开始算替代成本。",
+      "source_name": "OpenAI News",
+      "url": "https://openai.com/index/animating-worlds"
+    }
+  ],
+  "deep_note": {
+    "title": "美国芯片法案真正的卡口：存量设备的维护禁令（Match Act）",
+    "takeaway": "外界盯着「禁售新光刻机」，但 SCMP 指出更少被注意的维护条款直接针对现有设备，威胁更为即时：零部件、工程师与软件支持一旦断供，稼动率立刻受损。维护规则是《出口管制现代化法案2026》支柱之一 Match Act 的核心，这也是中国晶圆厂与全球设备商同时紧张的原因，也解释了为何特朗普虽称该法案可能带来「第三次世界大战」，仍让其生效——真正的反制点在服务，而非出口清单。",
+    "source_name": "SCMP Tech & Chips",
+    "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+  }
+}
