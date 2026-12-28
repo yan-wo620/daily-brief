@@ -6,30 +6,30 @@
   "display_time": "06:00",
   "slot_role": "昨夜欧美与跑口记者动向 + AI大事与大厂政策/额度变动 + GitHub热门开源 + 今日A股科技/半导体前瞻",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2026-12-28 01:28",
-  "generated_at_utc": "2026-12-27T17:29:27.358182+00:00",
+  "generated_at_bj": "2026-12-28 09:34",
+  "generated_at_utc": "2026-12-28T01:35:51.256931+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 15737,
-      "completion_tokens": 13148,
-      "total_tokens": 28885,
+      "prompt_tokens": 14559,
+      "completion_tokens": 13495,
+      "total_tokens": 28054,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 8589,
-        "safety_tokens": 69
+        "reasoning_tokens": 8849,
+        "safety_tokens": 149
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 15481
+      "prompt_cache_miss_tokens": 14303
     }
   },
   "source_stats": {
     "total_sources": 37,
     "ok_sources": 37,
-    "total_items": 242
+    "total_items": 243
   },
   "source_status": [
     {
@@ -56,7 +56,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 18,
-      "kept": 17,
+      "kept": 18,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 6,
       "error": null
     },
     {
@@ -191,7 +191,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 6,
+      "kept": 8,
       "error": null
     },
     {
@@ -366,20 +366,20 @@
       "error": null
     }
   ],
-  "headline": "AI信用成本创纪录、EUV产能被吃紧，美联储盯上产品通胀",
+  "headline": "特朗普放行芯片管制法案并抬台海风险，AI债务成本创纪录",
   "tldr": [
-    "AI债务CDS成本年内持续上升并创纪录，信用市场开始给算力举债定价。",
-    "英伟达AI芯片占全球EUV产能6%–9%，2023年约1%，制造端瓶颈显现。",
-    "Timiraos称2027年美联储通胀风险来自产品市场，降息路径更窄、分母端更紧。"
+    "特朗普不签但放行对华芯片出口管制法案，法案自动成法，并警告台海冲突「不可避免」。",
+    "AI 企业信用违约成本升至年内新高，华尔街价值股跑赢成长股创数十年最大差距。",
+    "存储供需偏紧支撑价格，谷歌 TPU 被类比「新 AWS」，英伟达定价权开始被重新讨论。"
   ],
-  "ai_overview": "本时段三条线交叉：一是AI资本开支的“金融面”，AI债务CDS成本创纪录，说明用债务买算力开始被信用市场重新定价；二是“物理面”，英伟达AI芯片已占全球EUV产能6%–9%（2023年约1%），先进制程与存储扩产的稀缺资源被单一产品线挤占；三是“供给侧”，谷歌TPU被视为可能成为新AWS、SpaceX被指转成对手，英伟达定价权叙事开始被侵蚀。宏观上Timiraos把2027通胀风险指向企业定价能力而非就业，意味着降息空间收窄。市场容易忽略的是：这轮AI交易正从“需求故事”转入“融资成本+产能瓶颈+客户自研”三重检验，分母端比分子端更脆弱。国内可对应的硬线索是内存涨价（华为何刚点名）与AI攻击金融接口、后量子迁移——存储景气与安全、国产替代是相对确定的两条线。",
+  "ai_overview": "本时段真正的信号是同一件事的两面：政治上，特朗普放行对华芯片出口管制法案，并把台海风险说成「不可避免」，短期给国产替代加了一把火；资金面上，AI 企业信用保险成本创纪录、价值股以数十年最大幅度跑赢成长，说明华尔街开始为「AI 靠债务扩张」的资本开支定价风险。两股力量叠加，A股科技更可能走出政策情绪强、估值承接弱的形态：国产算力与存储有产业逻辑，高估值却无业绩兑现的环节先承压。同时大厂一边给 C 端免费、一边给 API 涨价，成本正向下游转移。",
   "fund_radar": {
-    "stance": "偏谨慎",
-    "summary": "外部两个变量同步收紧：AI债务CDS成本创新高、Timiraos将2027年通胀风险指向企业定价，美债利率难下，成长股估值分母端压力不减。分子端仍有硬支撑——英伟达已占全球6%–9%EUV产能、华为点名内存涨价压缩终端空间，说明先进制程与存储景气未破，国产设备材料、存储与封测链是相对确定的受益方向；A股科技基金更可能是结构分化而非整体抬升。",
+    "stance": "中性观望",
+    "summary": "隔夜三条线交织：芯片出口管制法案自动成法，强化国产替代情绪，但同步抬高台海风险溢价；AI 企业 CDS 创纪录与美股价值/成长风格切换显示海外 AI 交易在降温，A股算力链情绪面承压；存储端「需求跑在供给前面」仍支撑价格逻辑。今日以看量能承接与国产算力、存储的资金态度为主，不追情绪高开。",
     "watch_points": [
-      "美债利率与美联储官员对“企业定价型通胀”的最新措辞",
-      "内存/HBM涨价向国内模组、封测、设备环节的传导节奏",
-      "AI攻击金融接口与后量子迁移推进，信息安全需求侧催化"
+      "半导体设备、材料与国产算力在管制法案落地后是否高开回落、量能能否承接",
+      "存储链价格叙事与海外 AI 信用价差的连带反应",
+      "金融法三审对券商IT、智能投顾与营销导流类业务的合规成本约束"
     ]
   },
   "items": [
@@ -387,57 +387,57 @@
       "id": "item-01",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "AI信用风险",
-      "title": "FT：AI债务保险成本升至纪录水平",
-      "summary": "AI相关债务的信用违约互换成本年内持续上行，近几周再创新高。",
-      "detail": "英国《金融时报》报道，与AI相关债务的信用违约互换（CDS）成本在2026年内持续走高，近几周进一步升至创纪录水平，报道把该现象总结为“AI债务保险成本激增至纪录”。此前AI资本开支的风险主要通过股权波动和债券收益率被间接反映，如今则被信用衍生品直接定价。",
-      "ai_analysis": "信用市场开始给“用债务买GPU”的模式定价，这不是对算力需求的否定，而是对融资结构的重新审视。若融资成本继续抬升，二线算力租赁与数据中心扩产会最先放缓，对设备与光模块订单节奏是二阶风险。对A股科技/AI基金，分母端（利率与风险溢价）的压力比对分子端更直接。这是需要放进跟踪清单的趋势信号，不是单日噪音。",
-      "why_it_matters": "AI资本开支的融资成本开始被信用市场直接定价。",
+      "tag": "中美管制",
+      "title": "特朗普放行芯片管制法案，警告台海「不可避免」",
+      "summary": "特朗普称不签对华出口管制法案，但也不否决，法案将自动成法；白宫信息警告该立法可能引发台海冲突。",
+      "detail": "据 Axios，特朗普周日表示他不会签署这项针对中国的出口管制法案，但也没有说会否决，因此该法案仍将自动成为法律，而数天前他还曾表态愿意签署。Axios 取得的一份以特朗普名义发给国会共和党人的文件警告：该立法可能「字面上导致第三次世界大战」，使中国对台湾的攻击「不可避免」，并声称台湾是中国的一部分，同时要求与议员紧急会面。多家外媒（FT、WSJ、TechCrunch、Tom's Hardware）同步报道了这组表态与法案推进。",
+      "ai_analysis": "不签不否是一种刻意的政治分层：把「限制对华出口」的法律框架留给国会，也把「可能导致台海摊牌」的责任留给国会。产业上的结果是双重的：管制加码，会强化国产设备、材料与国产算力的政策和订单叙事；但台海风险叙事被官方抬高，又会推升半导体板块的风险折价。对A股科技基金来说，这是情绪面利好加上波动率放大，算不上一个干净的加分项。",
+      "why_it_matters": "管制成法，国产替代情绪强化，风险溢价同步抬升",
+      "importance": 3,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "published_at": "2026-12-27T21:49:17+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "AI债务",
+      "title": "AI企业信用保险成本飙至历史新高",
+      "summary": "FT 报道，AI 相关企业的信用违约互换成本全年上行，最近几周创历史新高。",
+      "detail": "FT 报道，AI 相关企业的信用违约互换（CDS）成本在整个2026年内持续上升，并在最近几周达到历史新高（record level）。CDS 是债权人用来对冲企业信用风险的工具，其价格上涨意味着债券市场要求更高的补偿，来承担这批 AI 公司的债务风险。报道摘要没有给出具体点位与发行主体名单，但方向明确：AI 资本开支的融资端已经开始被重新定价，而不只是停留在股票端的估值讨论。",
+      "ai_analysis": "过去两年讨论 AI，都在算力、订单和模型，很少有人去算它的资产负债表。CDS 成本创纪录说明债券市场比股市更早给风险定价：如果这一批公司的资本开支靠债务支撑，信用价差走高会先限制融资能力，再反过来压制订单。对A股算力链来说，这不是当日的利空，而是估值基准在缓慢变化——最该警惕的是「订单看着不少、钱从哪来」的环节。",
+      "why_it_matters": "AI 资本开支的融资端开始被重新定价",
       "importance": 3,
       "source_name": "Financial Times",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
       "published_at": "2026-12-27T17:00:00+00:00"
     },
     {
-      "id": "item-02",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "算力产能",
-      "title": "英伟达AI芯片吃掉全球6%–9%EUV产能",
-      "summary": "Epoch AI数据显示，英伟达AI芯片占全球EUV曝光产能份额从2023年约1%升至6%–9%。",
-      "detail": "Epoch AI的一项数据洞察在Hacker News上被广泛讨论（抓取时152分、83条评论）：英伟达AI芯片消耗的全球EUV（极紫外光刻）产能份额，已从2023年的约1%上升到6%–9%。EUV机台是先进制程与先进存储扩产的共同瓶颈，单一产品线在两年多内占用的曝光产能份额上升数倍，意味着AI芯片需求开始挤占全球最稀缺的制造资源。",
-      "ai_analysis": "真正的天花板不在“有没有HBM订单”，而在ASML机台与先进制程的物理产能。这条数据支持三个判断：先进制程与存储扩产周期被拉长；非EUV路径（成熟制程、ASIC、板级集成）获得替代空间；国产设备与材料的稀缺性溢价持续。对半导体基金，这是中长期硬约束，也是国产替代最强的理由；反面风险是产能受限会压住AI芯片出货增速，让“量增”逻辑打折。",
-      "why_it_matters": "AI芯片已消耗全球6%–9%EUV产能，物理瓶颈变硬。",
-      "importance": 3,
-      "source_name": "Hacker News",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "published_at": "2026-12-27T13:29:24+00:00"
-    },
-    {
       "id": "item-03",
       "category": "us_journalists",
       "category_label": "美国与记者",
-      "tag": "美联储",
-      "title": "Timiraos：2027年通胀风险来自产品市场",
-      "summary": "美联储跑口记者Nick Timiraos将2027年通胀风险定位在产品市场，而非仅劳动力市场。",
-      "detail": "据Traders Union转述，长期跟踪美联储的记者Nick Timiraos认为，2027年美联储面临的通胀风险来源是产品市场。这一判断与WSJ关于“美国企业定价习惯给美联储制造难题”的报道相互印证：企业定价粘性与涨价行为成为降息路径的关键阻力，而不是仅由就业与工资数据决定。",
-      "ai_analysis": "如果通胀来自企业定价能力而非工资，那么降息放缓的成本首先落在高久期资产上——美债利率下不来，成长股估值分母就受限。对A股科技/AI基金，2027年更该盯的是美债与汇率，而不是国内产业政策（分子端偏强），科技估值弹性会被打折。这一点市场很容易因为“AI故事”而主动忽略。",
-      "why_it_matters": "2027年通胀风险被点名来自产品市场，降息路径变窄。",
-      "importance": 3,
-      "source_name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDNFUWNTdzBMLS1wTWQxanZHQjhQWlRlakVoU1JQeDhyNkdGN1NBQ0tZbWthVXB0c1gwRkdhaFdSbHRuNDVNZk5RSFRMVG83aFVWdGdJbVF3R1ZDTk15N3ZBVVBKRjFPdk1HOTZ6d3V3R1hoQ0g3SzZPM0xQTlNseFNMcnVYUUl1ajk0dGQ2X08?oc=5",
-      "published_at": "2026-12-26T14:30:56+00:00"
+      "tag": "美股风格",
+      "title": "价值股跑赢成长股创数十年最大差距",
+      "summary": "FT 指出，在 AI 行情回落背景下，被视为防御资产的价值股以数十年来最大幅度跑赢成长股。",
+      "detail": "FT 报道，被视为经济下行防御标的的价值股，正以数十年来最大的相对幅度跑赢成长股，而这一轮风格切换的背景，是 AI 行情已经回落（AI rally has unwound）。资金正在从「讲故事的高估值成长」转向「现金流与低估值」。同期 WSJ 报道，大型科技股重新回到强势位置，但分析师下注的名单出现变化：Amazon、Alphabet，以及 SpaceX、Oracle 被点名，而「Magnificent Seven」这个标签被淡化。AI 主线仍在，但赢家名单正在被重新排列。",
+      "ai_analysis": "风格切换比指数点位更值得看：这一轮 AI 行情的松动，不是某家公司出了问题，而是资金开始偏好现金流而非叙事。如果这种切换延续，A股高估值、缺业绩兑现的算力和应用板块会先被压估值，而有真实出货和毛利的环节更抗跌。别把「轮动」当「一日游」，历史上风格切换一旦确认，持续时间通常以季度计。",
+      "why_it_matters": "AI 行情松动体现为风格切换而非业绩暴雷",
+      "importance": 2,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "published_at": "2026-12-27T05:00:20+00:00"
     },
     {
       "id": "item-04",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "TPU替代",
-      "title": "Alphabet TPU被称“可能是新的AWS”，冲击英伟达定价权",
-      "summary": "有观点认为谷歌TPU若规模化对外供给，将成为替代性算力来源，削弱英伟达定价权。",
-      "detail": "据Yahoo Finance报道，有分析观点认为Alphabet的TPU芯片“可能成为新的AWS”：如果谷歌像AWS那样把基于自研芯片的算力大规模对外供给，将直接冲击英伟达的定价权，报道称之为英伟达的坏消息。叠加英伟达自身宣称要做前沿AI模型公司，其与云厂商客户的关系正变得既合作又竞争。",
-      "ai_analysis": "推理侧的替代供给在积累：训练仍依赖GPU生态，但成本敏感的推理更愿意换ASIC。值得跟踪的不是“TPU能否打败GPU”，而是英伟达毛利率与云厂商自研投入的此消彼长。对A股，同一逻辑利好国产ASIC、先进封装与光模块，但这些替代方案的订单能见度明显低于GPU链，别把趋势当成业绩。",
-      "why_it_matters": "推理侧ASIC替代正在侵蚀英伟达的定价权叙事。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "半导体",
+      "title": "谷歌TPU被类比「新AWS」，英伟达定价权受压",
+      "summary": "雅虎财经观点称 Alphabet 的 TPU 可能成为新的 AWS，这对英伟达定价权是坏消息。",
+      "detail": "雅虎财经刊出的一篇观点文章称，Alphabet 的 TPU 芯片「可能成为新的 AWS」，意思是：如果内部自研芯片走向对外供应或服务化，就可能复制 AWS 把内部能力变成对外基础设施的路径。文章的结论是，这对英伟达的定价能力（pricing power）构成负面消息。需要说明，素材没有给出 TPU 对外销售的具体时间表或订单数字，这属于媒体观点，而非公司公告。",
+      "ai_analysis": "把 TPU 类比成 AWS 是叙事先行，真正的分水岭在于谷歌是否对外规模化供应。但只要「第二供应商」的叙事站得住，英伟达的高毛利就多了一个需要打折看待的长期因素。对A股的意义在于：自研 ASIC、DSA 路线会被反复当作估值参照，国产算力中 ASIC 与 IP 类公司弹性更大，也最容易出现叙事跑在订单前面的情况。",
+      "why_it_matters": "ASIC 第二供应商叙事压缩英伟达议价权",
       "importance": 2,
       "source_name": "AI优惠政策/定价/额度变动",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
@@ -445,163 +445,163 @@
     },
     {
       "id": "item-05",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "以色列击杀真主党军事首脑，特拉维夫同时爆发抗议",
-      "summary": "以军在贝鲁特以南空袭击杀真主党军事翼负责人，新政府任内最高调的一次定点清除。",
-      "detail": "以色列军方在黎巴嫩山区域空袭，击杀真主党军事翼负责人比拉尔·阿布·伊萨（Bilal Abu Issa，2025年11月接掌军事翼），这是加迪·艾森科特本月就任总理后新政府任内对黎巴嫩最高调的清除行动，真主党已确认并举行葬礼。同期特拉维夫爆发针对新政府的抗议，警方使用震撼弹，逾120人受伤。",
-      "ai_analysis": "新政府用对外强硬换取国内合法性，同时街头在反弹，意味着以色列政策的两极化和不可预测性上升。对市场主要是油价与避险情绪路径，对A股科技板块几乎无直接映射，但若油价持续走高，会通过通胀预期强化“降息受限”这条主线。属于需登记的地缘风险，既不是噪音，也不该当主线交易。",
-      "why_it_matters": "新政府上任后首次清除真主党军事首脑，内外同时紧绷。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "存储周期",
+      "title": "Timiraos：内存价格坚挺，需求跑在供给前面",
+      "summary": "有「美联储传声筒」之称的 Timiraos 指出，内存价格保持坚挺，原因是需求跑在供给前面。",
+      "detail": "有「美联储传声筒」之称的 Nick Timiraos 在最新内容中指出，内存价格维持坚挺，原因是「需求跑在供给前面」（demand running ahead of supply）。TIKR 的相关文章把美联储的加息路径与美光的利润率并列讨论：也就是说，在价格端偏紧的同时，利率与估值端构成约束；存储厂的利润率对价格和资本开支周期高度敏感。素材只提供标题与摘要，没有披露具体合约价涨幅或时间窗口。",
+      "ai_analysis": "存储是这轮 AI 周期最敏感的观察指标：价格紧俏，是因为供给追不上需求，而不是靠故事推动。这条线索对A股的存储链、模组与国产存储配套偏正面；但文章同时把利率与利润率放在一起讨论，提醒我们：在价格上行、融资成本也上行的组合里，高资本开支行业的利润弹性会被两头拉扯。跟踪合约价，别只看研报。",
+      "why_it_matters": "存储价格逻辑仍偏紧，但估值端受利率约束",
       "importance": 2,
-      "source_name": "NPR World",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-      "published_at": "2026-12-27T14:56:47+00:00"
+      "source_name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3NfNW1EMWE1ZFNqRzROWjVHNDZPbUNiTEtKUndWTC1VRVZocUd1R3ZBem9YUmZXbnFRd0FwOUVKWnp6NWpqcG15NWdkOUdtTWthVTBDSU5KQ29HdE9sYUt4Y01wcm8wMTBmTWRSX3V6dXBWeGt3VjJVRFBNOVBXZzM2OHRTTmVtUlotZ0l1Ry1sa2dDOWlCQ0ZLdFJJMkh3cWY1dk9LcWd4bENtMlpTZXRzNlRBTTBYQm4wT1BXMWtPX1EwS3JkenJxdmF0Y2hadmZLekltRQ?oc=5",
+      "published_at": "2026-12-27T22:18:45+00:00"
     },
     {
       "id": "item-06",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "半导体链条",
-      "title": "何刚：华为手机目标重返1–2亿台，点名内存涨价挤压空间",
-      "summary": "何刚称心中目标是手机发货量回到1–2亿台，并承认因内存涨价与换机周期拉长，“两亿可能是虚值”。",
-      "detail": "华为董事、终端BG CEO何刚在《长谈》节目中表示，其心中目标是手机发货量重返1亿至2亿台，2019年峰值为2.4亿台。他同时承认，受换机周期拉长和最近一年内存涨价影响，整体市场空间在收缩，“两亿可能是一个虚值”，实际希望落在1–2亿之间。他认为2亿台是产业链竞争力回到行业领先的标志，也是鸿蒙走向全球的支撑。",
-      "ai_analysis": "比目标数字更硬的是两条信息：一是内存涨价已在压缩终端厂商空间，这与EUV产能被AI芯片挤占属同一链条——存储涨价对上游是景气，对整机是毛利压力；二是华为冲量会明确拉动国产供应链（存储、模组、封测、鸿蒙生态）。何刚自己说“两亿是虚值”，这句自述请记住：别把公司目标当业绩指引。",
-      "why_it_matters": "华为冲量目标1–2亿台，同时证实内存涨价压制终端。",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "CEO发言",
+      "title": "黄仁勋：英伟达要做前沿AI模型公司",
+      "summary": "黄仁勋称英伟达将成为「前沿 AI 模型公司」，并在假日备忘录中勾画 2027 年愿景。",
+      "detail": "黄仁勋近期表态称，英伟达将成为一家「前沿 AI 模型公司」（frontier AI model company）。同期，他通过一份假日备忘录勾画公司 2027 年愿景，其中包含太空计算（space computing）方向；备忘录中还提到「个人失误」，同时表态支持「开放」与安全的 AI。多家媒体另报道其将出席国会听证，相关直播报道也已上线。素材只提供标题层面信息，没有披露模型规模与技术路线细节。",
+      "ai_analysis": "把英伟达定义成「前沿模型公司」，本质是打通硬件厂商和模型厂商的边界：硬件厂自己做模型，既锁定生态，又压缩客户的差异化空间。对行业意味着算力与模型会进一步捆绑；对国内AI企业是明确提醒——依赖海外算力与海外模型层的组合，议价权只会越来越小，自研模型与自研芯片耦合才是长期根基。",
+      "why_it_matters": "硬件厂商也开始做模型，AI 分层正在被重写",
       "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/048/259.htm",
-      "published_at": "2026-12-27T14:30:56+00:00"
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlNRdkxLR01pWXZzS3hETXViSWliWWh6SDhWczZEclpobkREQ0tSZjd1bVR6eFFJcEZhcWxuM1BGZkptZ0JrZmJTS3B0SHlhRXdhdkpJOXpjbm11aV9tTVlEcXEwV2tPMTN5Q0RqTy1xNkpzWDQtbnpBS0xSZEtoRDBaeXhLY3loMXk1Y0RYV05leFVkdDBhXzJnQQ?oc=5",
+      "published_at": "2026-12-27T17:04:13+00:00"
     },
     {
       "id": "item-07",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "AI动向",
-      "title": "OpenAI宣称证明强BSD猜想，距弱形式仅6天",
-      "summary": "OpenAI在官方GitHub数学仓库上传多篇手稿，宣称证明强BSD猜想并附Lean形式化文件。",
-      "detail": "继6天前给出BSD猜想弱形式证明后，OpenAI于当地时间12月25日在其官方GitHub数学仓库上传多篇手稿，宣称证明了强BSD猜想（包含首项非零系数公式）以及数域上阿贝尔簇的BSD猜想；同期还上传《Synthetic arithmetic cohomology》（I–IV）、《Artin holomorphy and positive interpolation》等配套论文，并附Lean形式化证明文件。",
-      "ai_analysis": "关键不在BSD，而在产出可被Lean机器检验的数学证明——AI开始进入“有明确裁判”的领域，进展速度会远快于无法验证的领域。风险同样明确：这是预印本自我宣称，未经同行评审，“宣称证明”与“数学界承认”之间常有距离。对个人使用AI的启示很直接：把它放在可验证任务上产出最高，放在不可验证的判断上最危险。",
-      "why_it_matters": "AI产出可Lean形式化检验的数学成果，宣称强BSD。",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内政策",
+      "title": "金融法草案三审：规范金融产品营销行为",
+      "summary": "金融法草案三审稿提请审议，进一步规范金融产品营销行为，对不同类型的投资者实行差异化保护。",
+      "detail": "据中新网，金融法草案12月28日提请十四届全国人大常委会第二十六次会议第三次审议。三审稿进一步规范金融产品营销行为，并针对不同类型的金融消费者、投资者实行差异化的保护制度。同日提请三审的还有国有资产法草案，其明确国家加强境外国有资产管理。作为金融领域的基础性法律，金融法中涉及营销行为与适当性的条款，将直接影响产品销售、信息推送与投顾服务的合规边界。",
+      "ai_analysis": "这一条不刺激，但它是一个制度变量：把「营销行为」与「差异化保护」写进基础性法律，意味着销售适当性、风险揭示和算法推送，都会变成可以被追责的事项。最先受影响的是券商IT、智能投顾、直播或内容导流荐股这类打擦边球的模式。对个人投资者是保护，对相关业务模式则是成本。对大盘中性，对「AI+金融」更偏向约束，而不是利好刺激。",
+      "why_it_matters": "营销与适当性入法，投顾/AI荐股成本上升",
       "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/048/260.htm",
-      "published_at": "2026-12-27T14:42:08+00:00"
+      "source_name": "中新网时政滚动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755765.shtml",
+      "published_at": "2026-12-28T01:32:20+00:00"
     },
     {
       "id": "item-08",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "AI安全",
-      "title": "谷歌更新禁用政策：禁止用Gemini削弱加密体系",
-      "summary": "谷歌在《生成式AI禁用政策》中新增一条红线，禁止模型被用于削弱广泛部署的加密体系。",
-      "detail": "谷歌更新《生成式AI禁用政策》：在延续网络攻击、化生放核滥用等限制之外，明确禁止使用其模型削弱被广泛部署的加密体系的安全性。背景是AI或量子辅助的密码分析让部分现有加密方案安全性不如预期；12月2日美国NSA、CISA与国家网络总监办公室发布联合公告，呼吁加速向后量子加密迁移。谷歌并联合另外7家AI实验室与互联网企业共同承诺支持转型，相关规则已在新一代Gemini模型上配套实施。",
-      "ai_analysis": "大厂把“限制模型被用于密码分析”写进政策，本质是提前划清责任边界：AI加速攻防已是既成事实，与其事后被追责不如事前自我设限。两层含义：AI安全正从内容安全扩展为国家基础设施安全，AI公司事实上在参与制定安全标准；对A股，后量子迁移与密码改造是由外部公告推动的确定性支出，安全板块有需求依据，但节奏由监管而非市场决定。",
-      "why_it_matters": "AI安全红线从内容扩展到密码体系，后量子迁移提速。",
-      "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/048/262.htm",
-      "published_at": "2026-12-27T15:05:29+00:00"
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "网络安全",
+      "title": "亚太网络警戒升级，涉AI攻击命中中国支付领域",
+      "summary": "亚太地区以高网络安全警戒状态收尾2026年，一起疑为 AI 辅助的攻击行为针对中国支付领域。",
+      "detail": "TechCrunch 报道，亚太地区以高网络安全警戒状态结束2026年：一起疑似由 AI 辅助实施的攻击命中中国支付领域；同时该地区出现一连串数据泄露事件，使数百万人的个人信息处于风险之中。BBC 中文另报道，香港的数据外泄事故激增，专家警告当前这波只是第一波攻击，未来可能出现针对金融机构的第二波攻势。多篇报道共同指向同一趋势：攻击的技术门槛在降低，金融与支付是最先被针对的场景。素材没有披露具体受害机构名称。",
+      "ai_analysis": "AI 让攻击从「找不到人做」变成「可以批量复制」，防守方的成本曲线被抬升。事件本身对市场只是短期情绪，但需求是真实的：支付风控、身份验证、数据防泄漏的预算会持续增长。对A股而言，网络安全行情更可能由合规预算推动，属于慢变量，而不是消息驱动的一次性行情，追涨性价比通常不高。",
+      "why_it_matters": "AI 攻击成本下降，金融支付先受冲击",
+      "importance": 1,
+      "source_name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published_at": "2026-12-27T17:00:00+00:00"
     },
     {
       "id": "item-09",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "密码安全",
-      "title": "SHA-512出现37/38步实用碰撞攻击",
-      "summary": "预印本论文给出对广泛使用的SHA-512的缩减轮数实用碰撞结果，HN热度368分。",
-      "detail": "密码学研究预印本（eprint编号2026/3595）提出对SHA-512的新碰撞攻击，给出37步与38步的实用碰撞结果，在Hacker News上获得368分、119条评论。SHA-512是广泛部署的哈希函数，此类缩减轮数碰撞属于分析性进展，其实际威胁程度需结合论文细节与同行评议来判断。",
-      "ai_analysis": "把它与谷歌的Gemini密码分析红线、美国推动后量子迁移一起读：密码学安全边界正被学术进展与AI辅助分析持续压缩，迁移窗口从“以后再说”变成要排期的工程。对已出现AI攻击银企直连案例的支付与金融接口，这是叠加风险。判断上，这是信息安全板块的慢变量需求，不是当天兑现的催化，别追新闻炒作。",
-      "why_it_matters": "缩减轮数碰撞让密码迁移窗口提前，安全支出更刚性。",
-      "importance": 1,
-      "source_name": "Hacker News",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "published_at": "2026-12-27T11:10:56+00:00"
-    },
-    {
-      "id": "item-10",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
+      "category": "world",
+      "category_label": "世界大事",
       "tag": "AI趋势",
-      "title": "Axios：AI不再等提示词，主动发起时代到来",
-      "summary": "AI开始主动开启对话、预判需求，更有用也更侵入。",
-      "detail": "Axios的报道判断：生成式AI最初几年几乎每一次交互都由人发起，而现在AI越来越能主动开启对话——它足够了解用户，可以预判你可能想要什么、需要什么。作者称自己已经尝到这种“主动型AI”的滋味，认为这会让AI明显更有用，但也可能变得更具侵入性。",
-      "ai_analysis": "从“提示词驱动”到“代理主动行动”，真正的变化是责任结构：谁授权、谁能审计、出错谁负责、Token与算力成本谁承担。这会推高后台常驻型推理调用量，同时把权限管理与日志变成企业采购的硬指标（纳德拉“保留紧急刹车”的警告说的是同一件事）。对个人用户，主动型Agent必须给最小权限；对行业，这是中长期范式而非短期题材。",
-      "why_it_matters": "AI从等提示词转向主动发起，权限与审计成为核心。",
+      "title": "AI从等提示转向主动发起对话",
+      "summary": "Axios 指出，AI 正越来越多地主动开启对话、预判需求，实用性提升的同时也更具侵入性。",
+      "detail": "Axios 评论指出，生成式 AI 爆发的最初几年，几乎每一次交互都由人类发起；随着模型能力提升、对用户的了解增多，AI 正越来越多地主动开启对话、预判用户需求。文章认为这会显著提升实用性，但同时也可能更具侵入性，作者称自己已经在体验这种变化。背后的产品形态迁移是：从「问答框」走向后台常驻、主动触发的 agent。",
+      "ai_analysis": "从「等提示」到「主动发起」，是AI产品形态最实在的变化，也是隐私与注意力争夺的起点。好处是自动化真正落地，代价是用户可控性下降、平台干预能力上升。对个人使用者，重点是权限边界与调用记录；对投资者，这是 agent 从演示走向分发渠道的信号，但商业化仍会卡在权限、责任与订阅定价上。",
+      "why_it_matters": "AI 产品形态从等提示转向主动触发",
       "importance": 1,
       "source_name": "Axios",
       "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "published_at": "2026-12-27T13:55:38+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "万斯与贝森特致信伊朗，提议数日内直接会谈",
+      "summary": "Axios 独家：万斯与贝森特致信伊朗，提议「数日内」举行直接会谈，「避免升级」。",
+      "detail": "Axios 独家取得的文本显示，副总统万斯与财政部长贝森特本月早些时候向伊朗发出书面信息，提议「在数日内」举行直接会谈，目的是「避免升级」。报道称，这是政府试图打破外交僵局的最后努力之一，此前该消息未被公开报道。素材没有披露伊朗方面的回应，也没有说明会谈是否有第三方参与。",
+      "ai_analysis": "军事威胁与直谈信号同时存在，是典型的「一边施压、一边留门」组合。短期看这降低了发生尾部冲突的概率，但也说明中东的外交通道并不顺畅。对市场影响主要经由油价与避险情绪传导，对A股科技链基本没有直接传导，属于影响全球风险偏好的背景信息。",
+      "why_it_matters": "美伊直谈消息，短期影响油价与避险情绪",
+      "importance": 1,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+      "published_at": "2026-12-27T19:37:11+00:00"
     }
   ],
   "github_hot": [
     {
       "repo": "Panniantong/Agent-Reach",
-      "pitch": "一条CLI让Agent读Twitter、Reddit、YouTube、GitHub、B站与小红书，零API费用。",
-      "ai_take": "火在零API费+覆盖中文平台，做数据采集的开发者值得试；需自行评估抓取合规。",
+      "pitch": "一个 CLI 让 AI agent 读取推特、Reddit、YouTube、GitHub、B站与小红书，无需 API 费用",
+      "ai_take": "直击 agent 数据源与 API 付费痛点，覆盖中文平台是差异点；抓取合规与稳定性是风险。",
       "language": "Python",
-      "stars_today": "+1,925",
+      "stars_today": "+1,913",
       "url": "https://github.com/Panniantong/Agent-Reach"
     },
     {
       "repo": "opendatalab/MinerU",
-      "pitch": "把复杂PDF、Office文档转成LLM可读的markdown/JSON。",
-      "ai_take": "Agent与RAG工作流的数据入口痛点，中文文档解析强，做知识库优先试用。",
+      "pitch": "把 PDF、Office 等复杂文档转成 LLM 可用的 Markdown/JSON",
+      "ai_take": "文档解析是 RAG 最费劲的一环，MinerU 已成常用选择；中文表格与公式支持值得跟进。",
       "language": "Python",
-      "stars_today": "+962",
+      "stars_today": "+963",
       "url": "https://github.com/opendatalab/MinerU"
     },
     {
       "repo": "Thysrael/Horizon",
-      "pitch": "自建AI新闻雷达，自动生成中英文每日简报。",
-      "ai_take": "概念讨喜、项目极早期，适合动手改造，别指望开箱即用。",
+      "pitch": "用 AI 自建中英文每日新闻雷达与简报",
+      "ai_take": "与本简报思路相同，适合自托管细分信源；抓取与去重是难点，别指望开箱即用。",
       "language": "Python",
-      "stars_today": "+1,578",
+      "stars_today": "+1,579",
       "url": "https://github.com/Thysrael/Horizon"
     }
   ],
   "bigtech_watch": [
     {
-      "company": "NVIDIA",
-      "kind": "CEO发言",
-      "title": "黄仁勋：英伟达要成为前沿AI模型公司",
-      "detail": "黄仁勋表示英伟达将成为“前沿AI模型公司”；同时有报道称其被指最大客户SpaceX转成竞争对手。",
-      "ai_take": "卖铲人亲自下场做模型，与云厂商客户关系更复杂；模型能力可能与硬件深度绑定。",
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM215ZW1VTGRGY0JFWEZQSGpwUGRXRFdoZWhQWVlfYk9vMFEyTVRtNlJERllIZ1BvRmZRTk9JQXZMbGV1cE9lX1RqVFd5R3dvSVUyOFN0MmNtVklpd1pnWldWYTdKVHo0dWFVNVNqYVJsUHY5Rk9jUGExUXVDdFZZTG12bGhXRDdDQWt1WTVRSjBMeHdtdXNfZmJvd1paVkE?oc=5"
-    },
-    {
-      "company": "Microsoft",
-      "kind": "CEO发言",
-      "title": "纳德拉警告AI代理或成企业内鬼风险",
-      "detail": "纳德拉警告AI代理可能变成企业内部风险来源，并呼吁“保留紧急刹车”。",
-      "ai_take": "企业部署Agent的真实短板是治理与权限，不是模型分数；采购会先问审计与停机开关。",
-      "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV1NUTkFtVEt0cG5MN0J2eVRtaVlKaGxvakljMkhzNUl2VEd4QkFrWWV5dHdYMVlKS3I1b05SWjNBRmw3LVA5SGxqVklHNzlYX2NwUVlIN2k5WURCZmFmNXNwaG1rR2YxMEJiRHJmS250XzdibUY4dURmZHlCeV9KZmJrZTNYNkxlTlBTNmo2VHVQbWF5WlJMTlNSeEtNX3pveUNoRlVkS0JVZWhTU2F5dDRKTzJydUx6TTd2T0xJSjBMYzU3UW16SU1DQUs0LTJTSWNrLUNuc0k?oc=5"
+      "company": "OpenAI",
+      "kind": "优惠/额度",
+      "title": "OpenAI节假日每日重置Codex用量额度",
+      "detail": "第三方报道称，OpenAI 预告假期期间每天重置 Codex 使用限额，属于阶段性额度放宽；具体适用层级与截止时间未公布。",
+      "ai_take": "典型的假期留存手段：对重度写代码用户是短期实惠，别当成长期容量承诺。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHB2cHltNGdSVkVMSl83UjJ4Q295bV9STUZwQUdjNUY5V2l0X1hWZVRxS1dQb1ExT1VzS3hCbVNTdmRkSWdZTUpLU3c3THRadnVDY3JpMTQwTFBqZ0R4TktUbksyZmlxS1phQ3pLVWZwLUNIT0l6Sy11bEQ0LUVxSGR1MWZYbF9haldoZA?oc=5"
     },
     {
       "company": "Google",
       "kind": "优惠/额度",
-      "title": "Gemini 3.8 Flash定价1月1日翻倍",
-      "detail": "据Kingy AI报道，Gemini 3.8 Flash定价将于1月1日翻倍，并提供账单测算工具，实际价格以官方定价页为准。",
-      "ai_take": "低价模型窗口在收缩，靠低价API堆量的应用要重算毛利；个人用年付或额度包更划算。",
+      "title": "Google向全部用户免费开放Gemini AI Skills",
+      "detail": "Google 宣布将 Gemini 的 AI Skills 能力免费开放给所有用户，不再限于付费层级。",
+      "ai_take": "免费只是拉新，用量与高级模型仍分层，和 API 涨价是同一套组合动作。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXgwVmstZDhUZnhtX3dlcXh5QXNTamFkdTZzUzY3bW9DZldBZVlqR0dDT2tyS0RXQ0t1RTl4NEU4dm9XZU1pU2RxbFI0T2l2TmV4bHZ2QWhKdElncnM1T3BLZWIxVUZPbWVQMGZabHF3bDhhNW12T0ZhTE5PN3pVLWkzczljLTJjNjBDUg?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "Gemini 3.8 Flash价格自1月1日起翻倍",
+      "detail": "第三方估算工具提示，Gemini 3.8 Flash 定价将于1月1日翻倍，并建议用户预估账单；素材没有给出官方口径与具体单价。",
+      "ai_take": "低价档模型涨价是行业共同处境，说明推理成本压不住；做成本预算要把涨价日写进日历。",
       "source_name": "AI优惠政策/定价/额度变动",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QVTFtZF9CaHRaOWtPTndzQmhhXzc2NHhmUTNuZEJwNE1wTzhSX1dDbU5FcmJSMHhYNlVfR2RScmREUjVWYkhEczFhOXJiOExlMXM1clZjN3BKSzZfeDFpcV9lbFdSZFBxTmlxbA?oc=5"
     },
     {
-      "company": "Google",
-      "kind": "优惠/额度",
-      "title": "Antigravity节日重置Gemini配额",
-      "detail": "9to5Google报道，谷歌在圣诞期间于Antigravity中重置了Gemini配额，作为节日惊喜。",
-      "ai_take": "典型拉新留存的额度重置，短期对开发者是免费增量，不要写进长期成本假设。",
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04aTRxQV8ycUFqaFNIRzFLUHo5emZOWFN6Sl9zcmIyYkdaSGlXX0c1UGVHNXk5Z3k5WVR2RlJFWFlndEhidlJ3OEoxWV84Ymc3cEszdlo4QnhzLXY5NnpVM1lzVFJGRjZiX0ozcmtZNFlLTU45X09tOXJTYVFGQQ?oc=5"
+      "company": "Microsoft",
+      "kind": "CEO发言",
+      "title": "纳德拉：不确定AI会让人过得更好",
+      "detail": "微软 CEO 纳德拉公开表示，他并不确定 AI 最终会让人类处境更好，这一表态比其产品宣传更保守。",
+      "ai_take": "推动 AI 落地的人流露谨慎，比任何看空报告更有信息量：企业付费看 ROI，不看热度。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnZWXzdJU3F4TThhNC1DQzA5Nm5oQXVMTThJa0pCMTZfWHZrMkstREk0T19PcFloZlpIY2Y1NUZSbW9haXRXN3RMZkRZOXJ2c2toRFNMcy10c0FDZ1VrZ1ZUNmt1aGlENzQwNWlSc0p6NlNQMTBsTzZVVXF4aW1uUnJjRkRndm94VjZqaVZzN3hCODFoenNiNnJRVWRaeF8y?oc=5"
     }
   ],
   "deep_note": {
-    "title": "Armin Ronacher年终复盘：agentic工程走到哪一步，谁被落下",
-    "takeaway": "Ronacher的年终复盘聚焦代理式工程的现状与下一步缺口，Simon Willison的共鸣点在人：主动退出这场变化的人，恰恰是经验与声音最需要被听见的群体。真正的风险在于组织在用AI重写流程时，把判断力和反常识经验最先裁掉，这类“效率提升”总会在下一个不确定周期里报复性地回到成本表上。",
-    "source_name": "Simon Willison",
-    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    "title": "美股AI行情松动：价值跑赢成长创数十年最大差距",
+    "takeaway": "FT 指出，被视为防御性资产的价值股，以数十年来最大幅度跑赢成长股，前提正是 AI 行情已经回落。这提醒我们：AI 板块的回调首先表现为资金风格切换，而非业绩突然变差；如果切换延续，A股高估值算力链的估值扩张逻辑会先受到冲击。",
+    "source_name": "Financial Times",
+    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
   }
 }
