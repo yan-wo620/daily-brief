@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-29 11:57",
-  "count": 47,
+  "updated_at_bj": "2026-12-29 20:59",
+  "count": 48,
   "editions": [
+    {
+      "edition_id": "2026-12-29-evening",
+      "date": "2026-12-29",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "美芯片法案将管制延伸至模型权重，A股科技年线创疫情来最差，利率再压估值",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-29 20:58",
+      "file": "data/2026-12-29-evening.json"
+    },
     {
       "edition_id": "2026-12-29-noon",
       "date": "2026-12-29",
