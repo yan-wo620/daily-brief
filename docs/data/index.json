@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-29 05:40",
-  "count": 46,
+  "updated_at_bj": "2026-12-29 11:57",
+  "count": 47,
   "editions": [
+    {
+      "edition_id": "2026-12-29-noon",
+      "date": "2026-12-29",
+      "slot": "noon",
+      "slot_label": "午报",
+      "display_time": "13:00",
+      "headline": "A股科技爆发叠加国产超节点发布，特朗普拒签对华AI芯片限令",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-29 11:56",
+      "file": "data/2026-12-29-noon.json"
+    },
     {
       "edition_id": "2026-12-29-morning",
       "date": "2026-12-29",

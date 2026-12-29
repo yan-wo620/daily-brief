@@ -1,0 +1,597 @@
+{
+  "edition_id": "2026-12-29-noon",
+  "date": "2026-12-29",
+  "slot": "noon",
+  "slot_label": "午报",
+  "display_time": "13:00",
+  "slot_role": "中国全国局势与上午政策原文定调 + A股科技/AI/半导体主线催化 + 亚欧突发国际大事",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2026-12-29 11:56",
+  "generated_at_utc": "2026-12-29T03:57:43.756804+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 15364,
+      "completion_tokens": 9494,
+      "total_tokens": 24858,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4349,
+        "safety_tokens": 51
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 15108
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 243
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 18,
+      "kept": 18,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    }
+  ],
+  "headline": "A股科技爆发叠加国产超节点发布，特朗普拒签对华AI芯片限令",
+  "tldr": [
+    "A股午前科技爆发，三大指数集体收涨、超3400股飘红，网络安全、通信设备、半导体领涨，锂电池、煤炭、地产走弱。",
+    "摩尔线程发布MTT C256超节点，宣称10万亿参数模型训练性能超国际旗舰6%，国产算力从单卡对标转向系统级堆规模。",
+    "特朗普明确不签署限制AI芯片出口的法案，称会损害美中关系，但不阻挠其未经签字继续推进。"
+  ],
+  "ai_overview": "本时段最值得记的不是A股上涨本身，而是上涨的构成：半导体与通信设备领涨、锂电煤炭地产走弱，资金集中在“国产算力+网络安全”两条受政策与地缘驱动的线上。摩尔线程同场下发超节点、推理卡、个人卡三档产品，是国产算力从“补位”转向“体系化对标”的信号，但其“超越国际旗舰6%”的对标口径不透明，需用后续真实订单和软件栈验证。另一边，特朗普拒签AI芯片出口限令但不阻挠其生效，意味着管制收紧的方向并未反转，只是方式更政治化；叠加英伟达的走私调查升级，出口链条风险仍在累积，而非消退。",
+  "fund_radar": {
+    "stance": "偏暖",
+    "summary": "上午A股科技的爆发是政策未变调、国产算力有硬产品落地、外部管制压力暂缓的三重共振，但驱动力偏结构与情绪，不构成流动性方向改变。特朗普对AI芯片出口法案的处置方式仍需看最终是否签约生效，这决定后续外资风险偏好与国产替代节奏。半导体基金层面，系统级算力（互联、铜缆、液冷）比单一GPU标的更具确定性的产业逻辑。",
+    "watch_points": [
+      "特朗普是否以不签署方式“放行”法案，商务部后续出口管制细则与实体清单变化",
+      "摩尔线程新品订单与MUSA软件栈生态兑现度，能否从发布走到真实交付"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内盘面",
+      "title": "A股午评：科技爆发，三大指数收涨超3400股飘红",
+      "summary": "上午三大指数集体收涨，超3400只个股上涨；网络安全、通信设备、半导体大涨，锂电池、煤炭、房地产下跌。",
+      "detail": "中新网财经午间综述显示，12月29日上午A股呈明显的结构性科技行情：指数层面三大指数集体收涨，个股层面超3400只飘红；板块分化清晰，网络安全概念走强，通信设备与半导体涨幅居前，而锂电池、煤炭、房地产则出现下跌。素材未给出具体指数点位与涨跌幅数据，也未给出领涨股名单。从结构看，资金集中于受国产算力催化与安全事件驱动的科技子板块，资源与地产链则被抛在一旁，是典型的“产业事件驱动型”普涨，而非全面性流动性宽松推动。",
+      "ai_analysis": "这类行情的质量取决于是否有产业订单与政策落地接续，而非一上午的涨幅。网络安全与半导体同涨，说明资金在买“安全”和“自主算力”两条叙事；锂电池与地产同步走弱，意味着增量资金有限、更像存量调仓。对科技/AI/半导体基金持有人，这种分化日后的第二天缩量与否，比当日指数点位更有参考意义：若成交不放量，冲高更可能是情绪脉冲而非趋势确认。",
+      "why_it_matters": "结构性科技行情，资金集中于自主算力与安全叙事",
+      "importance": 3,
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+      "published_at": "2026-12-29T03:40:06+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "半导体催化",
+      "title": "摩尔线程发布MTT C256超节点：算力610 PFLOPS",
+      "summary": "由256颗MTT S6000组成，主打10万亿参数模型训推；称在Kimi训练性能上超“国际旗舰”6%。",
+      "detail": "在MUSA开发者大会·2026（MDC 2026）上，摩尔线程发布MTT C256超节点，定位AI工厂的算力底座，由256颗MTT S6000组成，面向10万亿级大模型训练与高并发云端推理，AI算力可达610 PFLOPS。硬件上拥有8192根高速铜缆、112Gbps互联，支撑256芯高带宽低延迟协同通信；显存统一编址37TB，聚合显存带宽1024TB/s，GPU间通信总带宽315TB/s。性能方面，官方称在Kimi K3.1 Pro模型训练性能上超越“国际旗舰（GBXXX NXX72）”6%；散热为90%液冷加三总线盲插高精度对准，支持L11整机柜交付。",
+      "ai_analysis": "国产算力真正的瓶颈不是单卡峰值，而是互联规模与软件栈。这次转向超节点，方向与行业一致，且直接拉动铜缆、液冷、高速互联与机柜交付等配套环节，这是A股算力链更实在的受益点。但“超越国际旗舰6%”的对标对象和基准条件被刻意模糊，且训练性能宣称高度依赖算子优化与并行效率，第三方不可验证。判断：产业方向是中长期利趋势，但具体数字目前是营销口径，需要对交付和生态兑现保持耐心。",
+      "why_it_matters": "国产算力竞争从单卡转向系统级，配套环节先受益",
+      "importance": 3,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/048/933.htm",
+      "published_at": "2026-12-29T03:09:46+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "出口管制",
+      "title": "特朗普不签AI芯片出口限制法案，称会损害美中关系",
+      "summary": "他称该法案会损害美中关系，但不阻挠法案未经其签字继续推进，管制方向未真正反转。",
+      "detail": "据BBC报道，美国总统特朗普明确表示不会签署一项对人工智能芯片出口设置严格限制的法案，理由是该法案将损害美国与中国的关系。但他同时表示，会允许该法案在没有他签字的情况下继续推进——即不主动阻挠其以其他程序方式生效。素材未披露法案的具体名称、限制条款细节、生效时间表，也未说明国会此前表决情况与白宫后续的行政配套措施，因此目前可确认的仅是总统在这一项法案上的处置态度，而非美国AI芯片出口管制整体框架的松紧转向。",
+      "ai_analysis": "需要警惕把“不签”误读为“放松”。总统只是不愿背书，并未阻止，意味着收紧的法律框架仍可能落地，同时保留总统在行政层面灵活加码的空间——这是政治成本最低的做法。对国内市场，短期情绪面偏暖、映射到国产算力与半导体自主叙事；但中期出口链条的实际约束仍取决于行政细则与实体清单，不确定性并未消除。基金层面，不宜把这条当作风险解除信号。",
+      "why_it_matters": "拒签不等于放行，管制框架仍在推进",
+      "importance": 3,
+      "source_name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:29:23+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "半导体催化",
+      "title": "摩尔线程发布MTT T1000推理GPU与S180个人显卡",
+      "summary": "T1000配192GB显存、原生FP4，可单卡支撑中小企业推理；同场发布96GB显存的MTT S180。",
+      "detail": "同一场MUSA开发者大会上，摩尔线程发布数据中心级AI推理GPU MTT T1000，支持原生FP4精度、搭载192GB大显存，官方称“一般中小企业买一张卡就可以完成推理”。为更强推理需求，还推出可插32张MTT T1000的MTT C32超节点，AI算力可达28 PFLOPS，宣称单卡吞吐超越国际主流30%、视频生成性能达国际主流3.5倍。同场另有面向个人智算的MTT S180，96GB显存、渲染算力57.6 TFLOPS、稠密AI算力920 TFLOPS、显存带宽920GB/s，官方称将全部指令集重新改写。",
+      "ai_analysis": "三档产品（训练超节点／推理单卡／个人卡）同时铺开，说明国产GPU厂商在走“全场景覆盖”路线，意图把生态从数据中心延伸到开发者端。对产业是正面信号，尤其推理侧对成本更敏感、对算力峰值依赖更低，是国产替代最容易切进去的战场。但“超越国际主流30%”“3.5倍”这类对比缺少模型、批次与精度口径，属营销性描述；真正的护城河是软件栈兼容与迁移成本，这需要数年而非一次发布会。",
+      "why_it_matters": "推理与个人端是国产GPU最容易切入的场景",
+      "importance": 2,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/048/915.htm",
+      "published_at": "2026-12-29T02:54:52+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "英伟达调查",
+      "title": "新加坡成为首个就英伟达芯片丑闻起诉Megaspeed的国家",
+      "summary": "公司因涉嫌芯片走私及前高管与黄仁勋的私人关系受审查；对英伟达与黄仁勋的调查同步加深。",
+      "detail": "据BBC报道，新加坡成为首个就英伟达芯片丑闻对Megaspeed提起指控的国家。该公司目前处于审查之下，事由包括涉嫌芯片走私，以及一名前高管与英伟达首席执行官黄仁勋之间的私人关系。同期The Verge报道称，围绕英伟达及黄仁勋的调查正在加深。素材未给出新加坡方面的具体指控罪名、罚则或案件时间表，也未说明英伟达本身的应对声明。这是继前期“中介团伙贿赂英伟达高管以换取AI芯片流向中东”报道之后，案件进入司法追责阶段的进展。",
+      "ai_analysis": "事件性质从媒体爆料升级为国家司法行动，对英伟达的核心业务影响暂时有限，但对“高端GPU灰色流通通道”的威慑是实质性的。真正的二阶影响是合规成本上升：云厂商与渠道商的转售审查会更严，中东等第三地算力采购路径可能被压缩，从而改变区域算力扩张节奏。对A股而言，这是对国产算力的间接偏正面扰动，但更多是情绪面；需关注是否有更多国家跟进起诉，那才是链条级别的信号。",
+      "why_it_matters": "GPU灰色流通进入司法追责阶段，合规成本上升",
+      "importance": 2,
+      "source_name": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:37:58+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "美给古巴“短”窗口谈判，特朗普称打击仅“第一阶段”",
+      "summary": "特朗普未列明具体要求，威胁若哈瓦那拒绝谈判将进一步动武；多方谴责，有官员质疑打击理由。",
+      "detail": "据《金融时报》报道，在美军对古巴发动打击之后，美国给古巴留下了一个“短”的谈判窗口；特朗普拒绝列明具体诉求，但威胁若哈瓦那抗拒谈判将进一步采取军事行动。此前他称美军在其指示下对哈瓦那的军事设施发动“精准打击”，摧毁“数量相当庞大”的武器，并已宣布由国务卿鲁比奥在未来数日与古巴高层会谈（中新网）。《华尔街日报》称特朗普把此次行动定义为“第一阶段”，同时有官员对无人机理由提出质疑；报道还提到伊朗拒绝美方最新的直接谈判尝试，以及国际领导人以谴责为主。",
+      "ai_analysis": "关键不在打击规模（有限），而在它建立了“先动手再谈判”的范式，并以“第一阶段”预留升级空间。这使加勒比海从低关注度区域变成地缘风险敞口，也挤压了美国在其他方向（伊朗、俄乌）的外交资源与政治资本。对市场而言，这是风险溢价而非盈利冲击：能源、航运与避险资产的敏感度高于科技股。真正的观察点是谈判是否在数日内启动、以及古巴内部是否出现大规模镇压与动荡。",
+      "why_it_matters": "先打击后谈判的范式成形，地缘风险溢价上升",
+      "importance": 2,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+      "published_at": "2026-12-28T18:48:58+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "CEO发言",
+      "title": "纳德拉公开质疑AI：人们会变得更好吗，要给Agent装刹车",
+      "summary": "微软CEO公开怀疑AI是否让人过得更好，警告AI支出狂热，并主张对AI代理设“紧急刹车”。",
+      "detail": "微软首席执行官萨提亚·纳德拉近期一系列表态被多家媒体记录：GeekWire报道他公开质疑“人们是否会因此过得更好”；Fortune报道他把AI时代类比文艺复兴——天才涌现的同时伴随瘟疫与血腥战争；24/7 Wall St.报道他希望为AI代理设置“紧急刹车”；Yahoo Finance报道他对当前AI支出狂热发出警告。素材未给出这些表态的完整原文与具体场合，也未附微软官方的战略调整说明，可确认的是他在不同公开场合反复表达对AI社会后果、代理自主性与资本开支节奏的审慎态度。",
+      "ai_analysis": "一位从AI浪潮中获益最大的CEO公开泼冷水，通常是三种动机交织：一是对真实工业节奏的判断（算力与投资回报错配），二是前瞻性的监管卡位——把“安全刹车”写成行业标准，谁参与制定谁受益，三是为自家支出节奏预留解释空间。对A股科技基金的直接含义：如果这种论调扩散到更多大厂财报电话会，AI资本开支预期的上行斜率可能被削平，光模块、服务器等高弹性环节的估值对这类言论最敏感。要当作潜在的趋势转折信号盯着，而非单日噪音。",
+      "why_it_matters": "大厂CEO开始为AI资本开支预期降温",
+      "importance": 2,
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzNhWGdRVjhuckpEN3Q0VnNXTDVjR0ZRZ0g4SlBHQzd4YThhUlRJbXhRRzVUUy1GamtNajVDWm1helA0MUxZX2FOT2lWSjQzVG4yZjlMZWNVWjRyTlRfS1VLR1JQVVFsQmRUU0FQU01QaWMxYzF2dHZ2c3NGT2pvZVJnVXlQZVZFT05Mc3ljaU13SzdfY3BJUkJKdmtDRkZQdWVjZGxVMXU4Mkh3S2dpakRBSXNKYkFQSkln?oc=5",
+      "published_at": "2026-12-28T20:11:02+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "国会博弈",
+      "title": "民主党1月3日夺回两院，手握战争权力反制古巴打击",
+      "summary": "候任众议长Jeffries要求同僚“用尽所有可用工具”回应古巴打击，将用新多数权力掣肘白宫。",
+      "detail": "Axios报道称，候任众议院议长、纽约州民主党人哈基姆·杰弗里斯周一晚间对党内同僚表示，他们必须“使用一切可用的工具”来回应特朗普政府对古巴的打击。报道指出，民主党将于1月3日正式重新掌控参众两院，并计划运用这一多数权力来阻挠总统的最新对外军事干预；即将上任的众议院相关委员会也将介入。《金融时报》同样报道，特朗普将因古巴打击与众议院发生正面冲突，民主党承诺提出限制军事动武的动议，双方围绕总统战争权力产生对撞。Axios另一篇报道显示，共和党内部对这次打击既有欢呼也有批评。",
+      "ai_analysis": "这决定了古巴行动能否延续。“第一阶段”的宣布成本很低，但持续军事行动需要的拨款、授权与政治容忍，在1月3日后将立刻变贵。这意味着更可能的路径是仓促的谈判与象征性收尾，而不是长期战事——除非出现新的高关注度事件。对市场的影响主要通过两条渠道：一是避险和能源，二是白宫在外交与国内议题上被掣肘导致的政策不确定性上升。同时要注意，这种两党对撞也会波及后续预算与产业法案的处理效率。",
+      "why_it_matters": "1月3日新国会就位，海外军事行动的政治成本骤升",
+      "importance": 2,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+      "published_at": "2026-12-28T23:46:23+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "中美立场",
+      "title": "王毅：反对华盛顿任意对古巴动武，支持古巴维护主权尊严",
+      "summary": "王毅在北京年度外交研讨会上“反对美国任意使用武力”，谴责公然违反国际法，力挺哈瓦那。",
+      "detail": "据《南华早报》报道，中国外交部长王毅在北京一场关于全球事务与中国外交的年度研讨会上表示，中国支持古巴维护国家主权与尊严，反对华盛顿任意对古巴使用武力，并谴责其所称的公然违反国际法的行为。他还在讲话中说，“我们反对美国再次任意使用武力”。与此同时，中新网援引法新社报道称，特朗普已于28日表示，美国国务卿鲁比奥将在未来数日同古巴高层领导人会谈，并在美国对古巴实施打击之后向古巴政府发出警告。",
+      "ai_analysis": "这是典型的低成本立场表达：用国际法和主权话语占据道义高地，为与美方在其他议题上的谈判积累筹码，但并未承诺任何实质性支持。真正需要观察的不是表态强度，而是中国是否在拉美加大经贸与基础设施投入——那才是有财务含义的动作。对A股读者，这条本身不构成交易信号，但它把中美博弈的战场从芯片与关税扩展到了第三方国家立场，意味着双边摩擦的“议题清单”在变长。",
+      "why_it_matters": "中方以低成本外交表态积累谈判筹码",
+      "importance": 1,
+      "source_name": "SCMP China",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+      "published_at": "2026-12-29T03:34:46+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "网络安全",
+      "title": "香港资料外泄事故激增，专家警告AI改变网络攻击",
+      "summary": "BBC中文报道香港数据泄露激增，专家称当前只是第一波，未来或出现针对金融机构的第二波。",
+      "detail": "BBC中文报道指出，香港近年资料外泄事故激增，有专家警告目前的资料外泄浪潮只是第一波网络攻击，未来或会出现针对金融机构的第二波攻势，并分析了AI技术如何改变攻击方式与效率。同期Ars Technica的年度综述认为，2026年是AI永久改变安全的一年，其正面与负面效应并存且含较多夸大成分；Hacker News上一条热度约48分的消息则显示Springer Nature网站在遭受网络攻击后离线数日，科研访问中断。",
+      "ai_analysis": "这条与上午A股网络安全概念走强是同一枚硬币的两面：AI让攻击的边际成本大幅下降、让防御的人力需求上升。这意味着网络安全支出更可能成为刚性预算，而非可压缩的IT开支，产业逻辑比一次性事件驱动更扎实。但也要清醒：板块内多数公司规模小、业绩兑现慢，概念弹性大于财务弹性；判断标准应放在续费率和政府/金融订单上，而不是单日的消息热度。",
+      "why_it_matters": "AI降低攻击成本，安全支出趋向刚性化",
+      "importance": 1,
+      "source_name": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:43:50+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "opendatalab/MinerU",
+      "pitch": "把复杂PDF与Office文档转成LLM可读的markdown/JSON，喂给Agent工作流。",
+      "ai_take": "火是因为它解决RAG最脏的一环——文档解析；做企业知识库与Agent应用的开发者可直接跟进。",
+      "language": "Python",
+      "stars_today": "+1,071",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "pitch": "GPU加速仿真与机器人、机器学习计算的Python框架。",
+      "ai_take": "英伟达官方出品，价值在物理仿真与机器人管线；普通用户不必看，做具身智能的开发者值得研究。",
+      "language": "Python",
+      "stars_today": "+680",
+      "url": "https://github.com/NVIDIA/warp"
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "pitch": "一个命令行让Agent读取Twitter、Reddit、YouTube、GitHub、B站、小红书，号称零API费。",
+      "ai_take": "痛点精准、星速最快，但高星也可能意味着合规风险高发；建议先观望再用于生产环境。",
+      "language": "Python",
+      "stars_today": "+2,232",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "Google",
+      "kind": "优惠/额度",
+      "title": "Antigravity假日加量：更多Gemini，重置日期不变",
+      "detail": "Digg报道称Google为Antigravity用户提供假日额度赠礼——可用的Gemini配额更多，但额度重置日期保持不变。具体增量数值素材未披露。",
+      "ai_take": "是节日期限的营销加量而非定价体系改动，重置日不变意味着标准规则没松动，适合短期刷量而非重新规划用量。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxdWVZbklSX2R6YnU3YTZubjNQSU0xdjJVNzl1ZWVwZUViYVdNRUdBUkxKVTA1NEpZOE9WdWg1NWJoR0tr?oc=5"
+    },
+    {
+      "company": "Google / Anthropic",
+      "kind": "模型/产品",
+      "title": "第三方对比：Gemini Helium输入$1.50 vs Claude Opus 5.6 $4",
+      "detail": "第三方分析站 shattered.io 的对比文章称，Gemini Helium 的输入价格为每百万tokens 1.50美元，Claude Opus 5.6 为4美元；OrcaRouter 另有文章称按具体任务折算后成本排序会翻转。以上均为第三方测算，非厂商官方定价公告。",
+      "ai_take": "标价便宜不等于总成本低，任务级消耗才决定账单；这类对比对选型有用，但需自己跑一遍真实工作负载验证。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONGdHcmd0ZFFBdDg2X0NJN2hhRDRvWXlnV0JxNy1WaXlHWFhrZHBHSDhFa3hLVFdrekM3bGU4Ynh2bXl4UllVQ3BEZ2FwendmRVA2NGI3ZjlyVW1ieVJWQmE3VG5EYnVtRjdNeVc3amdjNjdkSC1GNlc1a0Z2OFJJUzV1SQ?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "Google禁止Gemini协助破解广泛使用的加密",
+      "detail": "The Next Web报道，Google已禁止其Gemini模型协助破解被广泛使用的加密，即对模型在密码学攻破类请求上设置明确边界。素材未披露该限制的技术实现与生效方式。",
+      "ai_take": "模型能力越强，厂商越会把涉及密码学破译的请求拦在门外；这是前沿厂商自觉划界的信号，对开发者意味着别把安全测试依赖在通用大模型上。",
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGNmei1qdFJtQ05zUk5XRWswYTV1ZlRKX3ppSlE1RklHaVlUV3ZNVmN0SHhLQ3A0NV94U2RGMDd0QTJpNnJRWjE2TDFrbzdsdk9PMzU5LVVPYmprYWNBcXd6R1JUYS10Yi1kdVF0VUh1dXlfRm1CVmpiMlJPSlhscQ?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "排雷：堆卡堆出来的算力，可能被芯片架构瓶颈吃掉",
+    "takeaway": "威斯康星大学麦迪逊分校与加州大学戴维斯分校的研究系统刻画了Chiplet GPU在并发计算与通信下的表现，指出跨die同步、共享I/O争用等四类架构层面的根因，导致LLM服务效率并不随封装规模线性提升。这为今天国产超节点“堆芯、堆铜缆、堆带宽”的叙事提供了必要的反向视角：互联拓扑、同步开销与调度软件，才是同规格算力能否兑现为有效吞吐的真实分水岭。",
+    "source_name": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/"
+  }
+}
