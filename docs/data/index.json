@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-31 20:40",
-  "count": 53,
+  "updated_at_bj": "2027-01-01 02:57",
+  "count": 54,
   "editions": [
+    {
+      "edition_id": "2027-01-01-morning",
+      "date": "2027-01-01",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "油价跳涨与美债收益率上行压制科技估值，AI交易开始被反向检验",
+      "item_count": 11,
+      "generated_at_bj": "2027-01-01 02:56",
+      "file": "data/2027-01-01-morning.json"
+    },
     {
       "edition_id": "2026-12-31-evening",
       "date": "2026-12-31",
