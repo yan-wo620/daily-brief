@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2026-12-31 09:54",
-  "count": 52,
+  "updated_at_bj": "2026-12-31 20:40",
+  "count": 53,
   "editions": [
+    {
+      "edition_id": "2026-12-31-evening",
+      "date": "2026-12-31",
+      "slot": "evening",
+      "slot_label": "晚报",
+      "display_time": "20:00",
+      "headline": "特朗普关税与对华汽车禁令齐发，英伟达CEO去留震动AI主线",
+      "item_count": 10,
+      "generated_at_bj": "2026-12-31 20:39",
+      "file": "data/2026-12-31-evening.json"
+    },
     {
       "edition_id": "2026-12-31-morning",
       "date": "2026-12-31",
