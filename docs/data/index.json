@@ -1,7 +1,18 @@
 {
-  "updated_at_bj": "2027-01-01 10:04",
-  "count": 55,
+  "updated_at_bj": "2027-01-02 02:59",
+  "count": 56,
   "editions": [
+    {
+      "edition_id": "2027-01-02-morning",
+      "date": "2027-01-02",
+      "slot": "morning",
+      "slot_label": "晨报",
+      "display_time": "06:00",
+      "headline": "中国AI法草案设域外管辖，美管制新法生效，两年期美债创52周新高",
+      "item_count": 11,
+      "generated_at_bj": "2027-01-02 02:58",
+      "file": "data/2027-01-02-morning.json"
+    },
     {
       "edition_id": "2027-01-01-noon",
       "date": "2027-01-01",
