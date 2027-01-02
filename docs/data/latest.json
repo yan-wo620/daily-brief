@@ -1,35 +1,35 @@
 {
-  "edition_id": "2027-01-02-noon",
+  "edition_id": "2027-01-02-evening",
   "date": "2027-01-02",
-  "slot": "noon",
-  "slot_label": "午报",
-  "display_time": "13:00",
-  "slot_role": "中国全国局势与上午政策原文定调 + A股科技/AI/半导体主线催化 + 亚欧突发国际大事",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "display_time": "20:00",
+  "slot_role": "今日中美与世界核心定调 + 大厂CEO发言与美东早间记者快讯 + 1条深度排雷/半导体或华尔街视角",
   "fund_focus": "A股 科技 / AI / 半导体",
-  "generated_at_bj": "2027-01-02 10:09",
-  "generated_at_utc": "2027-01-02T02:10:48.013434+00:00",
+  "generated_at_bj": "2027-01-02 19:42",
+  "generated_at_utc": "2027-01-02T11:44:08.662411+00:00",
   "llm": {
     "mode": "deepseek",
     "model": "deepseek-flash",
     "usage": {
-      "prompt_tokens": 16642,
-      "completion_tokens": 14897,
-      "total_tokens": 31539,
+      "prompt_tokens": 16737,
+      "completion_tokens": 16149,
+      "total_tokens": 32886,
       "prompt_tokens_details": {
         "cached_tokens": 256
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 11033,
-        "safety_tokens": 71
+        "reasoning_tokens": 11899,
+        "safety_tokens": 46
       },
       "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 16386
+      "prompt_cache_miss_tokens": 16481
     }
   },
   "source_stats": {
     "total_sources": 37,
     "ok_sources": 37,
-    "total_items": 248
+    "total_items": 247
   },
   "source_status": [
     {
@@ -38,7 +38,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 10,
-      "kept": 10,
+      "kept": 8,
       "error": null
     },
     {
@@ -47,7 +47,7 @@
       "group": "ai_github",
       "ok": true,
       "fetched": 6,
-      "kept": 4,
+      "kept": 6,
       "error": null
     },
     {
@@ -55,7 +55,7 @@
       "name": "Hacker News",
       "group": "ai_github",
       "ok": true,
-      "fetched": 17,
+      "fetched": 18,
       "kept": 17,
       "error": null
     },
@@ -191,7 +191,7 @@
       "group": "china_macro_fund",
       "ok": true,
       "fetched": 8,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -366,223 +366,256 @@
       "error": null
     }
   ],
-  "headline": "美以对伊升级至斩首最高领袖，中国算力与芯片价格信号升温",
+  "headline": "美伊战火重启、民主党将掌众院，AI 补贴退潮现涨价信号",
   "tldr": [
-    "美以发动“真实同盟”行动并试图刺杀伊朗最高领袖，伊朗以无人机反击，中东战争重启。",
-    "中国移动明年算力投资超千亿元，但超节点采购存在卡点，国产算力落地节奏受关注。",
-    "谷歌Antigravity重置Gemini额度，同时Altman称模型已在重要方面超越人类并呼吁监管。"
+    "特朗普赶在民主党接管众院前把对伊战争升级到动用“炸弹之母”，战争权力与军费拨款将成为新战场。",
+    "海湾国家最后一刻劝阻无效、如今面临伊朗报复，能源与航运风险溢价重新定价。",
+    "Google 一边重置 Gemini 额度、一边被报道 Flash API 提价一倍，AI 补贴周期开始收尾。"
   ],
-  "ai_overview": "本时段真正的主线不是单一战场，而是美国同时用军事威慑与科技限制维持主导，却面临伊朗反击、库存与国会掣肘；中国则以千亿算力投资、消费贷贴息和芯片自主叙事稳内需与产业预期。大厂一边重置Gemini额度、一边让Altman谈监管，说明AI竞争正从“抢用户”转向成本、算力与合规约束。市场容易只盯战争标题，忽略芯片/内存涨价与超节点采购卡点对算力兑现的拖累。",
+  "ai_overview": "本期主线是政治与成本同时结算：特朗普赶在民主党接管众院前把战争升级到动用“炸弹之母”，代价是海湾从后方变前线、能源与通胀风险重新定价。科技侧同步换挡——Google 一边重置额度一边被报道把 Flash API 提价一倍，Gemini 4 代码被窃，Anthropic 把安全列为 2027 首要任务，黄仁勋被拖入政治攻防。2026 年“工具循环”的红利正在变成 2027 年的算力与合规账单。市场最容易忽略的两点：AI 隐私事件已从口碑问题变成企业采购门槛；Qwen 系权重成为海外个人微调的默认底座，国产开源的渗透比出口管制叙事更真实。",
   "fund_radar": {
-    "stance": "中性观望",
-    "summary": "美以对伊战争重启抬高风险溢价，但国内算力投资超千亿、消费贷贴息延续提供政策托底；芯片/内存/电池涨价已传导至车企补贴收缩，说明AI硬件成本压力真实。对A股科技/AI/半导体基金，更应跟踪算力采购落地与存储涨价受益链，而非追逐战争主题。",
+    "stance": "偏谨慎",
+    "summary": "外部变量是中东风险溢价回升与海外 AI 补贴退潮：油价、航运保险与美债避险情绪会通过风险偏好传导到 A 股科技板块；但 Gemini Flash 若真提价，海外调用成本上行会抬升国产推理卡、本地部署与国产开源模型的自建性价比，中期并不利空主线。本期素材无美联储新表态，别把地缘情绪当政策信号。",
     "watch_points": [
-      "中国移动超节点采购招标与交付节奏",
-      "存储芯片、内存价格及AI服务器订单",
-      "美以是否扩大打击至伊朗能源设施与海峡航运"
+      "中东局势是否扩散到海湾产油设施与海峡航运，进而影响能源与通胀定价",
+      "Gemini Flash API 涨价是否被官方价目表确认，及其对国产推理与本地部署的比价效应",
+      "黄仁勋赴国会与特朗普公开表态之后，对华销售与出口管制口径是否有变化"
     ]
   },
   "items": [
     {
       "id": "item-01",
-      "category": "world",
-      "category_label": "世界大事",
-      "tag": "国际局势",
-      "title": "美以对伊朗发动大规模打击，行动代号“真实同盟”",
-      "summary": "美以周五对伊朗多地发动大规模打击，行动代号“真实同盟”，中东战争重启。",
-      "detail": "据Axios，美国和以色列军方周五对伊朗多个目标发动大规模打击，以色列官员称行动代号“真实同盟”（Operation True Alliance）。报道指出，这是在经济施压与外交努力未能结束战争后，重大战斗重新启动；伊朗国家媒体称德黑兰、库姆、伊斯法罕、卡拉季等多地发生袭击。美以同步出手意味着冲突从代理摩擦升级为直接军事打击，地区风险迅速外溢。",
-      "ai_analysis": "这不是普通报复，而是试图用高强度空袭重置吓阻。二阶影响是油价、航运与全球风险偏好，但对中国科技基金更直接的传导是风险溢价压制估值、国产替代叙事强化。短期看情绪冲击，长期看美国多线消耗是否削弱其科技管制执行力。",
-      "why_it_matters": "美以直接开战，全球风险溢价重新定价。",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美国国会",
+      "title": "民主党众院亮出25项优先法案，伊朗与AI在列",
+      "summary": "众议院民主党公布25项优先法案，涵盖伊朗、AI与胰岛素，部分法案将提前与白宫正面对峙。",
+      "detail": "Axios 报道，众议院民主党在周五公布了 25 项法案与决议清单，作为第 120 届国会周日（1 月 4 日）开幕后的优先事项。清单标题直指“伊朗、AI 与胰岛素”：部分是两党共识立法，另一些会在医保与外交上提前与特朗普政府正面碰撞。该清单随新众院的一揽子议事规则同步发布。时点上与特朗普对伊朗大规模用武叠加，战争权力法与军费拨款将成为最直接的制度摩擦点。",
+      "ai_analysis": "这是本期最被低估的硬变量：民主党掌院后，伊朗战事的战争权力、军费与对外军售都会成为卡口，政策不确定性上升；AI 相关立法进入优先清单，意味着隐私、数据使用与模型监管的听证会会加速。对 A 股科技/AI 基金，这不改变产业周期，但会放大美债与美股科技股的波动，再通过情绪与外资流向传导过来。",
+      "why_it_matters": "战争权力与 AI 立法同时上桌，政策摩擦将放大波动。",
       "importance": 3,
       "source_name": "Axios",
-      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-      "published_at": "2027-01-02T01:31:16+00:00"
+      "url": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+      "published_at": "2027-01-02T03:48:37+00:00"
     },
     {
       "id": "item-02",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
+      "category": "world",
+      "category_label": "世界大事",
       "tag": "国际局势",
-      "title": "以色列被指试图刺杀伊朗最高领袖哈梅内伊",
-      "summary": "消息称以色列在马什哈德试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
-      "detail": "据Axios引述三名知情人士，以色列在伊朗东北部城市马什哈德试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。报道称，这是不到一年内第二次针对伊朗最高领袖的斩首行动；此前的第一次发生在战争初期，并导致哈梅内伊的父亲身亡。若消息成立，行动目标已从军事设施转向政权核心，伊朗报复几乎不可避免，冲突升级为政权生存之争。",
-      "ai_analysis": "斩首行动把战争从“打设施”推向“打政权”，谈判空间被压缩。对市场而言，最大风险不是单次袭击，而是伊朗是否封锁海峡或攻击海湾能源设施；对A股，短期风险偏好承压，能源与军工主题波动加大，但科技主线更受制于全球流动性。",
-      "why_it_matters": "斩首行动令伊朗战争滑向政权生存战。",
+      "title": "美军对伊朗投放“炸弹之母”，近十年首次实战",
+      "summary": "美军本轮打击动用GBU-43大型空爆弹，由C-130投放，目标是伊朗一座岛屿，为近十年首次使用。",
+      "detail": "据 Axios 报道，美军在本轮对伊朗的打击中投放了 GBU-43“大型空爆弹”（Massive Ordnance Air Blast，俗称“炸弹之母”MOAB），由 C-130 运输机投放，命中一座岛屿上的目标（原文对岛屿具体用途的描述被截断）。这是美军近十年首次在实战中使用该弹，上一次是用于阿富汗打击 ISIS 隧道设施。MOAB 是美国武器库中当量最大的非核武器，通常被视为攻坚与威慑兼备的弹药。",
+      "ai_analysis": "“炸弹之母”更多是政治信号而非战术必需：在多轮打击之后仍升级到最大非核武器，说明目标是对伊朗决策层与海湾观望者施压，而不是追求效率。市场传导路径是油价→航运保费→全球风险偏好，对半导体与 AI 主线没有直接冲击，但会抬高美债与美元避险需求，间接压制高估值成长板块的风险溢价。",
+      "why_it_matters": "最大非核武器登场，意在威慑而非速战。",
       "importance": 3,
       "source_name": "Axios",
-      "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-      "published_at": "2027-01-01T23:06:22+00:00"
+      "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+      "published_at": "2027-01-02T02:44:31+00:00"
     },
     {
       "id": "item-03",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "中美博弈",
-      "title": "美国禁售中国汽车至2042年，北京批保护主义",
-      "summary": "美国禁止中国汽车在美销售至2042年，称保护本土产业，北京批保护主义。",
-      "detail": "BBC中文报道，美国禁止中国汽车在美销售至2042年，理由是保护本土产业免于“灭绝级”威胁；北京批评此举是保护主义，并警告可能加剧美中关系紧张。禁令把汽车竞争直接安全化，时间跨度长达十余年，意味着中国车企进入美国市场的大门被长期关闭，也让智能电动车、车载芯片与软件生态的阵营化进一步固化。",
-      "ai_analysis": "这不是汽车关税，而是产业准入的长期封锁。对中国车企是市场损失，对国内产业链反而强化“去美国化”与替代；但需警惕欧盟跟进。对A股科技/半导体基金，汽车芯片和智能化出海逻辑要按区域重估，不能只看国内销量。",
-      "why_it_matters": "中美汽车产业进入长期阵营化封锁。",
-      "importance": 3,
-      "source_name": "BBC中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T06:00:16+00:00"
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "战况更新",
+      "title": "特朗普公布打击地图：伊朗27省159地遇袭",
+      "summary": "特朗普在社媒发布地图展示对伊打击范围，报道称伊朗27省159个地点发生爆炸袭击，美以同步通报战况。",
+      "detail": "中新网综合外媒 1 月 2 日报道，美国总统特朗普在社交媒体发布了一张地图，显示美军对伊朗的袭击情况；报道称伊朗 27 个省、159 个地点发生爆炸袭击。美方与以色列方面同时通报战况。这是本轮行动后美方首次以图示方式公开打击的覆盖范围，伊朗方面已表态反击，多个中东国家面临导弹威胁。",
+      "ai_analysis": "公开打击地图是典型的双用途动作：对外威慑伊朗决策层，对内为可能持续的长期行动预热舆论。对读者来说，这类信息的价值不在爆炸地点的数字，而在于它暗示行动节奏不会很快收尾；真正需要盯的是海湾能源出口与航运是否受影响，那才是能传导到资产价格的变量。",
+      "why_it_matters": "美方以公开地图升温威慑，数字本身不是重点。",
+      "importance": 2,
+      "source_name": "中新网时政滚动",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759056.shtml",
+      "published_at": "2027-01-02T11:35:08+00:00"
     },
     {
       "id": "item-04",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "算力投资",
-      "title": "中国移动明年算力投资超千亿，超节点采购存卡点",
-      "summary": "中国移动明年算力投资超千亿元，报道提示超节点采购存在卡点。",
-      "detail": "据同花顺财经，中国移动明年算力投资将超过千亿元，报道同时抛出“超节点采购先卡在哪”的问题，显示超节点这一新形态的采购环节存在不确定性。中国移动是国内算力资本开支最大的运营商之一，其投资规模对AI服务器、交换与光互联、液冷等产业链有风向标意义；但采购卡点意味着预算转化为订单和收入的节奏可能慢于市场线性预期。",
-      "ai_analysis": "需求端不是问题，瓶颈在交付与采购。超节点采购卡点会压制短期算力订单兑现，却也强化国产供应链替代与招标重构的机会。对基金，别把“投资额”直接等同“收入”，要跟踪招标、交付和国产比例。",
-      "why_it_matters": "算力投资超千亿，但订单兑现取决于超节点采购。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "能源风险",
+      "title": "海湾盟友曾劝特朗普别动手，如今面临伊朗报复",
+      "summary": "海湾国家最后一刻劝阻无效，现需自保并抢救外交渠道，能源市场已受扰动。",
+      "detail": "Axios 报道，在特朗普与以色列重新发动对伊攻势前，海湾地区领导人曾在最后时刻向特朗普提出劝阻，但未被采纳；周五起，美国的湾盟友一方面忙于自卫与拦截，一方面试图挽救外交努力。报道指出，这场升级已使中东局势失稳、扰乱全球能源市场，并在全球普遍的生活成本压力下加剧了经济负担。",
+      "ai_analysis": "关键信息不是“盟友不满”，而是美军基地、后勤与石油、主权基金的资金中枢都在海湾：一旦报复波及产油设施或海峡航运，风险会从地缘溢价直接变成通胀与利率变量。对 A 股科技/AI 基金来说，这是通过风险偏好与全球流动性传导的负面因子，并非相关产业本身的利空，别把地缘波动错读成产业周期见顶。",
+      "why_it_matters": "海湾从后方变前线，能源与通胀被重新定价。",
       "importance": 2,
-      "source_name": "A股科技AI半导体主线",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VZGlNVDhoejBKMVU3bllTVE9jSTh3bjczcmN1UEgxUTlFcWlHNnNPZTM1cHpZVEN4cEs0UU5wVHNhUENwakVmZE9FVWoyc0hCV2lscjV0ZXpFYnAtVko1UA?oc=5",
-      "published_at": "2027-01-02T01:39:37+00:00"
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
+      "published_at": "2027-01-02T02:32:33+00:00"
     },
     {
       "id": "item-05",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "国内政策",
-      "title": "个人消费贷等4类贷款延续财政贴息，年化1个百分点",
-      "summary": "1月1日起个人消费贷、信用卡分期等4类贷款延续财政贴息，年化1个百分点。",
-      "detail": "中新网财经报道，工行、农行、中行等多家银行日前发布个人消费贷款贴息实施细则。自1月1日起，居民申请个人消费贷款和信用卡分期，符合条件的消费可享受最长1年的财政贴息，贴息比例为年化1个百分点；已签署相关贴息服务协议的客户无需重新签约。报道称个人消费贷等4类贷款延续享受财政贴息政策。该政策意在降低居民消费融资成本，托底内需。",
-      "ai_analysis": "这是财政直补消费的延续，不是强刺激，信号意义大于总量。对A股，利好消费信贷与可选消费情绪，但对科技基金更多是宏观托底、改善风险偏好。需要观察贴息是否带动真实消费，而非仅置换存量贷款。",
-      "why_it_matters": "消费贷贴息延续，政策托底内需预期。",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "对华布局",
+      "title": "SCMP：美国转向亚太盟友补武器产能缺口",
+      "summary": "美方正把亚太盟友纳入弹药与装备产能网络，构建可在靠近中国区域持续作战的工业架构。",
+      "detail": "南华早报报道，美国正越来越多地转向亚太盟友与伙伴，填补其武器与弹药生产的缺口，并建立一个区域产业网络，以便在靠近中国的区域更好地维持军事行动。报道指出，外界注意力多集中于美军轮换部署、导弹部署与基地准入，但产业层面的整合可能形成更持久的军事架构。",
+      "ai_analysis": "这条是“产能即威慑”：弹药、造船、零部件一旦与日韩澳形成长期分工，供应链阵营化会进一步固化，对华出口管制、投资审查与关键零部件许可只会更严。反过来，这会持续强化国内军工电子、功率器件与半导体设备的替代动力——属于中期结构性变量，不是一两天行情能反映完的。",
+      "why_it_matters": "武器产能阵营化，比航母部署更持久。",
       "importance": 2,
-      "source_name": "中新网财经",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
-      "published_at": "2027-01-02T01:19:39+00:00"
+      "source_name": "SCMP China",
+      "url": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps",
+      "published_at": "2027-01-02T10:05:05+00:00"
     },
     {
       "id": "item-06",
-      "category": "ai_github",
-      "category_label": "AI与开源",
-      "tag": "AI动向",
-      "title": "LLM年度复盘：2026是“工具循环”年",
-      "summary": "Simon Willison年度复盘：2026是LLM“工具循环”年，智能体与AI写码成常态。",
-      "detail": "Simon Willison在年度回顾《2026 in LLMs: The year of tools in a loop》中称，2026年是LLM的非凡一年：AI实验室找到了商业模式，Anthropic因此获得万亿美元级IPO；智能体已成为一类有用的软件，软件开发实践几乎被彻底改变，“95%的代码由AI编写”不再令人惊讶。他还提到AI在数学、密码学和游戏开发等领域的进展。文章的核心判断是“工具在循环中”成为这一年LLM落地的主形态。",
-      "ai_analysis": "这篇复盘的价值在于给出产业分水岭：模型能力竞争转向工具调用与工作流闭环，商业价值从API转向能交付结果的智能体。对A股，算力需求仍真实，但应用层估值要按“能否闭环收费”重估；对个人，会用工具编排比会写提示词更重要。",
-      "why_it_matters": "LLM竞争进入工具循环与智能体落地阶段。",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "定价变化",
+      "title": "报道：Gemini API 的 Flash 档位价格上调一倍",
+      "summary": "外媒报道称 Gemini API 面向 Flash 系列的调用价格翻倍，具体价目与生效细节未见披露。",
+      "detail": "据 App Developer Magazine 报道，Gemini API 面向 Flash 系列模型的价格上调一倍（原文标题为“Gemini API Pricing Doubles for Flash”）。可在摘要中获取的信息未给出具体单价、起算时点与配额规则，开发者应以 Google 官方价目表为准。Flash 长期是 Gemini 体系中主打低价高吞吐的档位，若涨价落地，将直接抬高中小开发者与批量调用场景的单位成本，并改变与第三方模型的比价基准。",
+      "ai_analysis": "这是本期最值得记的一笔：Google 一边在新年重置 Antigravity 的 Gemini 额度，一边在 Flash 档位提价，说明补贴期在收尾，推理成本与产能成为约束。对个人用户意味着免费额度的可持续性要打问号；对产业则抬高海外调用成本，间接利好国产推理芯片、本地部署工具（如 unsloth 这类）与国产开源模型的自建路线。",
+      "why_it_matters": "头部模型开始收成本钱，补贴周期见顶。",
       "importance": 2,
-      "source_name": "Simon Willison",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "published_at": "2027-01-01T23:58:18+00:00"
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ya0VVcmpoa08zTWw4UFpYTng2NFVWV2JIQlRTZEpLQWYwUFRqTmtNa1dHTHBUa0Nfc090QkFjUmM4NTRaOXRWVW1KRVo3TTFKUlRzcHNkWXc1dmZxWDVmQnVMVThCYTNtZjR0X2FWZDBONFN1UFhpd1Z3?oc=5",
+      "published_at": "2027-01-01T19:30:24+00:00"
     },
     {
       "id": "item-07",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "芯片涨价",
-      "title": "上汽MG因芯片、内存、电池涨价取消无门槛置换补贴",
-      "summary": "上汽MG因芯片、内存、电池等涨价，2月起取消无门槛置换补贴。",
-      "detail": "上汽MG宣布，受上游原材料及芯片、内存、电池等关键零部件价格上涨影响，MG品牌全系车型自2027年2月1日起下定，将取消无门槛置换补贴，调整为常规置换补贴。2027年1月31日前（含当日）完成定金支付的订单仍可享受原政策。公告称调整是为保障品牌长期健康和产品服务稳定。车企补贴收缩，直接反映关键零部件成本压力向终端传导。",
-      "ai_analysis": "这是本轮AI硬件周期的一个旁证：内存与芯片涨价不只影响服务器，已传导到汽车终端。对半导体基金，存储涨价是盈利弹性，但下游车企利润受挤压；对整车，价格战进入成本约束阶段。需关注其他车企是否跟进收缩补贴。",
-      "why_it_matters": "存储/芯片涨价已传导至汽车终端补贴。",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI动向",
+      "title": "PewDiePie 发布本地“无审查”模型，底座是阿里 Qwen",
+      "summary": "网红 PewDiePie 用 Qwen3.5-9B 在家训练出模型 Ajax，可在个人 PC 免费运行，称又被 OpenAI 封禁多次。",
+      "detail": "Tom's Hardware 报道，PewDiePie 发布了名为 Ajax 的免费“无审查”模型，可在家用 PC 上运行，训练基于阿里巴巴的 Qwen3.5-9B。他同时表示，OpenAI 又封禁了他至少十几次。报道的看点在于：个人用户用开源权重在本地完成了微调与发布，而底座不是美国大厂模型，而是中国开源模型。",
+      "ai_analysis": "两个信号叠加：第一，9B 级模型配合家用硬件，已让个人微调变成可复现的流程；第二，海外个人开发者做微调时默认选择 Qwen 系权重，这是国产开源生态最真实也最被低估的渗透。风险在“无审查”标签——它天然吸引监管注意，也给限制开源权重的政策主张留下口实，这类项目后续被下架或被托管平台清理的概率不低。",
+      "why_it_matters": "个人微调门槛已落地，默认底座是中国开源模型。",
       "importance": 2,
-      "source_name": "IT之家",
-      "url": "https://www.ithome.com/1/050/870.htm",
-      "published_at": "2027-01-02T01:37:45+00:00"
+      "source_name": "Tom's Hardware (Chips & GPU)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "published_at": "2027-01-02T11:30:00+00:00"
     },
     {
       "id": "item-08",
-      "category": "us_journalists",
-      "category_label": "美国与记者",
-      "tag": "美国政治",
-      "title": "民主党将掌众院，杰弗里斯称立法制止对伊战争",
-      "summary": "民主党将掌众院，杰弗里斯称将以立法行动制止对伊战争。",
-      "detail": "Axios报道，美国众议院民主党人即将接掌权力之际，猛烈批评新一轮对伊朗打击。候任众议长哈基姆·杰弗里斯周五承诺，民主党将以前所未有的立法行动开始任期，推动制止冲突。报道指出，对伊战争升级发生在民主党两天后正式掌控国会之前，而不到一周前特朗普对古巴的打击已引发两党审视。行政权与国会山的战争权限冲突将升温。",
-      "ai_analysis": "这给战争增加政治上限：特朗普可先打，但民主党掌控国会后，拨款与战争权力法会成为掣肘。对市场，战争不确定性不只在伊朗反击，还在美国内政拉扯。若国会推动限制，油价风险溢价可能回落；反之，若两党在安全议题上合流，冲突更持久。",
-      "why_it_matters": "民主党掌国会，伊朗战争面临立法掣肘。",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "数据隐私",
+      "title": "WSJ：Anthropic 与 OpenAI 的数据处理引发反弹",
+      "summary": "两家前沿实验室的隐私处理失误，促使部分开发者重新审视云端 AI 工具如何收集与分享用户数据。",
+      "detail": "《华尔街日报》科技版报道，Anthropic 与 OpenAI 在用户数据处理上的隐私失灵正在引发开发者反弹，一些开发者开始重新评估云端 AI 工具如何收集与分享用户数据。报道未在可获取摘要中列出具体事件细节与受影响的模型功能，但趋势明确：企业侧对 AI 数据流向的审查，正从“合规部门的事”变成“工程选型的硬约束”。",
+      "ai_analysis": "隐私问题正在从口碑事件变成采购门槛：企业会把“数据不入库、不出境”写进合同条款，这会抬高闭源云 API 的销售摩擦，同时给私有化部署与本地推理让出空间。与 Anthropic 把安全列为 2027 年首要任务放在一起看，2027 年 AI 的关键约束不只是能力，而是信任与合规成本，这部分成本最终会反映在定价上。",
+      "why_it_matters": "数据流向正成为企业选型的第一道门槛。",
       "importance": 1,
-      "source_name": "Axios",
-      "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
-      "published_at": "2027-01-02T00:18:21+00:00"
+      "source_name": "WSJ Tech",
+      "url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=rss_Technology",
+      "published_at": "2027-01-02T04:22:00+00:00"
     },
     {
       "id": "item-09",
-      "category": "china_macro_fund",
-      "category_label": "中国与基金",
-      "tag": "半导体",
-      "title": "经济日报定调：外部围堵挡不住中国芯片突破",
-      "summary": "经济日报刊文：外部围堵挡不住中国芯片突破。",
-      "detail": "经济日报刊文称，外部围堵挡不住中国芯片突破。文章未在摘要中展开具体技术节点，但定调明确：面对外部出口管制与产业限制，中国芯片产业仍将依靠自主创新和国产替代推进突破。该文属于官方媒体对半导体自主化的定调，情绪面利于国产设备、材料与先进制程链，但需要与企业实际订单和良率进展区分。",
-      "ai_analysis": "这是政策定调，不是新增订单。它的意义在于强化国产替代的长期叙事，但短期不要把它当成业绩兑现。对半导体基金，真正要看的是设备招标、材料验证和先进制程良率，而不是社论热度。",
-      "why_it_matters": "官方定调强化芯片自主，但仍需订单验证。",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "条款风险",
+      "title": "Grok 服务条款被指主张“不可撤销”使用用户内容",
+      "summary": "Hacker News 讨论指出，Grok 相关服务条款声称对用户内容拥有不可撤销的使用、复制与再分发权。",
+      "detail": "Hacker News 上一则高热度讨论（180 分、32 条评论）指出，Grok（指向一份法律条款页面）的服务条款主张对用户作品拥有“不可撤销的”使用、复制与再分发权利。争议焦点是：用户输入与生成内容是否默认为平台可永久使用并转授权。条款具体措辞与适用范围应以官方原文为准，实际执行与判例仍不明朗。",
+      "ai_analysis": "这类条款在 2026-2027 年会成为高频争议：模型公司需要数据与输出使用权做训练与迭代，用户则把自己的工作流内容视为资产。实用判断：涉及未公开代码、商业文档与私人记录，默认不要喂给条款不明的消费级产品，敏感工作应放到本地或可控的部署环境中，这条比任何额度优惠都重要。",
+      "why_it_matters": "“不可撤销授权”提醒所有用户：输入即授权。",
       "importance": 1,
-      "source_name": "A股科技AI半导体主线",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wcVNmcjZYemVhVHBYeHVXSzRVYV80eVV4Q1U5QnZBSThUNXluelVGeGlpSUUwU1VCTWRxWF9rM2JocWhsaEFyb1BvUzgxNmVNa0c5TjBiNXpIcDFjRUJOTw?oc=5",
-      "published_at": "2027-01-02T00:55:14+00:00"
+      "source_name": "Hacker News",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "published_at": "2027-01-01T21:44:14+00:00"
     },
     {
       "id": "item-10",
-      "category": "bigtech_deals",
-      "category_label": "大厂与额度",
-      "tag": "额度政策",
-      "title": "谷歌Antigravity开年重置Gemini额度",
-      "summary": "Google Antigravity开年重置Gemini额度，开发者配额恢复。",
-      "detail": "9to5Google报道，Google Antigravity在2027年开年重置了Gemini额度，面向使用该平台的开发者重新计算调用配额。报道未给出具体额度数字，但“quota reset”意味着新周期内可用调用量恢复，对依赖Gemini的智能体与代理式开发工具是边际利好；同时，Google Gemini Flash API已从1月1日起价格翻倍，额度重置更像是涨价后的配套安抚。",
-      "ai_analysis": "额度重置是真让利还是涨价后的留存手段？二者都有。Google一边提高Flash API价格，一边重置Antigravity额度，说明其在用免费/配额争夺智能体开发者，再用API变现。对用户，短期可用；对行业，价格战转向分层收费。",
-      "why_it_matters": "Google用额度重置缓冲涨价，争夺智能体开发者。",
-      "importance": 2,
-      "source_name": "AI优惠政策/定价/额度变动",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zN1c2V3p6LUMtWmRLZ21zekc4NGlqRFhsMlVLQXYwcFNqOGpnR0lYbXZpSGJ1TGVhZlk4amt6Sk1leWREVE9ucFc4LVN1b0Q0bmR2NURoU2pDeU5UZS1XWGxhbno5cWE1Z2x4Yl9Xd2ViX1hyMjlYYi13?oc=5",
-      "published_at": "2027-01-01T23:13:00+00:00"
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "俄乌战场",
+      "title": "新年停火结束，俄称一夜拦截91架乌无人机",
+      "summary": "俄国防部称过去一夜拦截并摧毁91架乌克兰固定翼无人机，停火协议结束后继续打击乌军目标。",
+      "detail": "中新社莫斯科 1 月 2 日电，俄罗斯国防部通报称，俄防空系统过去一夜在俄境内多个地区及黑海水域上空拦截并摧毁 91 架乌克兰固定翼无人机。新年停火协议结束后，俄军继续对乌军多个目标实施打击。通报未披露具体被打击目标与损失细节。",
+      "ai_analysis": "俄乌战事在年关后回到常态，对全球定价的边际影响已明显衰减，多数人已把它当作背景音。但要注意两条间接链条：欧洲能源与天然气库存的季节性压力，以及无人机消耗战对电子元器件与弹药产能的持续拉动——后者与亚太武器产能整合是同一条结构性线索。属于慢变量，不需要每天交易。",
+      "why_it_matters": "俄乌回到消耗战常态，是慢变量而非当日催化。",
+      "importance": 1,
+      "source_name": "中新网时政滚动",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml",
+      "published_at": "2027-01-02T11:07:30+00:00"
+    },
+    {
+      "id": "item-11",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "在华外资",
+      "title": "FT：西方品牌在华面对“新现实”",
+      "summary": "跨国公司同时应对本土竞争加剧、经济偏弱与更挑剔的消费者，在华经营模式被迫调整。",
+      "detail": "《金融时报》报道，西方跨国公司在华正面对新的现实：本土竞争对手实力上升、经济增速偏弱、消费者比过去更挑剔。报道把这三重压力并列，指向的是在华经营模式本身而非单季度的需求波动——过去依靠品牌溢价与渠道扩张的做法正在被重新审视。",
+      "ai_analysis": "对 A 股科技的含义是双面的：一方面国产品牌在消费端替代加速，为国产供应链（芯片、传感、面板、端侧 AI）提供真实订单；另一方面外资在华收缩与研发本地化调整，也会改变技术合作的边界。这不是情绪话题，而是“替代率”的慢变量，需要看的是订单和产能利用率，不是新闻标题。",
+      "why_it_matters": "外资在华逻辑重估，国产替代订单是影子。",
+      "importance": 1,
+      "source_name": "Financial Times",
+      "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+      "published_at": "2027-01-02T05:00:10+00:00"
     }
   ],
   "github_hot": [
     {
+      "repo": "NVIDIA/SkillEvaluator",
+      "pitch": "评估 AI Agent 技能与插件：质量门禁、安全扫描、语义重叠检测与合成测试集生成。",
+      "ai_take": "大厂开始把 Agent 生态的“质检层”基础设施化，做 Agent 产品的团队值得直接接入；也说明技能、插件市场进入治理阶段。",
+      "language": "Python",
+      "stars_today": "+783",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
       "repo": "firecrawl/firecrawl",
-      "pitch": "把网页抓取与知识库接入智能体，让Agent能读实时互联网。",
-      "ai_take": "火的原因是把Agent最缺的实时网页数据做成基础设施；重度Agent开发者可跟，普通用户观望。",
+      "pitch": "给 Agent 接上网页的抓取与知识基础设施，附带 Alexandria 资料库。",
+      "ai_take": "Agent 落地最缺的仍是“可用的网”，爬取加清洗是真需求；国内落地要额外算清合规与反爬对抗的长期成本。",
       "language": "TypeScript",
-      "stars_today": "+909",
+      "stars_today": "+1,120",
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
-      "repo": "OpenBMB/MiniCPM-o",
-      "pitch": "端侧多模态模型，能看、听、说并在思考中行动。",
-      "ai_take": "国产开源多模态路线的代表，适合关注端侧Agent的开发者；但要看实际部署门槛与生态。",
+      "repo": "unslothai/unsloth",
+      "pitch": "本地运行与训练 LLM、扩散模型，已支持 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX。",
+      "ai_take": "国产模型进入默认支持列表，是本地微调与私有部署的首选工具之一；对想摆脱 API 涨价与额度限制的开发者价值最高。",
       "language": "Python",
-      "stars_today": "+362",
-      "url": "https://github.com/OpenBMB/MiniCPM-o"
-    },
-    {
-      "repo": "AlexsJones/llmfit",
-      "pitch": "一条命令判断哪些大模型能在你的硬件上跑。",
-      "ai_take": "解决本地部署选型痛点，实用大于炫技；想跑本地模型的人值得收藏，但生态仍在早期。",
-      "language": "Rust",
-      "stars_today": "+45",
-      "url": "https://github.com/AlexsJones/llmfit"
+      "stars_today": "+454",
+      "url": "https://github.com/unslothai/unsloth"
     }
   ],
   "bigtech_watch": [
     {
-      "company": "OpenAI",
+      "company": "Anthropic",
       "kind": "CEO发言",
-      "title": "Altman称模型已在重要方面超越人类，呼吁监管",
-      "detail": "OpenAI CEO山姆·奥特曼表示，AI模型现在在重要方面比人更聪明，并呼吁对AI进行监管。报道未给出具体监管方案。",
-      "ai_take": "一边宣称能力超越，一边呼吁监管，实质是抬高合规门槛、巩固头部优势；对用户，能力可用但信任与安全成本上升。",
+      "title": "Amodei：挡下黑客有运气成分，2027 首要任务是安全",
+      "detail": "Dario Amodei 表示 Anthropic 此前挡下黑客攻击有运气成分，并明确把安全列为公司 2027 年的首要优先级。",
+      "ai_take": "安全从公关议题升级为年度首要任务：合规投入将转成企业级成本，也说明前沿实验室的攻击面已不容乐观。",
       "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJqLXZKWFRwQlU3M1htNUM3US1Uc3BLRExVb1Z3aWwtSFJDMnNsY1Y1dlNGT3A5UkE1d2hBUTRZTHJEQjNJVmVmdWJISVF3LWxPLS1Wall1NTJGa0w2WUhHQU5NbThkeWUwdUhRZGI4Y1VFV2xIRVFYalpMNXNzeHo1d295QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEM2NlI1Y0VxeGNpVmtnZW92VmdySkxMQXltMlRVYU1vaVBUNHhtaW41WHRQMmwxRzlzUWVOZWRGM3N0cExSLVlvWUg4WVhER1RMOC1nejRuTkNnS1Nha2FOcTFkOGhhdFZlaDMwMTk2OGVwQnZYY2t2WGh2TDllVmFfcFFJTWpZZGFEd0dPdzB1UE9Xa2dOSzJmUkd6M1FkVkxBVVpSc09PVHZZMmFBaThhQlBGak0?oc=5"
     },
     {
-      "company": "Meta",
-      "kind": "财报/监管",
-      "title": "扎克伯格出庭社交媒体成瘾诉讼",
-      "detail": "Meta CEO马克·扎克伯格在社交媒体成瘾指控的标志性审判中出庭作证。案件聚焦平台成瘾责任，可能影响产品设计与责任边界。",
-      "ai_take": "这是监管风险，不是产品利好；若成瘾责任被确认，推荐算法与青少年产品将面临更严约束。",
+      "company": "NVIDIA",
+      "kind": "CEO发言",
+      "title": "特朗普公开力挺“处境艰难”的黄仁勋：他很聪明",
+      "detail": "华盛顿记者（Washington Reporter）刊出的采访中，特朗普在被问及英伟达 CEO 黄仁勋时表示支持，称其“非常聪明”；报道标题将黄仁勋形容为 embattled（处境艰难）。",
+      "ai_take": "CEO 被卷入政治攻防是新变量，护城河从技术延伸到政治资本；对 A 股映射而言，该盯的是出口管制与对华销售口径，不是人事传闻。",
       "source_name": "大厂CEO发言与战略",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHJqSFFmSGJ4czU0ckFIX0stdWRneWNTQjIzdnBBMEVHRVYyb21ZczRZVmhXc0phSm05UmZzNGk0OE5nYXpTRnV0bTlYRmw1TXlsV2JfejN2bXNIQXNWQkdvWkRMVUFHSWRwLWlxM0xYVm4xb3ZHTUFtanRCYUxHdUh3bHp0Sk5xcjFnTkpPZV9xUktRY0dGZ3pTQU50d2NXQUlR0gGoAUFVX3lxTE1WQlBSbU9seVk5VG4xT1drTU5wVjk0SnIxSlQtbFV2bGNIbm9WWWhpMVBzNmlnZWZWaVNHdElOb3laWDFGWFA4VmtNQ2RUTlR1b1AyMnUzS3piRlNNTy1RQk5hZG5CZGxnSUFuRDUxSEtTT2VWMTdHcnRHX3E3MkdrLWZNcjNtZlNfOV94eEhLcmIwbHpBR2VxWThjWFZiX3k3bVFYd0NhNw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFRSUmVIeExYMGtHREFKdDRUS2lkaWtwRVdMWl9IYTVzU2Y2VkxmUmNTbW5nUjBHOFVvNlc2NnFFTWhxMU5GNFY1UXo2WDlGeTc5MUE5N0t3Z2prX3Boc2hoTlU5T3VxNTY1bEZTSmVJLTF1YjFBbFpsUEVhS2tRV0RBc0lMQXVNaDg1VGxiSmFJYVhVMDFjZm5lNmVVZHhLUzZCVllzVGtHeFZ0N25RYS0xQVFQY0dqeVRHSTBXTHNWbkdR?oc=5"
+    },
+    {
+      "company": "Google",
+      "kind": "模型/产品",
+      "title": "Google 称有攻击者窃走 Gemini 4 代码",
+      "detail": "Google 表示一名攻击者窃取了 Gemini 4 的代码，具体手法与影响范围尚未在可获取报道中披露。",
+      "ai_take": "前沿模型代码已是重点攻击目标；对国内模型团队，权重与训练代码的内部权限隔离同样是首要风险管理项。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3aFRUVGNmWUxTNnVkOGREdC1Vb0hfNnFpNmpQS2V3c1NEenIzTTBrQzFJTmFPYWRubi14WlZqOXJrNHFiLWEtYmQ1NFNyM2NHTC1Dd1hreVlsOTkyNnMySnZ6QQ?oc=5"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "CEO发言",
+      "title": "Altman：模型在重要维度上已比人聪明，呼吁监管",
+      "detail": "奥尔特曼表示“AI 模型在某些重要方面已经比人更聪明”，同时呼吁对 AI 加以监管。",
+      "ai_take": "宣称超越人类、同时主动要监管，是被反复使用的护城河叙事，目标是抬高准入门槛；2027 年竞争的变量除了能力还有许可。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJqLXZKWFRwQlU3M1htNUM3US1Uc3BLRExVb1Z3aWwtSFJDMnNsY1Y1dlNGT3A5UkE1d2hBUTRZTHJEQjNJVmVmdWJISVF3LWxPLS1Wall1NTJGa0w2WUhHQU5NbThkeWUwdUhRZGI4Y1VFV2xIRVFYalpMNXNzeHo1d295QQ?oc=5"
     }
   ],
   "deep_note": {
-    "title": "WSJ：特朗普最新武力展示难重建美国全球主导",
-    "takeaway": "文章指出对古巴打击未改变伊朗泥潭，也未补充美国库存；北京与莫斯科正更有底气测试美国决心。真正的排雷点是：多线军事消耗会削弱美国威慑与科技管制执行力，市场不应把战争升级简单解读为美国强势。",
+    "title": "WSJ：为什么特朗普的武力展示重建不了美国全球主导力",
+    "takeaway": "打击古巴没有解开伊朗泥潭，也没有补上美军弹药库存；与此同时，北京与莫斯科正准备试探美国的决心。武力展示与实际主导力之间的落差，本质是产能、库存与盟友信任的消耗；这也说明美方为何越来越依赖亚太盟友的制造产能，供应链阵营化因此只会更紧。",
     "source_name": "WSJ World",
     "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews"
   }
