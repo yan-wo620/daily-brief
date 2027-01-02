@@ -1,0 +1,589 @@
+{
+  "edition_id": "2027-01-02-noon",
+  "date": "2027-01-02",
+  "slot": "noon",
+  "slot_label": "午报",
+  "display_time": "13:00",
+  "slot_role": "中国全国局势与上午政策原文定调 + A股科技/AI/半导体主线催化 + 亚欧突发国际大事",
+  "fund_focus": "A股 科技 / AI / 半导体",
+  "generated_at_bj": "2027-01-02 10:09",
+  "generated_at_utc": "2027-01-02T02:10:48.013434+00:00",
+  "llm": {
+    "mode": "deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 16642,
+      "completion_tokens": 14897,
+      "total_tokens": 31539,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11033,
+        "safety_tokens": 71
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 16386
+    }
+  },
+  "source_stats": {
+    "total_sources": 37,
+    "ok_sources": 37,
+    "total_items": 248
+  },
+  "source_status": [
+    {
+      "id": "github-trending-all",
+      "name": "GitHub Trending",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "error": null
+    },
+    {
+      "id": "github-trending-py",
+      "name": "GitHub Trending Python",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "hackernews-top",
+      "name": "Hacker News",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 17,
+      "kept": 17,
+      "error": null
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "tomshardware-all",
+      "name": "Tom's Hardware (Chips & GPU)",
+      "group": "ai_github",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "arstechnica-tech",
+      "name": "Ars Technica",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "gnews-ai-pricing-quota",
+      "name": "AI优惠政策/定价/额度变动",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-bigtech-ceo",
+      "name": "大厂CEO发言与战略",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "google-developers-blog",
+      "name": "Google Developers Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "group": "bigtech_deals",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "chinanews-china",
+      "name": "中新网时政滚动",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "chinanews-finance",
+      "name": "中新网财经",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-china-policy",
+      "name": "全国局势与宏观政策",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "gnews-china-semicon",
+      "name": "A股科技AI半导体主线",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ithome-tech",
+      "name": "IT之家",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "scmp-china",
+      "name": "SCMP China",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "scmp-tech",
+      "name": "SCMP Tech & Chips",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "solidot-tech",
+      "name": "Solidot 奇客科技",
+      "group": "china_macro_fund",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "axios-top",
+      "name": "Axios",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "capitalisnt-mclean",
+      "name": "Capitalisn't (Bethany McLean)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 3,
+      "kept": 3,
+      "error": null
+    },
+    {
+      "id": "cnbc-economy",
+      "name": "CNBC Economy & Fed",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "ft-international",
+      "name": "Financial Times",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "gnews-top-journalists",
+      "name": "顶级记者追踪 (McLean/Timiraos/Gurman/Bishop)",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "politico-playbook",
+      "name": "Politico Playbook",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 5,
+      "kept": 5,
+      "error": null
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ Markets",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "wsj-tech",
+      "name": "WSJ Tech",
+      "group": "us_journalists",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "group": "world",
+      "ok": true,
+      "fetched": 8,
+      "kept": 8,
+      "error": null
+    },
+    {
+      "id": "npr-world",
+      "name": "NPR World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    },
+    {
+      "id": "wsj-world",
+      "name": "WSJ World",
+      "group": "world",
+      "ok": true,
+      "fetched": 6,
+      "kept": 6,
+      "error": null
+    }
+  ],
+  "headline": "美以对伊升级至斩首最高领袖，中国算力与芯片价格信号升温",
+  "tldr": [
+    "美以发动“真实同盟”行动并试图刺杀伊朗最高领袖，伊朗以无人机反击，中东战争重启。",
+    "中国移动明年算力投资超千亿元，但超节点采购存在卡点，国产算力落地节奏受关注。",
+    "谷歌Antigravity重置Gemini额度，同时Altman称模型已在重要方面超越人类并呼吁监管。"
+  ],
+  "ai_overview": "本时段真正的主线不是单一战场，而是美国同时用军事威慑与科技限制维持主导，却面临伊朗反击、库存与国会掣肘；中国则以千亿算力投资、消费贷贴息和芯片自主叙事稳内需与产业预期。大厂一边重置Gemini额度、一边让Altman谈监管，说明AI竞争正从“抢用户”转向成本、算力与合规约束。市场容易只盯战争标题，忽略芯片/内存涨价与超节点采购卡点对算力兑现的拖累。",
+  "fund_radar": {
+    "stance": "中性观望",
+    "summary": "美以对伊战争重启抬高风险溢价，但国内算力投资超千亿、消费贷贴息延续提供政策托底；芯片/内存/电池涨价已传导至车企补贴收缩，说明AI硬件成本压力真实。对A股科技/AI/半导体基金，更应跟踪算力采购落地与存储涨价受益链，而非追逐战争主题。",
+    "watch_points": [
+      "中国移动超节点采购招标与交付节奏",
+      "存储芯片、内存价格及AI服务器订单",
+      "美以是否扩大打击至伊朗能源设施与海峡航运"
+    ]
+  },
+  "items": [
+    {
+      "id": "item-01",
+      "category": "world",
+      "category_label": "世界大事",
+      "tag": "国际局势",
+      "title": "美以对伊朗发动大规模打击，行动代号“真实同盟”",
+      "summary": "美以周五对伊朗多地发动大规模打击，行动代号“真实同盟”，中东战争重启。",
+      "detail": "据Axios，美国和以色列军方周五对伊朗多个目标发动大规模打击，以色列官员称行动代号“真实同盟”（Operation True Alliance）。报道指出，这是在经济施压与外交努力未能结束战争后，重大战斗重新启动；伊朗国家媒体称德黑兰、库姆、伊斯法罕、卡拉季等多地发生袭击。美以同步出手意味着冲突从代理摩擦升级为直接军事打击，地区风险迅速外溢。",
+      "ai_analysis": "这不是普通报复，而是试图用高强度空袭重置吓阻。二阶影响是油价、航运与全球风险偏好，但对中国科技基金更直接的传导是风险溢价压制估值、国产替代叙事强化。短期看情绪冲击，长期看美国多线消耗是否削弱其科技管制执行力。",
+      "why_it_matters": "美以直接开战，全球风险溢价重新定价。",
+      "importance": 3,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "published_at": "2027-01-02T01:31:16+00:00"
+    },
+    {
+      "id": "item-02",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "国际局势",
+      "title": "以色列被指试图刺杀伊朗最高领袖哈梅内伊",
+      "summary": "消息称以色列在马什哈德试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
+      "detail": "据Axios引述三名知情人士，以色列在伊朗东北部城市马什哈德试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。报道称，这是不到一年内第二次针对伊朗最高领袖的斩首行动；此前的第一次发生在战争初期，并导致哈梅内伊的父亲身亡。若消息成立，行动目标已从军事设施转向政权核心，伊朗报复几乎不可避免，冲突升级为政权生存之争。",
+      "ai_analysis": "斩首行动把战争从“打设施”推向“打政权”，谈判空间被压缩。对市场而言，最大风险不是单次袭击，而是伊朗是否封锁海峡或攻击海湾能源设施；对A股，短期风险偏好承压，能源与军工主题波动加大，但科技主线更受制于全球流动性。",
+      "why_it_matters": "斩首行动令伊朗战争滑向政权生存战。",
+      "importance": 3,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+      "published_at": "2027-01-01T23:06:22+00:00"
+    },
+    {
+      "id": "item-03",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "中美博弈",
+      "title": "美国禁售中国汽车至2042年，北京批保护主义",
+      "summary": "美国禁止中国汽车在美销售至2042年，称保护本土产业，北京批保护主义。",
+      "detail": "BBC中文报道，美国禁止中国汽车在美销售至2042年，理由是保护本土产业免于“灭绝级”威胁；北京批评此举是保护主义，并警告可能加剧美中关系紧张。禁令把汽车竞争直接安全化，时间跨度长达十余年，意味着中国车企进入美国市场的大门被长期关闭，也让智能电动车、车载芯片与软件生态的阵营化进一步固化。",
+      "ai_analysis": "这不是汽车关税，而是产业准入的长期封锁。对中国车企是市场损失，对国内产业链反而强化“去美国化”与替代；但需警惕欧盟跟进。对A股科技/半导体基金，汽车芯片和智能化出海逻辑要按区域重估，不能只看国内销量。",
+      "why_it_matters": "中美汽车产业进入长期阵营化封锁。",
+      "importance": 3,
+      "source_name": "BBC中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T06:00:16+00:00"
+    },
+    {
+      "id": "item-04",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "算力投资",
+      "title": "中国移动明年算力投资超千亿，超节点采购存卡点",
+      "summary": "中国移动明年算力投资超千亿元，报道提示超节点采购存在卡点。",
+      "detail": "据同花顺财经，中国移动明年算力投资将超过千亿元，报道同时抛出“超节点采购先卡在哪”的问题，显示超节点这一新形态的采购环节存在不确定性。中国移动是国内算力资本开支最大的运营商之一，其投资规模对AI服务器、交换与光互联、液冷等产业链有风向标意义；但采购卡点意味着预算转化为订单和收入的节奏可能慢于市场线性预期。",
+      "ai_analysis": "需求端不是问题，瓶颈在交付与采购。超节点采购卡点会压制短期算力订单兑现，却也强化国产供应链替代与招标重构的机会。对基金，别把“投资额”直接等同“收入”，要跟踪招标、交付和国产比例。",
+      "why_it_matters": "算力投资超千亿，但订单兑现取决于超节点采购。",
+      "importance": 2,
+      "source_name": "A股科技AI半导体主线",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VZGlNVDhoejBKMVU3bllTVE9jSTh3bjczcmN1UEgxUTlFcWlHNnNPZTM1cHpZVEN4cEs0UU5wVHNhUENwakVmZE9FVWoyc0hCV2lscjV0ZXpFYnAtVko1UA?oc=5",
+      "published_at": "2027-01-02T01:39:37+00:00"
+    },
+    {
+      "id": "item-05",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "国内政策",
+      "title": "个人消费贷等4类贷款延续财政贴息，年化1个百分点",
+      "summary": "1月1日起个人消费贷、信用卡分期等4类贷款延续财政贴息，年化1个百分点。",
+      "detail": "中新网财经报道，工行、农行、中行等多家银行日前发布个人消费贷款贴息实施细则。自1月1日起，居民申请个人消费贷款和信用卡分期，符合条件的消费可享受最长1年的财政贴息，贴息比例为年化1个百分点；已签署相关贴息服务协议的客户无需重新签约。报道称个人消费贷等4类贷款延续享受财政贴息政策。该政策意在降低居民消费融资成本，托底内需。",
+      "ai_analysis": "这是财政直补消费的延续，不是强刺激，信号意义大于总量。对A股，利好消费信贷与可选消费情绪，但对科技基金更多是宏观托底、改善风险偏好。需要观察贴息是否带动真实消费，而非仅置换存量贷款。",
+      "why_it_matters": "消费贷贴息延续，政策托底内需预期。",
+      "importance": 2,
+      "source_name": "中新网财经",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+      "published_at": "2027-01-02T01:19:39+00:00"
+    },
+    {
+      "id": "item-06",
+      "category": "ai_github",
+      "category_label": "AI与开源",
+      "tag": "AI动向",
+      "title": "LLM年度复盘：2026是“工具循环”年",
+      "summary": "Simon Willison年度复盘：2026是LLM“工具循环”年，智能体与AI写码成常态。",
+      "detail": "Simon Willison在年度回顾《2026 in LLMs: The year of tools in a loop》中称，2026年是LLM的非凡一年：AI实验室找到了商业模式，Anthropic因此获得万亿美元级IPO；智能体已成为一类有用的软件，软件开发实践几乎被彻底改变，“95%的代码由AI编写”不再令人惊讶。他还提到AI在数学、密码学和游戏开发等领域的进展。文章的核心判断是“工具在循环中”成为这一年LLM落地的主形态。",
+      "ai_analysis": "这篇复盘的价值在于给出产业分水岭：模型能力竞争转向工具调用与工作流闭环，商业价值从API转向能交付结果的智能体。对A股，算力需求仍真实，但应用层估值要按“能否闭环收费”重估；对个人，会用工具编排比会写提示词更重要。",
+      "why_it_matters": "LLM竞争进入工具循环与智能体落地阶段。",
+      "importance": 2,
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published_at": "2027-01-01T23:58:18+00:00"
+    },
+    {
+      "id": "item-07",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "芯片涨价",
+      "title": "上汽MG因芯片、内存、电池涨价取消无门槛置换补贴",
+      "summary": "上汽MG因芯片、内存、电池等涨价，2月起取消无门槛置换补贴。",
+      "detail": "上汽MG宣布，受上游原材料及芯片、内存、电池等关键零部件价格上涨影响，MG品牌全系车型自2027年2月1日起下定，将取消无门槛置换补贴，调整为常规置换补贴。2027年1月31日前（含当日）完成定金支付的订单仍可享受原政策。公告称调整是为保障品牌长期健康和产品服务稳定。车企补贴收缩，直接反映关键零部件成本压力向终端传导。",
+      "ai_analysis": "这是本轮AI硬件周期的一个旁证：内存与芯片涨价不只影响服务器，已传导到汽车终端。对半导体基金，存储涨价是盈利弹性，但下游车企利润受挤压；对整车，价格战进入成本约束阶段。需关注其他车企是否跟进收缩补贴。",
+      "why_it_matters": "存储/芯片涨价已传导至汽车终端补贴。",
+      "importance": 2,
+      "source_name": "IT之家",
+      "url": "https://www.ithome.com/1/050/870.htm",
+      "published_at": "2027-01-02T01:37:45+00:00"
+    },
+    {
+      "id": "item-08",
+      "category": "us_journalists",
+      "category_label": "美国与记者",
+      "tag": "美国政治",
+      "title": "民主党将掌众院，杰弗里斯称立法制止对伊战争",
+      "summary": "民主党将掌众院，杰弗里斯称将以立法行动制止对伊战争。",
+      "detail": "Axios报道，美国众议院民主党人即将接掌权力之际，猛烈批评新一轮对伊朗打击。候任众议长哈基姆·杰弗里斯周五承诺，民主党将以前所未有的立法行动开始任期，推动制止冲突。报道指出，对伊战争升级发生在民主党两天后正式掌控国会之前，而不到一周前特朗普对古巴的打击已引发两党审视。行政权与国会山的战争权限冲突将升温。",
+      "ai_analysis": "这给战争增加政治上限：特朗普可先打，但民主党掌控国会后，拨款与战争权力法会成为掣肘。对市场，战争不确定性不只在伊朗反击，还在美国内政拉扯。若国会推动限制，油价风险溢价可能回落；反之，若两党在安全议题上合流，冲突更持久。",
+      "why_it_matters": "民主党掌国会，伊朗战争面临立法掣肘。",
+      "importance": 1,
+      "source_name": "Axios",
+      "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+      "published_at": "2027-01-02T00:18:21+00:00"
+    },
+    {
+      "id": "item-09",
+      "category": "china_macro_fund",
+      "category_label": "中国与基金",
+      "tag": "半导体",
+      "title": "经济日报定调：外部围堵挡不住中国芯片突破",
+      "summary": "经济日报刊文：外部围堵挡不住中国芯片突破。",
+      "detail": "经济日报刊文称，外部围堵挡不住中国芯片突破。文章未在摘要中展开具体技术节点，但定调明确：面对外部出口管制与产业限制，中国芯片产业仍将依靠自主创新和国产替代推进突破。该文属于官方媒体对半导体自主化的定调，情绪面利于国产设备、材料与先进制程链，但需要与企业实际订单和良率进展区分。",
+      "ai_analysis": "这是政策定调，不是新增订单。它的意义在于强化国产替代的长期叙事，但短期不要把它当成业绩兑现。对半导体基金，真正要看的是设备招标、材料验证和先进制程良率，而不是社论热度。",
+      "why_it_matters": "官方定调强化芯片自主，但仍需订单验证。",
+      "importance": 1,
+      "source_name": "A股科技AI半导体主线",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wcVNmcjZYemVhVHBYeHVXSzRVYV80eVV4Q1U5QnZBSThUNXluelVGeGlpSUUwU1VCTWRxWF9rM2JocWhsaEFyb1BvUzgxNmVNa0c5TjBiNXpIcDFjRUJOTw?oc=5",
+      "published_at": "2027-01-02T00:55:14+00:00"
+    },
+    {
+      "id": "item-10",
+      "category": "bigtech_deals",
+      "category_label": "大厂与额度",
+      "tag": "额度政策",
+      "title": "谷歌Antigravity开年重置Gemini额度",
+      "summary": "Google Antigravity开年重置Gemini额度，开发者配额恢复。",
+      "detail": "9to5Google报道，Google Antigravity在2027年开年重置了Gemini额度，面向使用该平台的开发者重新计算调用配额。报道未给出具体额度数字，但“quota reset”意味着新周期内可用调用量恢复，对依赖Gemini的智能体与代理式开发工具是边际利好；同时，Google Gemini Flash API已从1月1日起价格翻倍，额度重置更像是涨价后的配套安抚。",
+      "ai_analysis": "额度重置是真让利还是涨价后的留存手段？二者都有。Google一边提高Flash API价格，一边重置Antigravity额度，说明其在用免费/配额争夺智能体开发者，再用API变现。对用户，短期可用；对行业，价格战转向分层收费。",
+      "why_it_matters": "Google用额度重置缓冲涨价，争夺智能体开发者。",
+      "importance": 2,
+      "source_name": "AI优惠政策/定价/额度变动",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zN1c2V3p6LUMtWmRLZ21zekc4NGlqRFhsMlVLQXYwcFNqOGpnR0lYbXZpSGJ1TGVhZlk4amt6Sk1leWREVE9ucFc4LVN1b0Q0bmR2NURoU2pDeU5UZS1XWGxhbno5cWE1Z2x4Yl9Xd2ViX1hyMjlYYi13?oc=5",
+      "published_at": "2027-01-01T23:13:00+00:00"
+    }
+  ],
+  "github_hot": [
+    {
+      "repo": "firecrawl/firecrawl",
+      "pitch": "把网页抓取与知识库接入智能体，让Agent能读实时互联网。",
+      "ai_take": "火的原因是把Agent最缺的实时网页数据做成基础设施；重度Agent开发者可跟，普通用户观望。",
+      "language": "TypeScript",
+      "stars_today": "+909",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "pitch": "端侧多模态模型，能看、听、说并在思考中行动。",
+      "ai_take": "国产开源多模态路线的代表，适合关注端侧Agent的开发者；但要看实际部署门槛与生态。",
+      "language": "Python",
+      "stars_today": "+362",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "pitch": "一条命令判断哪些大模型能在你的硬件上跑。",
+      "ai_take": "解决本地部署选型痛点，实用大于炫技；想跑本地模型的人值得收藏，但生态仍在早期。",
+      "language": "Rust",
+      "stars_today": "+45",
+      "url": "https://github.com/AlexsJones/llmfit"
+    }
+  ],
+  "bigtech_watch": [
+    {
+      "company": "OpenAI",
+      "kind": "CEO发言",
+      "title": "Altman称模型已在重要方面超越人类，呼吁监管",
+      "detail": "OpenAI CEO山姆·奥特曼表示，AI模型现在在重要方面比人更聪明，并呼吁对AI进行监管。报道未给出具体监管方案。",
+      "ai_take": "一边宣称能力超越，一边呼吁监管，实质是抬高合规门槛、巩固头部优势；对用户，能力可用但信任与安全成本上升。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJqLXZKWFRwQlU3M1htNUM3US1Uc3BLRExVb1Z3aWwtSFJDMnNsY1Y1dlNGT3A5UkE1d2hBUTRZTHJEQjNJVmVmdWJISVF3LWxPLS1Wall1NTJGa0w2WUhHQU5NbThkeWUwdUhRZGI4Y1VFV2xIRVFYalpMNXNzeHo1d295QQ?oc=5"
+    },
+    {
+      "company": "Meta",
+      "kind": "财报/监管",
+      "title": "扎克伯格出庭社交媒体成瘾诉讼",
+      "detail": "Meta CEO马克·扎克伯格在社交媒体成瘾指控的标志性审判中出庭作证。案件聚焦平台成瘾责任，可能影响产品设计与责任边界。",
+      "ai_take": "这是监管风险，不是产品利好；若成瘾责任被确认，推荐算法与青少年产品将面临更严约束。",
+      "source_name": "大厂CEO发言与战略",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHJqSFFmSGJ4czU0ckFIX0stdWRneWNTQjIzdnBBMEVHRVYyb21ZczRZVmhXc0phSm05UmZzNGk0OE5nYXpTRnV0bTlYRmw1TXlsV2JfejN2bXNIQXNWQkdvWkRMVUFHSWRwLWlxM0xYVm4xb3ZHTUFtanRCYUxHdUh3bHp0Sk5xcjFnTkpPZV9xUktRY0dGZ3pTQU50d2NXQUlR0gGoAUFVX3lxTE1WQlBSbU9seVk5VG4xT1drTU5wVjk0SnIxSlQtbFV2bGNIbm9WWWhpMVBzNmlnZWZWaVNHdElOb3laWDFGWFA4VmtNQ2RUTlR1b1AyMnUzS3piRlNNTy1RQk5hZG5CZGxnSUFuRDUxSEtTT2VWMTdHcnRHX3E3MkdrLWZNcjNtZlNfOV94eEhLcmIwbHpBR2VxWThjWFZiX3k3bVFYd0NhNw?oc=5"
+    }
+  ],
+  "deep_note": {
+    "title": "WSJ：特朗普最新武力展示难重建美国全球主导",
+    "takeaway": "文章指出对古巴打击未改变伊朗泥潭，也未补充美国库存；北京与莫斯科正更有底气测试美国决心。真正的排雷点是：多线军事消耗会削弱美国威慑与科技管制执行力，市场不应把战争升级简单解读为美国强势。",
+    "source_name": "WSJ World",
+    "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews"
+  }
+}
